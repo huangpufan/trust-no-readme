@@ -15,7 +15,7 @@
 ## 独立监督成果与上游回应
 
 <!-- IMPACT:BEGIN -->
-已审计 **2** 个项目（**2** 份 SHA 快照） · 主动提交上游 Issue **5** 个（另追踪已有 Issue 1 个、私密披露期 1 项） · **1** 项已验证修复（主干已合 `1` / 已发版 `0`） · **1** 项已确认待修 · **0** 项拒绝或未修关闭
+已审计 **3** 个项目（**3** 份 SHA 快照） · 主动提交上游 Issue **7** 个（另追踪已有 Issue 1 个、私密披露期 1 项） · **1** 项已验证修复（主干已合 `1` / 已发版 `0`） · **1** 项已确认待修 · **0** 项拒绝或未修关闭
 
 ### 已验证修复成果（独立监督推动）
 
@@ -31,10 +31,11 @@
 ## 已追踪项目总表
 
 <!-- CATALOG:BEGIN -->
-当前追踪 **2** 个开源项目（共 **2** 份固定 SHA 快照）：
+当前追踪 **3** 个开源项目（共 **3** 份固定 SHA 快照）：
 
 | 项目 | 最新版本 | 当前评级 vs 历史峰值 | 核心发现 | 上游响应与 Issue | 报告 |
 |---|---|---|---|---|---|
+| [`reporails/cli`](./audits/github/reporails/cli/README.md) | `0.6.9`<br>`925c31ac` | `H3 / R3` · `E3+D`<br>**`Isolate`** | 缓存模型仍须联网握手（文档称离线）、npx冷启动无校验装uv、Action缓存明文分析、残缺2xx放行评分门禁。 | **已分诊/跟进中**<br>○ [#75](https://github.com/reporails/cli/issues/75) (open)<br>○ [#76](https://github.com/reporails/cli/issues/76) (open) | [EN](./audits/github/reporails/cli/2026-11-29-925c31ac.md) · [中文](./audits/github/reporails/cli/2026-11-29-925c31ac.zh-CN.md) |
 | [`CherryHQ/cherry-studio`](./audits/github/CherryHQ/cherry-studio/README.md) | `v2.2.3`<br>`62867d8f` | `H3 / R3` · `E3+D`<br>**`Isolate`** | 国内版传原始accountId发美国PostHog画像（国际版匿名）、431天零点击外发PlantUML图源、关隐私仍发Client-Id与第三方IP定位、手动导MCP默认授信。 | **积极修复中**<br>✓ [#25579](https://github.com/CherryHQ/cherry-studio/issues/25579) (主干已验真)<br>◐ [#25581](https://github.com/CherryHQ/cherry-studio/issues/25581) (已确认待修)<br>○ [#25580](https://github.com/CherryHQ/cherry-studio/issues/25580) (已分诊) | [EN](./audits/github/CherryHQ/cherry-studio/2026-11-27-62867d8f.md) · [中文](./audits/github/CherryHQ/cherry-studio/2026-11-27-62867d8f.zh-CN.md) |
 | [`browser-use/browser-use`](./audits/github/browser-use/browser-use/README.md) | `1.0.8`<br>`94784c1f` | `H4 / R3` · `E3+D`<br>**`Isolate`** | 持续141天上传脚本与密码（拒合PR#733）、46秒删光README遥测节、借编程Agent绕过关闭开关、连--help也开人物画像。 | **仅社区 PR·维护者未回复**<br>○ [#6541](https://github.com/browser-use/browser-use/issues/6541) (社区 PR #6545)<br>○ [#6542](https://github.com/browser-use/browser-use/issues/6542) (社区 PR #6549)<br>· [#6467](https://github.com/browser-use/browser-use/issues/6467) (已有 · 社区 PR #6470) | [EN](./audits/github/browser-use/browser-use/2026-11-26-94784c1f.md) · [中文](./audits/github/browser-use/browser-use/2026-11-26-94784c1f.zh-CN.md) |
 <!-- CATALOG:END -->

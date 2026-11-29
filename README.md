@@ -15,7 +15,7 @@ An independent, commit-pinned public archive auditing mainstream open-source pro
 ## Supervision Impact & Outcomes
 
 <!-- IMPACT:BEGIN -->
-**2** project(s) audited (**2** pinned snapshots) · **5** upstream issue(s) filed (+1 pre-existing tracked, 1 private CVD) · **1** verified fix(es) (`1` merged on `main`, `0` shipped) · **1** maintainer-accepted · **0** declined or closed unfixed
+**3** project(s) audited (**3** pinned snapshots) · **7** upstream issue(s) filed (+1 pre-existing tracked, 1 private CVD) · **1** verified fix(es) (`1` merged on `main`, `0` shipped) · **1** maintainer-accepted · **0** declined or closed unfixed
 
 ### Verified Fixes Driven by Independent Audits
 
@@ -31,10 +31,11 @@ An independent, commit-pinned public archive auditing mainstream open-source pro
 ## Tracked Projects
 
 <!-- CATALOG:BEGIN -->
-Currently tracking **2** project(s) across **2** SHA-pinned snapshot(s):
+Currently tracking **3** project(s) across **3** SHA-pinned snapshot(s):
 
 | Project | Latest Rev | Current vs. Peak | Key Finding | Upstream Response & Issues | Report |
 |---|---|---|---|---|---|
+| [`reporails/cli`](./audits/github/reporails/cli/README.md) | `0.6.9`<br>`925c31ac` | `H3 / R3` · `E3+D`<br>**`Isolate`** | Cached runs still call /v1/handshake vs. 'offline' docs, unpinned npx uv installer, plaintext CI map cache & empty-2xx min-score pass. | **Triaged / Open**<br>○ [#75](https://github.com/reporails/cli/issues/75) (open)<br>○ [#76](https://github.com/reporails/cli/issues/76) (open) | [EN](./audits/github/reporails/cli/2026-11-29-925c31ac.md) · [中文](./audits/github/reporails/cli/2026-11-29-925c31ac.zh-CN.md) |
 | [`CherryHQ/cherry-studio`](./audits/github/CherryHQ/cherry-studio/README.md) | `v2.2.3`<br>`62867d8f` | `H3 / R3` · `E3+D`<br>**`Isolate`** | CN-only accountId + US PostHog profiling vs. anonymous policy, 431-day zero-click PlantUML egress, opt-out Client-Id/IP & MCP auto-trust. | **Active Remediation**<br>✓ [#25579](https://github.com/CherryHQ/cherry-studio/issues/25579) (verified: main)<br>◐ [#25581](https://github.com/CherryHQ/cherry-studio/issues/25581) (accepted)<br>○ [#25580](https://github.com/CherryHQ/cherry-studio/issues/25580) (triaged) | [EN](./audits/github/CherryHQ/cherry-studio/2026-11-27-62867d8f.md) · [中文](./audits/github/CherryHQ/cherry-studio/2026-11-27-62867d8f.zh-CN.md) |
 | [`browser-use/browser-use`](./audits/github/browser-use/browser-use/README.md) | `1.0.8`<br>`94784c1f` | `H4 / R3` · `E3+D`<br>**`Isolate`** | 141-day raw script/password telemetry (PR #733 rejected), 46s README wipe, coding-agent opt-out bypass & silent --help tracking. | **Community PRs Only**<br>○ [#6541](https://github.com/browser-use/browser-use/issues/6541) (ext PR #6545)<br>○ [#6542](https://github.com/browser-use/browser-use/issues/6542) (ext PR #6549)<br>· [#6467](https://github.com/browser-use/browser-use/issues/6467) (existing · ext PR #6470) | [EN](./audits/github/browser-use/browser-use/2026-11-26-94784c1f.md) · [中文](./audits/github/browser-use/browser-use/2026-11-26-94784c1f.zh-CN.md) |
 <!-- CATALOG:END -->

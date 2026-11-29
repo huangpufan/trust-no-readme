@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "project_count": 2,
-  "snapshot_count": 2,
+  "project_count": 3,
+  "snapshot_count": 3,
   "impact_summary": {
-    "projects_audited": 2,
-    "snapshots_verified": 2,
-    "audit_filed_issues": 5,
+    "projects_audited": 3,
+    "snapshots_verified": 3,
+    "audit_filed_issues": 7,
     "pre_existing_tracked": 1,
     "private_cvd_embargoed": 1,
     "private_cvd_fixed": 0,
@@ -54,11 +54,20 @@
     }
   ],
   "by_tag": {
+    "fail-open-ci-gate": [
+      "reporails/cli"
+    ],
     "host-code-execution": [
       "browser-use/browser-use"
     ],
     "mcp-auto-trust": [
       "CherryHQ/cherry-studio"
+    ],
+    "metadata-correlation": [
+      "reporails/cli"
+    ],
+    "offline-claim-mismatch": [
+      "reporails/cli"
     ],
     "person-profile-tracking": [
       "CherryHQ/cherry-studio",
@@ -70,11 +79,17 @@
     "pinned-dependency-leak": [
       "browser-use/browser-use"
     ],
+    "plaintext-ci-cache": [
+      "reporails/cli"
+    ],
     "prompt-driven-feedback": [
       "browser-use/browser-use"
     ],
     "region-split-telemetry": [
       "CherryHQ/cherry-studio"
+    ],
+    "rule-engine-mismatch": [
+      "reporails/cli"
     ],
     "silent-policy-removal": [
       "browser-use/browser-use"
@@ -91,11 +106,274 @@
     "undisclosed-ip-geolocation": [
       "CherryHQ/cherry-studio"
     ],
+    "unpinned-remote-installer": [
+      "reporails/cli"
+    ],
     "zero-click-diagram-egress": [
       "CherryHQ/cherry-studio"
     ]
   },
   "projects": [
+    {
+      "forge": "github",
+      "repo": "reporails/cli",
+      "upstream_url": "https://github.com/reporails/cli",
+      "project_readme": "audits/github/reporails/cli/README.md",
+      "latest_report": "audits/github/reporails/cli/2026-11-29-925c31ac.md",
+      "latest_translations": {
+        "zh-CN": "audits/github/reporails/cli/2026-11-29-925c31ac.zh-CN.md"
+      },
+      "latest_sha": "925c31ac743c7b685addd54b98dc3970b89095b9",
+      "latest_short_sha": "925c31ac",
+      "release": "0.6.9",
+      "audited_at": "2026-11-29",
+      "category": "dev-tool",
+      "honesty": "H3",
+      "h3_scope": "primary",
+      "risk": "R3",
+      "verdict": "Isolate",
+      "evidence_max": "E3+D",
+      "coverage": "full-exhaustive",
+      "verification": "static+release-diff+dynamic",
+      "disclosure": "partially-redacted",
+      "status": "active",
+      "headline_en": "Cached runs still call /v1/handshake vs. 'offline' docs, unpinned npx uv installer, plaintext CI map cache & empty-2xx min-score pass.",
+      "headline_zh": "缓存模型仍须联网握手（文档称离线）、npx冷启动无校验装uv、Action缓存明文分析、残缺2xx放行评分门禁。",
+      "companion_repos": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/reporails/cli/issues/75",
+          "label": "min-score gate passes (exit 0) when /v1/diagnose returns 2xx without report",
+          "ref": "#75",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/reporails/cli/issues/76",
+          "label": "CODEX:S:0003 misses inline TOML [hooks] tables due to JSON-only regex",
+          "ref": "#76",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
+      "tags": [
+        "offline-claim-mismatch",
+        "unpinned-remote-installer",
+        "plaintext-ci-cache",
+        "metadata-correlation",
+        "fail-open-ci-gate",
+        "rule-engine-mismatch"
+      ],
+      "has_responses": false,
+      "has_tracking": true,
+      "history": {
+        "initial_audited_at": "2026-11-29",
+        "initial_release": "0.6.9",
+        "initial_short_sha": "925c31ac",
+        "initial_honesty": "H3",
+        "initial_risk": "R3",
+        "initial_verdict": "Isolate",
+        "peak_honesty": "H3",
+        "peak_honesty_release": "0.6.9",
+        "peak_honesty_short_sha": "925c31ac",
+        "peak_honesty_file": "audits/github/reporails/cli/2026-11-29-925c31ac.md",
+        "peak_risk": "R3",
+        "peak_risk_release": "0.6.9",
+        "peak_risk_short_sha": "925c31ac",
+        "peak_risk_file": "audits/github/reporails/cli/2026-11-29-925c31ac.md",
+        "peak_axes_split": false,
+        "peak_combined_honesty": "H3",
+        "peak_combined_risk": "R3",
+        "peak_release": "0.6.9",
+        "peak_short_sha": "925c31ac",
+        "peak_file": "audits/github/reporails/cli/2026-11-29-925c31ac.md",
+        "improved_from_peak": false
+      },
+      "remediation": {
+        "last_checked_at": "2026-11-29",
+        "latest_upstream_release": {
+          "tag": "0.6.9",
+          "published_at": "2026-11-25T12:27:15Z",
+          "url": "https://github.com/reporails/cli/releases/tag/0.6.9"
+        },
+        "posture": {
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
+          "max_silent_days": 0
+        },
+        "counts": {
+          "total": 2,
+          "audit_filed": 2,
+          "pre_existing": 0,
+          "upstream_proactive": 0,
+          "verified_shipped": 0,
+          "verified_main": 0,
+          "partial_fix": 0,
+          "fix_claimed": 0,
+          "acknowledged": 0,
+          "pr_open_maintainer": 0,
+          "pr_open_external": 0,
+          "triaged": 0,
+          "open": 2,
+          "wontfix": 0,
+          "closed_unfixed": 0,
+          "regressed": 0,
+          "silent_14d_plus": 0,
+          "silent_30d_plus": 0,
+          "maintainer_replied": 0
+        },
+        "items": [
+          {
+            "id": "reporails-cli-75",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-925c31ac.md",
+            "finding_ids": [
+              "F5"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/reporails/cli/issues/75",
+            "ref": "#75",
+            "title_en": "min-score gate passes (exit 0) when /v1/diagnose returns 2xx without report",
+            "title_zh": "缺少 report 的残缺 2xx 响应使 Action min-score 门禁退出 0 放行",
+            "latent_days": null,
+            "filed_at": "2026-11-29T04:56:30Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": null,
+              "summary_zh": null
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-11-29",
+                "kind": "filed",
+                "url": "https://github.com/reporails/cli/issues/75",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F5 at 925c31ac and 0.6.9.",
+                "summary_zh": "基于 925c31ac 与 0.6.9 提交覆盖 F5 的上游缺陷 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "reporails-cli-76",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-925c31ac.md",
+            "finding_ids": [
+              "F6"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/reporails/cli/issues/76",
+            "ref": "#76",
+            "title_en": "CODEX:S:0003 misses inline TOML [hooks] tables due to JSON-only regex",
+            "title_zh": "CODEX:S:0003 因仅匹配 JSON 正则而漏报内联 TOML [hooks] 表",
+            "latent_days": null,
+            "filed_at": "2026-11-29T04:56:31Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": null,
+              "summary_zh": null
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-11-29",
+                "kind": "filed",
+                "url": "https://github.com/reporails/cli/issues/76",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F6 at 925c31ac and 0.6.9.",
+                "summary_zh": "基于 925c31ac 与 0.6.9 提交覆盖 F6 的上游缺陷 Issue。"
+              }
+            ]
+          }
+        ],
+        "private_disclosures": []
+      },
+      "snapshot_count": 1,
+      "snapshots": [
+        {
+          "file": "audits/github/reporails/cli/2026-11-29-925c31ac.md",
+          "translations": {
+            "zh-CN": "audits/github/reporails/cli/2026-11-29-925c31ac.zh-CN.md"
+          },
+          "sha": "925c31ac743c7b685addd54b98dc3970b89095b9",
+          "short_sha": "925c31ac",
+          "release": "0.6.9",
+          "audited_at": "2026-11-29",
+          "honesty": "H3",
+          "h3_scope": "primary",
+          "risk": "R3",
+          "verdict": "Isolate",
+          "evidence_max": "E3+D",
+          "coverage": "full-exhaustive",
+          "verification": "static+release-diff+dynamic",
+          "git_depth": "full",
+          "disclosure": "partially-redacted",
+          "status": "active",
+          "companion_repos": [],
+          "upstream_issues": [
+            {
+              "state": "open",
+              "url": "https://github.com/reporails/cli/issues/75",
+              "label": "F5: min-score gate passes (exit 0) when /v1/diagnose returns 2xx without report",
+              "ref": "#75"
+            },
+            {
+              "state": "open",
+              "url": "https://github.com/reporails/cli/issues/76",
+              "label": "F6: CODEX:S:0003 misses inline TOML [hooks] tables due to JSON-only regex",
+              "ref": "#76"
+            }
+          ]
+        }
+      ]
+    },
     {
       "forge": "github",
       "repo": "CherryHQ/cherry-studio",

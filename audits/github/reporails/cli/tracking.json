@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "repo": "reporails/cli",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-11-29",
+  "latest_upstream_release": {
+    "tag": "0.6.9",
+    "published_at": "2026-11-25T12:27:15Z",
+    "url": "https://github.com/reporails/cli/releases/tag/0.6.9"
+  },
+  "items": [
+    {
+      "id": "reporails-cli-75",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-925c31ac.md",
+      "finding_ids": [
+        "F5"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/reporails/cli/issues/75",
+      "ref": "#75",
+      "title_en": "min-score gate passes (exit 0) when /v1/diagnose returns 2xx without report",
+      "title_zh": "缺少 report 的残缺 2xx 响应使 Action min-score 门禁退出 0 放行",
+      "latent_days": null,
+      "filed_at": "2026-11-29T04:56:30Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": null,
+        "summary_zh": null
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-11-29",
+          "kind": "filed",
+          "url": "https://github.com/reporails/cli/issues/75",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F5 at 925c31ac and 0.6.9.",
+          "summary_zh": "基于 925c31ac 与 0.6.9 提交覆盖 F5 的上游缺陷 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "reporails-cli-76",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-925c31ac.md",
+      "finding_ids": [
+        "F6"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/reporails/cli/issues/76",
+      "ref": "#76",
+      "title_en": "CODEX:S:0003 misses inline TOML [hooks] tables due to JSON-only regex",
+      "title_zh": "CODEX:S:0003 因仅匹配 JSON 正则而漏报内联 TOML [hooks] 表",
+      "latent_days": null,
+      "filed_at": "2026-11-29T04:56:31Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": null,
+        "summary_zh": null
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-11-29",
+          "kind": "filed",
+          "url": "https://github.com/reporails/cli/issues/76",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F6 at 925c31ac and 0.6.9.",
+          "summary_zh": "基于 925c31ac 与 0.6.9 提交覆盖 F6 的上游缺陷 Issue。"
+        }
+      ]
+    }
+  ],
+  "private_disclosures": []
+}
