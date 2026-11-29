@@ -4,7 +4,7 @@
 
 - **Upstream:** [https://github.com/browser-use/browser-use](https://github.com/browser-use/browser-use)
 - **Latest Audited Revision:** `1.0.8` (`94784c1f`) · **Audited:** 2026-11-26
-- **Current Rating:** `H4` (`h3_scope=primary`) / `R3` · **Evidence:** `E3+D` · **Verdict:** **`Isolate`**
+- **Current Rating:** `H4` 🟥🟥🟥🟥 (`h3_scope=primary`) / `R3` 🟧🟧🟧 · **Evidence:** `E3+D` · **Verdict:** 🟠 **Isolate**
 - **Upstream Response Posture:** **Community PRs Only** (仅社区 PR·维护者未回复) · **Last Checked:** `2026-11-27` · **Latest Upstream Release:** `1.0.9` (2026-11-26)
 - **Category:** `browser-agent` · **Tags:** `telemetry-opt-out-bypass`, `pinned-dependency-leak`, `prompt-driven-feedback`, `person-profile-tracking`, `silent-policy-removal`, `host-code-execution`, `personal-browser-profile`, `temp-file-retention`
 - **Headline (EN):** 141-day raw script/password telemetry (PR #733 rejected), 46s README wipe, coding-agent opt-out bypass & silent --help tracking.
@@ -31,4 +31,4 @@
 
 | Date | Revision | H / R | Evidence | Verdict | Status | Report |
 |---|---|---|---|---|---|---|
-| 2026-11-26 | `1.0.8` · [`94784c1f`](https://github.com/browser-use/browser-use/tree/94784c1f7ecb6b0a5f565b7f9fba59e395b7e048) | `H4 / R3` | `E3+D` | **`Isolate`** | `active` | [EN](./2026-11-26-94784c1f.md) · [中文](./2026-11-26-94784c1f.zh-CN.md) |
+| 2026-11-26 | `1.0.8` · [`94784c1f`](https://github.com/browser-use/browser-use/tree/94784c1f7ecb6b0a5f565b7f9fba59e395b7e048) | `H4` 🟥🟥🟥🟥<br>`R3` 🟧🟧🟧 | `E3+D` | 🟠 **Isolate** | `active` | [EN](./2026-11-26-94784c1f.md) · [中文](./2026-11-26-94784c1f.zh-CN.md) |

@@ -43,6 +43,21 @@ HONESTY_RANK = {"H0": 0, "H1": 1, "H2": 2, "H3": 3, "H4": 4}
 RISK_RANK = {"R0": 0, "R1": 1, "R2": 2, "R3": 3, "R4": 4}
 VERDICT_RANK = {"Adopt": 0, "Adopt with Config": 1, "Isolate": 2, "Avoid": 3}
 
+SEVERITY_BLOCKS: dict[int, str] = {
+    0: "🟩",
+    1: "🟨",
+    2: "🟨🟨",
+    3: "🟧🟧🟧",
+    4: "🟥🟥🟥🟥",
+}
+
+VERDICT_DOTS: dict[str, str] = {
+    "Adopt": "🟢",
+    "Adopt with Config": "🟡",
+    "Isolate": "🟠",
+    "Avoid": "🔴",
+}
+
 # Legacy frontmatter `fixed` has no verified fix_commit proof -> treat as unverified claim only.
 LEGACY_STATE_MAP = {
     "open": ("audit_filed", "open"),
@@ -79,6 +94,24 @@ def safe_md_url(url: Any) -> str:
         return ""
     s = str(url).strip()
     return s.replace(" ", "%20").replace("(", "%28").replace(")", "%29").replace("|", "%7C")
+
+
+def format_axis_meter(code: str | None) -> str:
+    """Format an H0-H4 or R0-R4 rating with green-to-red step blocks (more blocks = worse)."""
+    label = escape_md_cell(code)
+    rank = HONESTY_RANK.get(label, RISK_RANK.get(label))
+    if rank is None:
+        return f"`{label}`" if label else "`n/a`"
+    return f"`{label}` {SEVERITY_BLOCKS[rank]}"
+
+
+def format_verdict_badge(verdict: str | None) -> str:
+    """Format an adoption verdict with its matching semantic color dot."""
+    label = escape_md_cell(verdict)
+    dot = VERDICT_DOTS.get(label)
+    if dot:
+        return f"{dot} **{label}**"
+    return f"**`{label}`**" if label else "`n/a`"
 
 
 def parse_scalar(val: str) -> Any:
@@ -1119,7 +1152,7 @@ def render_project_readme(proj: dict[str, Any]) -> str:
         "",
         f"- **Upstream:** [{proj['upstream_url']}]({safe_md_url(proj['upstream_url'])})",
         f"- **Latest Audited Revision:** {rev} · **Audited:** {proj['audited_at']}",
-        f"- **Current Rating:** `{proj['honesty']}` (`h3_scope={proj['h3_scope']}`) / `{proj['risk']}` · **Evidence:** `{proj['evidence_max']}` · **Verdict:** **`{proj['verdict']}`**",
+        f"- **Current Rating:** {format_axis_meter(proj['honesty'])} (`h3_scope={proj['h3_scope']}`) / {format_axis_meter(proj['risk'])} · **Evidence:** `{proj['evidence_max']}` · **Verdict:** {format_verdict_badge(proj['verdict'])}",
     ]
     if hist["improved_from_peak"] or proj["snapshot_count"] > 1:
         peak_str = format_peak_note(hist, "en", relative_to_project=True)
@@ -1236,8 +1269,8 @@ def render_project_readme(proj: dict[str, Any]) -> str:
         rev_cell = f"`{escape_md_cell(s['release'])}` · {sha_link}" if s.get("release") else sha_link
         rep_cell = format_report_links(s["file"], s["translations"], "en", relative_to_project=True)
         lines.append(
-            f"| {s['audited_at']} | {rev_cell} | `{s['honesty']} / {s['risk']}` | `{s['evidence_max']}` | "
-            f"**`{s['verdict']}`** | `{s['status']}` | {rep_cell} |"
+            f"| {s['audited_at']} | {rev_cell} | {format_axis_meter(s['honesty'])}<br>{format_axis_meter(s['risk'])} | `{s['evidence_max']}` | "
+            f"{format_verdict_badge(s['verdict'])} | `{s['status']}` | {rep_cell} |"
         )
     return "\n".join(lines) + "\n"
 
@@ -1258,7 +1291,11 @@ def render_root_table(catalog: dict[str, Any], lang: str) -> str:
         ]
         for p in projects:
             rev = f"`{escape_md_cell(p['release'])}`<br>`{p['latest_short_sha']}`" if p.get("release") else f"`{p['latest_short_sha']}`"
-            rating = f"`{p['honesty']} / {p['risk']}` · `{p['evidence_max']}`<br>**`{p['verdict']}`**"
+            rating = (
+                f"{format_axis_meter(p['honesty'])}<br>"
+                f"{format_axis_meter(p['risk'])}<br>"
+                f"{format_verdict_badge(p['verdict'])} · `{escape_md_cell(p['evidence_max'])}`"
+            )
             hist = p["history"]
             if hist["improved_from_peak"]:
                 rating += f"<br>{format_peak_note(hist, 'zh')}"
@@ -1283,7 +1320,11 @@ def render_root_table(catalog: dict[str, Any], lang: str) -> str:
     ]
     for p in projects:
         rev = f"`{escape_md_cell(p['release'])}`<br>`{p['latest_short_sha']}`" if p.get("release") else f"`{p['latest_short_sha']}`"
-        rating = f"`{p['honesty']} / {p['risk']}` · `{p['evidence_max']}`<br>**`{p['verdict']}`**"
+        rating = (
+            f"{format_axis_meter(p['honesty'])}<br>"
+            f"{format_axis_meter(p['risk'])}<br>"
+            f"{format_verdict_badge(p['verdict'])} · `{escape_md_cell(p['evidence_max'])}`"
+        )
         hist = p["history"]
         if hist["improved_from_peak"]:
             rating += f"<br>{format_peak_note(hist, 'en')}"

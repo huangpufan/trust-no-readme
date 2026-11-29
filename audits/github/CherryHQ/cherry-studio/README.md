@@ -4,7 +4,7 @@
 
 - **Upstream:** [https://github.com/CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
 - **Latest Audited Revision:** `v2.2.3` (`62867d8f`) · **Audited:** 2026-11-27
-- **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3+D` · **Verdict:** **`Isolate`**
+- **Current Rating:** `H3` 🟧🟧🟧 (`h3_scope=primary`) / `R3` 🟧🟧🟧 · **Evidence:** `E3+D` · **Verdict:** 🟠 **Isolate**
 - **Upstream Response Posture:** **Active Remediation** (积极修复中) · **Last Checked:** `2026-11-27` · **Latest Upstream Release:** `v2.2.3` (2026-11-19)
 - **Category:** `desktop-client` · **Tags:** `person-profile-tracking`, `region-split-telemetry`, `zero-click-diagram-egress`, `telemetry-opt-out-gap`, `undisclosed-ip-geolocation`, `mcp-auto-trust`
 - **Headline (EN):** CN-only accountId + US PostHog profiling vs. anonymous policy, 431-day zero-click PlantUML egress, opt-out Client-Id/IP & MCP auto-trust.
@@ -40,4 +40,4 @@
 
 | Date | Revision | H / R | Evidence | Verdict | Status | Report |
 |---|---|---|---|---|---|---|
-| 2026-11-27 | `v2.2.3` · [`62867d8f`](https://github.com/CherryHQ/cherry-studio/tree/62867d8f0047919e37a1cd05315057d5cfcec09e) | `H3 / R3` | `E3+D` | **`Isolate`** | `active` | [EN](./2026-11-27-62867d8f.md) · [中文](./2026-11-27-62867d8f.zh-CN.md) |
+| 2026-11-27 | `v2.2.3` · [`62867d8f`](https://github.com/CherryHQ/cherry-studio/tree/62867d8f0047919e37a1cd05315057d5cfcec09e) | `H3` 🟧🟧🟧<br>`R3` 🟧🟧🟧 | `E3+D` | 🟠 **Isolate** | `active` | [EN](./2026-11-27-62867d8f.md) · [中文](./2026-11-27-62867d8f.zh-CN.md) |

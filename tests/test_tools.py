@@ -1361,6 +1361,61 @@ class TestTrustNoReadmeTools(unittest.TestCase):
             payload = json.loads(proc.stdout)
             self.assertFalse(payload["ok"])
 
+    def test_severity_blocks_and_verdict_dots_rendering(self) -> None:
+        self.assertEqual(build_index.format_axis_meter("H0"), "`H0` 🟩")
+        self.assertEqual(build_index.format_axis_meter("H1"), "`H1` 🟨")
+        self.assertEqual(build_index.format_axis_meter("H2"), "`H2` 🟨🟨")
+        self.assertEqual(build_index.format_axis_meter("H3"), "`H3` 🟧🟧🟧")
+        self.assertEqual(build_index.format_axis_meter("H4"), "`H4` 🟥🟥🟥🟥")
+        self.assertEqual(build_index.format_axis_meter("R0"), "`R0` 🟩")
+        self.assertEqual(build_index.format_axis_meter("R4"), "`R4` 🟥🟥🟥🟥")
+        self.assertEqual(build_index.format_verdict_badge("Adopt"), "🟢 **Adopt**")
+        self.assertEqual(build_index.format_verdict_badge("Adopt with Config"), "🟡 **Adopt with Config**")
+        self.assertEqual(build_index.format_verdict_badge("Isolate"), "🟠 **Isolate**")
+        self.assertEqual(build_index.format_verdict_badge("Avoid"), "🔴 **Avoid**")
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            sha1 = "a" * 40
+            sha2 = "b" * 40
+            (root / "README.md").write_text(
+                f"{build_index.IMPACT_BEGIN}\n{build_index.IMPACT_END}\n{build_index.CATALOG_BEGIN}\n{build_index.CATALOG_END}\n",
+                encoding="utf-8",
+            )
+            (root / "README.zh-CN.md").write_text(
+                f"{build_index.IMPACT_BEGIN}\n{build_index.IMPACT_END}\n{build_index.CATALOG_BEGIN}\n{build_index.CATALOG_END}\n",
+                encoding="utf-8",
+            )
+            snap_dir = root / "audits" / "github" / "acme" / "widget"
+            snap_dir.mkdir(parents=True, exist_ok=True)
+            (snap_dir / f"2026-11-20-{sha1[:8]}.md").write_text(
+                _valid_snapshot(sha1, audited_at="2026-11-20", release="v1.0.0", honesty="H4", risk="R4", verdict="Avoid"),
+                encoding="utf-8",
+            )
+            (snap_dir / f"2026-11-28-{sha2[:8]}.md").write_text(
+                _valid_snapshot(sha2, audited_at="2026-11-28", release="v2.0.0", honesty="H0", h3_scope="none", risk="R1", verdict="Adopt"),
+                encoding="utf-8",
+            )
+            catalog, _ = build_index.sync_indexes(root_dir=root, check_only=False)
+            proj = catalog["projects"][0]
+            # Machine-readable catalog stays pure (no emoji injected into schema fields)
+            self.assertEqual(proj["honesty"], "H0")
+            self.assertEqual(proj["risk"], "R1")
+            self.assertEqual(proj["verdict"], "Adopt")
+
+            readme_en = (root / "README.md").read_text(encoding="utf-8")
+            readme_zh = (root / "README.zh-CN.md").read_text(encoding="utf-8")
+            proj_md = (root / "audits" / "github" / "acme" / "widget" / "README.md").read_text(encoding="utf-8")
+
+            expected_cell = "`H0` 🟩<br>`R1` 🟨<br>🟢 **Adopt** · `E3+D`"
+            self.assertIn(expected_cell, readme_en)
+            self.assertIn(expected_cell, readme_zh)
+            self.assertIn("_(peak `H4/R4` @ v1.0.0)_", readme_en)
+            self.assertIn("_(历史峰值 `H4/R4` @ v1.0.0)_", readme_zh)
+            self.assertIn("**Current Rating:** `H0` 🟩 (`h3_scope=none`) / `R1` 🟨 · **Evidence:** `E3+D` · **Verdict:** 🟢 **Adopt**", proj_md)
+            self.assertIn("| `H4` 🟥🟥🟥🟥<br>`R4` 🟥🟥🟥🟥 | `E3+D` | 🔴 **Avoid** |", proj_md)
+            self.assertIn("| `H0` 🟩<br>`R1` 🟨 | `E3+D` | 🟢 **Adopt** |", proj_md)
+
 
 if __name__ == "__main__":
     unittest.main()
