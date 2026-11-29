@@ -1361,18 +1361,29 @@ class TestTrustNoReadmeTools(unittest.TestCase):
             payload = json.loads(proc.stdout)
             self.assertFalse(payload["ok"])
 
-    def test_severity_blocks_and_verdict_dots_rendering(self) -> None:
-        self.assertEqual(build_index.format_axis_meter("H0"), "`H0` 🟩")
-        self.assertEqual(build_index.format_axis_meter("H1"), "`H1` 🟨")
-        self.assertEqual(build_index.format_axis_meter("H2"), "`H2` 🟨🟨")
-        self.assertEqual(build_index.format_axis_meter("H3"), "`H3` 🟧🟧🟧")
-        self.assertEqual(build_index.format_axis_meter("H4"), "`H4` 🟥🟥🟥🟥")
-        self.assertEqual(build_index.format_axis_meter("R0"), "`R0` 🟩")
-        self.assertEqual(build_index.format_axis_meter("R4"), "`R4` 🟥🟥🟥🟥")
-        self.assertEqual(build_index.format_verdict_badge("Adopt"), "🟢 **Adopt**")
-        self.assertEqual(build_index.format_verdict_badge("Adopt with Config"), "🟡 **Adopt with Config**")
-        self.assertEqual(build_index.format_verdict_badge("Isolate"), "🟠 **Isolate**")
-        self.assertEqual(build_index.format_verdict_badge("Avoid"), "🔴 **Avoid**")
+    def test_severity_svg_badges_and_five_column_layout(self) -> None:
+        assets = build_index.build_badge_assets()
+        self.assertEqual(len(assets), 14)
+        for name, svg in assets.items():
+            self.assertTrue(name.endswith(".svg"))
+            self.assertTrue(svg.startswith("<svg ") and svg.endswith("</svg>\n"))
+
+        self.assertEqual(
+            build_index.format_axis_meter("H4"),
+            '<img src="./assets/badges/h4.svg" alt="H4" width="74" height="20">',
+        )
+        self.assertEqual(
+            build_index.format_axis_meter("R0", "../../../../assets/badges"),
+            '<img src="../../../../assets/badges/r0.svg" alt="R0" width="74" height="20">',
+        )
+        self.assertEqual(
+            build_index.format_verdict_badge("Isolate"),
+            '<img src="./assets/badges/verdict-isolate.svg" alt="Isolate" width="66" height="20">',
+        )
+        self.assertEqual(
+            build_index.format_verdict_badge("Adopt with Config"),
+            '<img src="./assets/badges/verdict-adopt-with-config.svg" alt="Adopt with Config" width="132" height="20">',
+        )
 
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
@@ -1398,23 +1409,44 @@ class TestTrustNoReadmeTools(unittest.TestCase):
             )
             catalog, _ = build_index.sync_indexes(root_dir=root, check_only=False)
             proj = catalog["projects"][0]
-            # Machine-readable catalog stays pure (no emoji injected into schema fields)
+            # Machine-readable catalog stays pure (no HTML/SVG injected into schema fields)
             self.assertEqual(proj["honesty"], "H0")
             self.assertEqual(proj["risk"], "R1")
             self.assertEqual(proj["verdict"], "Adopt")
+
+            # All 14 SVG assets generated cleanly under assets/badges/
+            for name in assets:
+                self.assertTrue((root / "assets" / "badges" / name).is_file(), f"Missing {name}")
 
             readme_en = (root / "README.md").read_text(encoding="utf-8")
             readme_zh = (root / "README.zh-CN.md").read_text(encoding="utf-8")
             proj_md = (root / "audits" / "github" / "acme" / "widget" / "README.md").read_text(encoding="utf-8")
 
-            expected_cell = "`H0` 🟩<br>`R1` 🟨<br>🟢 **Adopt** · `E3+D`"
+            # 5-column layout (Latest Rev merged into Project column)
+            self.assertIn("| Project | Current vs. Peak | Key Finding | Upstream Response & Issues | Report |", readme_en)
+            self.assertIn("| 项目 | 当前评级 vs 历史峰值 | 核心发现 | 上游响应与 Issue | 报告 |", readme_zh)
+            self.assertIn(f"[`acme/widget`](./audits/github/acme/widget/README.md)<br>`v2.0.0` · `{sha2[:8]}`", readme_en)
+
+            expected_cell = (
+                '<img src="./assets/badges/h0.svg" alt="H0" width="74" height="20">&#160;'
+                '<img src="./assets/badges/r1.svg" alt="R1" width="74" height="20"><br>'
+                '<img src="./assets/badges/verdict-adopt.svg" alt="Adopt" width="62" height="20"> · `E3+D`'
+            )
             self.assertIn(expected_cell, readme_en)
             self.assertIn(expected_cell, readme_zh)
             self.assertIn("_(peak `H4/R4` @ v1.0.0)_", readme_en)
             self.assertIn("_(历史峰值 `H4/R4` @ v1.0.0)_", readme_zh)
-            self.assertIn("**Current Rating:** `H0` 🟩 (`h3_scope=none`) / `R1` 🟨 · **Evidence:** `E3+D` · **Verdict:** 🟢 **Adopt**", proj_md)
-            self.assertIn("| `H4` 🟥🟥🟥🟥<br>`R4` 🟥🟥🟥🟥 | `E3+D` | 🔴 **Avoid** |", proj_md)
-            self.assertIn("| `H0` 🟩<br>`R1` 🟨 | `E3+D` | 🟢 **Adopt** |", proj_md)
+            self.assertIn(
+                '<img src="../../../../assets/badges/h0.svg" alt="H0" width="74" height="20"> (`h3_scope=none`) '
+                '<img src="../../../../assets/badges/r1.svg" alt="R1" width="74" height="20">',
+                proj_md,
+            )
+            self.assertIn(
+                '| <img src="../../../../assets/badges/h4.svg" alt="H4" width="74" height="20">&#160;'
+                '<img src="../../../../assets/badges/r4.svg" alt="R4" width="74" height="20"> | `E3+D` | '
+                '<img src="../../../../assets/badges/verdict-avoid.svg" alt="Avoid" width="58" height="20"> |',
+                proj_md,
+            )
 
 
 if __name__ == "__main__":

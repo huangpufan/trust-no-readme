@@ -43,20 +43,25 @@ HONESTY_RANK = {"H0": 0, "H1": 1, "H2": 2, "H3": 3, "H4": 4}
 RISK_RANK = {"R0": 0, "R1": 1, "R2": 2, "R3": 3, "R4": 4}
 VERDICT_RANK = {"Adopt": 0, "Adopt with Config": 1, "Isolate": 2, "Avoid": 3}
 
-SEVERITY_BLOCKS: dict[int, str] = {
-    0: "🟩",
-    1: "🟨",
-    2: "🟨🟨",
-    3: "🟧🟧🟧",
-    4: "🟥🟥🟥🟥",
+# (color, filled_slots_out_of_4)
+SEVERITY_STYLE: dict[int, tuple[str, int]] = {
+    0: ("#2ea043", 1),
+    1: ("#d29922", 1),
+    2: ("#d29922", 2),
+    3: ("#e16f24", 3),
+    4: ("#e5484d", 4),
 }
 
-VERDICT_DOTS: dict[str, str] = {
-    "Adopt": "🟢",
-    "Adopt with Config": "🟡",
-    "Isolate": "🟠",
-    "Avoid": "🔴",
+# verdict -> (filename_slug, color, fill_bg, stroke_border, width_px)
+VERDICT_STYLE: dict[str, tuple[str, str, str, str, int]] = {
+    "Adopt": ("verdict-adopt", "#2ea043", "rgba(46,160,67,0.14)", "rgba(46,160,67,0.45)", 62),
+    "Adopt with Config": ("verdict-adopt-with-config", "#d29922", "rgba(210,153,34,0.14)", "rgba(210,153,34,0.45)", 132),
+    "Isolate": ("verdict-isolate", "#e16f24", "rgba(225,111,36,0.14)", "rgba(225,111,36,0.45)", 66),
+    "Avoid": ("verdict-avoid", "#e5484d", "rgba(229,72,77,0.14)", "rgba(229,72,77,0.45)", 58),
 }
+
+AXIS_BADGE_WIDTH = 74
+BADGE_HEIGHT = 20
 
 # Legacy frontmatter `fixed` has no verified fix_commit proof -> treat as unverified claim only.
 LEGACY_STATE_MAP = {
@@ -96,21 +101,70 @@ def safe_md_url(url: Any) -> str:
     return s.replace(" ", "%20").replace("(", "%28").replace(")", "%29").replace("|", "%7C")
 
 
-def format_axis_meter(code: str | None) -> str:
-    """Format an H0-H4 or R0-R4 rating with green-to-red step blocks (more blocks = worse)."""
+def render_axis_badge_svg(code: str, rank: int) -> str:
+    """Render a compact 74x20 light/dark-compatible SVG severity meter for H0-H4 / R0-R4."""
+    color, filled = SEVERITY_STYLE[rank]
+    slots: list[str] = []
+    for idx in range(4):
+        x = 30 + idx * 10
+        fill = color if idx < filled else "rgba(128,128,128,0.22)"
+        slots.append(f'  <rect x="{x}" y="5" width="7" height="10" rx="2" fill="{fill}"/>')
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{AXIS_BADGE_WIDTH}" height="{BADGE_HEIGHT}" '
+        f'viewBox="0 0 {AXIS_BADGE_WIDTH} {BADGE_HEIGHT}" role="img" aria-label="{code}">\n'
+        f'  <rect x="0.5" y="0.5" width="{AXIS_BADGE_WIDTH - 1}" height="{BADGE_HEIGHT - 1}" rx="4" '
+        f'fill="rgba(128,128,128,0.10)" stroke="rgba(128,128,128,0.28)"/>\n'
+        f'  <text x="7.5" y="14" fill="{color}" '
+        f'font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" '
+        f'font-size="11" font-weight="700">{code}</text>\n'
+        + "\n".join(slots)
+        + "\n</svg>\n"
+    )
+
+
+def render_verdict_badge_svg(label: str, color: str, bg: str, border: str, width: int) -> str:
+    """Render a compact GitHub-label-style SVG pill for an adoption verdict."""
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{BADGE_HEIGHT}" '
+        f'viewBox="0 0 {width} {BADGE_HEIGHT}" role="img" aria-label="{label}">\n'
+        f'  <rect x="0.5" y="0.5" width="{width - 1}" height="{BADGE_HEIGHT - 1}" rx="10" '
+        f'fill="{bg}" stroke="{border}"/>\n'
+        f'  <circle cx="11" cy="10" r="3" fill="{color}"/>\n'
+        f'  <text x="19" y="13.8" fill="{color}" '
+        f'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" '
+        f'font-size="11" font-weight="600">{label}</text>\n'
+        f"</svg>\n"
+    )
+
+
+def build_badge_assets() -> dict[str, str]:
+    """Generate the full deterministic set of static SVG rating badges under assets/badges/."""
+    assets: dict[str, str] = {}
+    for code, rank in HONESTY_RANK.items():
+        assets[f"{code.lower()}.svg"] = render_axis_badge_svg(code, rank)
+    for code, rank in RISK_RANK.items():
+        assets[f"{code.lower()}.svg"] = render_axis_badge_svg(code, rank)
+    for label, (slug, color, bg, border, width) in VERDICT_STYLE.items():
+        assets[f"{slug}.svg"] = render_verdict_badge_svg(label, color, bg, border, width)
+    return assets
+
+
+def format_axis_meter(code: str | None, asset_prefix: str = "./assets/badges") -> str:
+    """Format an H0-H4 or R0-R4 rating as a local static SVG meter."""
     label = escape_md_cell(code)
     rank = HONESTY_RANK.get(label, RISK_RANK.get(label))
     if rank is None:
         return f"`{label}`" if label else "`n/a`"
-    return f"`{label}` {SEVERITY_BLOCKS[rank]}"
+    return f'<img src="{asset_prefix}/{label.lower()}.svg" alt="{label}" width="{AXIS_BADGE_WIDTH}" height="{BADGE_HEIGHT}">'
 
 
-def format_verdict_badge(verdict: str | None) -> str:
-    """Format an adoption verdict with its matching semantic color dot."""
+def format_verdict_badge(verdict: str | None, asset_prefix: str = "./assets/badges") -> str:
+    """Format an adoption verdict as a local static SVG pill."""
     label = escape_md_cell(verdict)
-    dot = VERDICT_DOTS.get(label)
-    if dot:
-        return f"{dot} **{label}**"
+    spec = VERDICT_STYLE.get(label)
+    if spec:
+        slug, _color, _bg, _border, width = spec
+        return f'<img src="{asset_prefix}/{slug}.svg" alt="{label}" width="{width}" height="{BADGE_HEIGHT}">'
     return f"**`{label}`**" if label else "`n/a`"
 
 
@@ -1145,6 +1199,7 @@ def render_project_readme(proj: dict[str, Any]) -> str:
     rem_block = proj["remediation"]
     posture = rem_block["posture"]
 
+    badge_prefix = "../../../../assets/badges"
     lines = [
         "<!-- AUTO-GENERATED by tools/build_index.py (DO NOT HAND-EDIT) -->",
         "",
@@ -1152,7 +1207,7 @@ def render_project_readme(proj: dict[str, Any]) -> str:
         "",
         f"- **Upstream:** [{proj['upstream_url']}]({safe_md_url(proj['upstream_url'])})",
         f"- **Latest Audited Revision:** {rev} · **Audited:** {proj['audited_at']}",
-        f"- **Current Rating:** {format_axis_meter(proj['honesty'])} (`h3_scope={proj['h3_scope']}`) / {format_axis_meter(proj['risk'])} · **Evidence:** `{proj['evidence_max']}` · **Verdict:** {format_verdict_badge(proj['verdict'])}",
+        f"- **Current Rating:** {format_axis_meter(proj['honesty'], badge_prefix)} (`h3_scope={proj['h3_scope']}`) {format_axis_meter(proj['risk'], badge_prefix)} · **Evidence:** `{proj['evidence_max']}` · **Verdict:** {format_verdict_badge(proj['verdict'], badge_prefix)}",
     ]
     if hist["improved_from_peak"] or proj["snapshot_count"] > 1:
         peak_str = format_peak_note(hist, "en", relative_to_project=True)
@@ -1269,8 +1324,8 @@ def render_project_readme(proj: dict[str, Any]) -> str:
         rev_cell = f"`{escape_md_cell(s['release'])}` · {sha_link}" if s.get("release") else sha_link
         rep_cell = format_report_links(s["file"], s["translations"], "en", relative_to_project=True)
         lines.append(
-            f"| {s['audited_at']} | {rev_cell} | {format_axis_meter(s['honesty'])}<br>{format_axis_meter(s['risk'])} | `{s['evidence_max']}` | "
-            f"{format_verdict_badge(s['verdict'])} | `{s['status']}` | {rep_cell} |"
+            f"| {s['audited_at']} | {rev_cell} | {format_axis_meter(s['honesty'], badge_prefix)}&#160;{format_axis_meter(s['risk'], badge_prefix)} | `{s['evidence_max']}` | "
+            f"{format_verdict_badge(s['verdict'], badge_prefix)} | `{s['status']}` | {rep_cell} |"
         )
     return "\n".join(lines) + "\n"
 
@@ -1286,14 +1341,14 @@ def render_root_table(catalog: dict[str, Any], lang: str) -> str:
         lines = [
             f"当前追踪 **{catalog['project_count']}** 个开源项目（共 **{catalog['snapshot_count']}** 份固定 SHA 快照）：",
             "",
-            "| 项目 | 最新版本 | 当前评级 vs 历史峰值 | 核心发现 | 上游响应与 Issue | 报告 |",
-            "|---|---|---|---|---|---|",
+            "| 项目 | 当前评级 vs 历史峰值 | 核心发现 | 上游响应与 Issue | 报告 |",
+            "|---|---|---|---|---|",
         ]
         for p in projects:
-            rev = f"`{escape_md_cell(p['release'])}`<br>`{p['latest_short_sha']}`" if p.get("release") else f"`{p['latest_short_sha']}`"
+            rev = f"`{escape_md_cell(p['release'])}` · `{p['latest_short_sha']}`" if p.get("release") else f"`{p['latest_short_sha']}`"
+            proj_cell = f"[`{escape_md_cell(p['repo'])}`](./{safe_md_url(p['project_readme'])})<br>{rev}"
             rating = (
-                f"{format_axis_meter(p['honesty'])}<br>"
-                f"{format_axis_meter(p['risk'])}<br>"
+                f"{format_axis_meter(p['honesty'])}&#160;{format_axis_meter(p['risk'])}<br>"
                 f"{format_verdict_badge(p['verdict'])} · `{escape_md_cell(p['evidence_max'])}`"
             )
             hist = p["history"]
@@ -1308,21 +1363,21 @@ def render_root_table(catalog: dict[str, Any], lang: str) -> str:
                 project_readme=p["project_readme"],
             )
             lines.append(
-                f"| [`{escape_md_cell(p['repo'])}`](./{safe_md_url(p['project_readme'])}) | {rev} | {rating} | {escape_md_cell(p['headline_zh'])} | {issues} | {rep} |"
+                f"| {proj_cell} | {rating} | {escape_md_cell(p['headline_zh'])} | {issues} | {rep} |"
             )
         return "\n".join(lines)
 
     lines = [
         f"Currently tracking **{catalog['project_count']}** project(s) across **{catalog['snapshot_count']}** SHA-pinned snapshot(s):",
         "",
-        "| Project | Latest Rev | Current vs. Peak | Key Finding | Upstream Response & Issues | Report |",
-        "|---|---|---|---|---|---|",
+        "| Project | Current vs. Peak | Key Finding | Upstream Response & Issues | Report |",
+        "|---|---|---|---|---|",
     ]
     for p in projects:
-        rev = f"`{escape_md_cell(p['release'])}`<br>`{p['latest_short_sha']}`" if p.get("release") else f"`{p['latest_short_sha']}`"
+        rev = f"`{escape_md_cell(p['release'])}` · `{p['latest_short_sha']}`" if p.get("release") else f"`{p['latest_short_sha']}`"
+        proj_cell = f"[`{escape_md_cell(p['repo'])}`](./{safe_md_url(p['project_readme'])})<br>{rev}"
         rating = (
-            f"{format_axis_meter(p['honesty'])}<br>"
-            f"{format_axis_meter(p['risk'])}<br>"
+            f"{format_axis_meter(p['honesty'])}&#160;{format_axis_meter(p['risk'])}<br>"
             f"{format_verdict_badge(p['verdict'])} · `{escape_md_cell(p['evidence_max'])}`"
         )
         hist = p["history"]
@@ -1337,7 +1392,7 @@ def render_root_table(catalog: dict[str, Any], lang: str) -> str:
             project_readme=p["project_readme"],
         )
         lines.append(
-            f"| [`{escape_md_cell(p['repo'])}`](./{safe_md_url(p['project_readme'])}) | {rev} | {rating} | {escape_md_cell(p['headline_en'])} | {issues} | {rep} |"
+            f"| {proj_cell} | {rating} | {escape_md_cell(p['headline_en'])} | {issues} | {rep} |"
         )
     return "\n".join(lines)
 
@@ -1395,6 +1450,9 @@ def sync_indexes(root_dir: Path = ROOT, check_only: bool = False) -> tuple[dict[
         readme_en: render_root_readme(readme_en, catalog, "en"),
         readme_zh: render_root_readme(readme_zh, catalog, "zh"),
     }
+    badges_dir = root_dir / "assets" / "badges"
+    for filename, svg_content in build_badge_assets().items():
+        desired[badges_dir / filename] = svg_content
     for p in catalog["projects"]:
         desired[root_dir / p["project_readme"]] = render_project_readme(p)
 
