@@ -4,7 +4,7 @@
 
 - **Upstream:** [https://github.com/CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
 - **Latest Audited Revision:** `v2.2.3` (`62867d8f`) · **Audited:** 2026-11-27
-- **Current Rating:** <img src="../../../../assets/badges/h3.svg" alt="H3" width="74" height="20"> (`h3_scope=primary`) <img src="../../../../assets/badges/r3.svg" alt="R3" width="74" height="20"> · **Evidence:** `E3+D` · **Verdict:** <img src="../../../../assets/badges/verdict-isolate.svg" alt="Isolate" width="66" height="20">
+- **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3+D` · **Verdict:** **`Isolate`**
 - **Upstream Response Posture:** **Active Remediation** (积极修复中) · **Last Checked:** `2026-11-27` · **Latest Upstream Release:** `v2.2.3` (2026-11-19)
 - **Category:** `desktop-client` · **Tags:** `person-profile-tracking`, `region-split-telemetry`, `zero-click-diagram-egress`, `telemetry-opt-out-gap`, `undisclosed-ip-geolocation`, `mcp-auto-trust`
 - **Headline (EN):** CN-only accountId + US PostHog profiling vs. anonymous policy, 431-day zero-click PlantUML egress, opt-out Client-Id/IP & MCP auto-trust.
@@ -38,6 +38,6 @@
 
 ## Audit Snapshots (Newest First)
 
-| Date | Revision | H / R | Evidence | Verdict | Status | Report |
-|---|---|---|---|---|---|---|
-| 2026-11-27 | `v2.2.3` · [`62867d8f`](https://github.com/CherryHQ/cherry-studio/tree/62867d8f0047919e37a1cd05315057d5cfcec09e) | <img src="../../../../assets/badges/h3.svg" alt="H3" width="74" height="20">&#160;<img src="../../../../assets/badges/r3.svg" alt="R3" width="74" height="20"> | `E3+D` | <img src="../../../../assets/badges/verdict-isolate.svg" alt="Isolate" width="66" height="20"> | `active` | [EN](./2026-11-27-62867d8f.md) · [中文](./2026-11-27-62867d8f.zh-CN.md) |
+| Date | Revision | Rating | Status | Report |
+|---|---|---|---|---|
+| 2026-11-27 | `v2.2.3` · [`62867d8f`](https://github.com/CherryHQ/cherry-studio/tree/62867d8f0047919e37a1cd05315057d5cfcec09e) | <img src="../../../../assets/badges/card-h3-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H3 / R3 · E3+D) | Peak H3/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-27-62867d8f.md) · [中文](./2026-11-27-62867d8f.zh-CN.md) |

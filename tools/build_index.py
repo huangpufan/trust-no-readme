@@ -52,16 +52,16 @@ SEVERITY_STYLE: dict[int, tuple[str, int]] = {
     4: ("#e5484d", 4),
 }
 
-# verdict -> (filename_slug, color, fill_bg, stroke_border, width_px)
-VERDICT_STYLE: dict[str, tuple[str, str, str, str, int]] = {
-    "Adopt": ("verdict-adopt", "#2ea043", "rgba(46,160,67,0.14)", "rgba(46,160,67,0.45)", 62),
-    "Adopt with Config": ("verdict-adopt-with-config", "#d29922", "rgba(210,153,34,0.14)", "rgba(210,153,34,0.45)", 132),
-    "Isolate": ("verdict-isolate", "#e16f24", "rgba(225,111,36,0.14)", "rgba(225,111,36,0.45)", 66),
-    "Avoid": ("verdict-avoid", "#e5484d", "rgba(229,72,77,0.14)", "rgba(229,72,77,0.45)", 58),
+# verdict -> (filename_slug, color, header_tint_rgba)
+VERDICT_STYLE: dict[str, tuple[str, str, str]] = {
+    "Adopt": ("adopt", "#2ea043", "rgba(46,160,67,0.12)"),
+    "Adopt with Config": ("adopt-with-config", "#d29922", "rgba(210,153,34,0.12)"),
+    "Isolate": ("isolate", "#e16f24", "rgba(225,111,36,0.12)"),
+    "Avoid": ("avoid", "#e5484d", "rgba(229,72,77,0.12)"),
 }
 
-AXIS_BADGE_WIDTH = 74
-BADGE_HEIGHT = 20
+CARD_WIDTH = 192
+CARD_HEIGHT = 82
 
 # Legacy frontmatter `fixed` has no verified fix_commit proof -> treat as unverified claim only.
 LEGACY_STATE_MAP = {
@@ -101,71 +101,162 @@ def safe_md_url(url: Any) -> str:
     return s.replace(" ", "%20").replace("(", "%28").replace(")", "%29").replace("|", "%7C")
 
 
-def render_axis_badge_svg(code: str, rank: int) -> str:
-    """Render a compact 74x20 light/dark-compatible SVG severity meter for H0-H4 / R0-R4."""
-    color, filled = SEVERITY_STYLE[rank]
-    slots: list[str] = []
-    for idx in range(4):
-        x = 30 + idx * 10
-        fill = color if idx < filled else "rgba(128,128,128,0.22)"
-        slots.append(f'  <rect x="{x}" y="5" width="7" height="10" rx="2" fill="{fill}"/>')
-    return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{AXIS_BADGE_WIDTH}" height="{BADGE_HEIGHT}" '
-        f'viewBox="0 0 {AXIS_BADGE_WIDTH} {BADGE_HEIGHT}" role="img" aria-label="{code}">\n'
-        f'  <rect x="0.5" y="0.5" width="{AXIS_BADGE_WIDTH - 1}" height="{BADGE_HEIGHT - 1}" rx="4" '
-        f'fill="rgba(128,128,128,0.10)" stroke="rgba(128,128,128,0.28)"/>\n'
-        f'  <text x="7.5" y="14" fill="{color}" '
-        f'font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" '
-        f'font-size="11" font-weight="700">{code}</text>\n'
-        + "\n".join(slots)
-        + "\n</svg>\n"
-    )
+def _slugify_token(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", str(text).lower()) or "na"
 
 
-def render_verdict_badge_svg(label: str, color: str, bg: str, border: str, width: int) -> str:
-    """Render a compact GitHub-label-style SVG pill for an adoption verdict."""
+def _peak_footer_spec(hist: dict[str, Any] | None, honesty: str, risk: str) -> tuple[str, str, bool]:
+    """Return (footer_text, slug_token, improved) for the card's Peak comparison row."""
+    if not hist or not hist.get("improved_from_peak"):
+        return f"{honesty}/{risk} (at peak)", "atpeak", False
+    if not hist.get("peak_axes_split"):
+        rev = str(hist.get("peak_release") or hist.get("peak_short_sha") or "").strip()
+        rev_short = rev[:14]
+        text = f"{hist['peak_honesty']}/{hist['peak_risk']} @ {rev_short}" if rev_short else f"{hist['peak_honesty']}/{hist['peak_risk']}"
+        slug = f"peak-{_slugify_token(hist['peak_honesty'])}-{_slugify_token(hist['peak_risk'])}-{_slugify_token(rev_short)}"
+        return text, slug, True
+    h_rev = str(hist.get("peak_honesty_release") or hist.get("peak_honesty_short_sha") or "").strip()[:8]
+    r_rev = str(hist.get("peak_risk_release") or hist.get("peak_risk_short_sha") or "").strip()[:8]
+    text = f"{hist['peak_honesty']}@{h_rev}, {hist['peak_risk']}@{r_rev}"
+    slug = f"peak-{_slugify_token(hist['peak_honesty'])}{_slugify_token(h_rev)}-{_slugify_token(hist['peak_risk'])}{_slugify_token(r_rev)}"
+    return text, slug, True
+
+
+def rating_card_filename(
+    honesty: str | None,
+    risk: str | None,
+    verdict: str | None,
+    evidence: str | None,
+    hist: dict[str, Any] | None = None,
+) -> str | None:
+    h = escape_md_cell(honesty)
+    r = escape_md_cell(risk)
+    v = escape_md_cell(verdict)
+    ev = escape_md_cell(evidence)
+    if h not in HONESTY_RANK or r not in RISK_RANK or v not in VERDICT_STYLE:
+        return None
+    v_slug = VERDICT_STYLE[v][0]
+    ev_slug = _slugify_token(ev)
+    _peak_text, peak_slug, _improved = _peak_footer_spec(hist, h, r)
+    return f"card-{h.lower()}-{r.lower()}-{v_slug}-{ev_slug}-{peak_slug}.svg"
+
+
+def _xml_escape(text: str) -> str:
+    return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+def render_rating_card_svg(
+    honesty: str,
+    risk: str,
+    verdict: str,
+    evidence: str,
+    hist: dict[str, Any] | None = None,
+) -> str:
+    """Render a self-contained 192x82 light/dark-compatible SVG rating card with explicit Current vs. Peak."""
+    h_color, h_filled = SEVERITY_STYLE[HONESTY_RANK[honesty]]
+    r_color, r_filled = SEVERITY_STYLE[RISK_RANK[risk]]
+    _v_slug, v_color, v_bg = VERDICT_STYLE[verdict]
+    ev_text = escape_md_cell(evidence)
+    peak_text, _peak_slug, improved = _peak_footer_spec(hist, honesty, risk)
+    peak_color = "#2ea043" if improved else "#7d8590"
+    peak_label = "Peak (improved)" if improved else "Peak"
+    aria = _xml_escape(f"Current: {verdict}, Honesty {honesty}, Risk {risk}, Evidence {ev_text} | Peak: {peak_text}")
+
+    def _bars(y: float, color: str, filled: int) -> str:
+        out: list[str] = []
+        for idx in range(4):
+            x = 102 + idx * 20
+            fill = color if idx < filled else "rgba(139,148,158,0.24)"
+            out.append(f'  <rect x="{x}" y="{y}" width="16" height="7" rx="2" fill="{fill}"/>')
+        return "\n".join(out)
+
+    header_path = f"M 1,6.5 Q 1,1 6.5,1 L {CARD_WIDTH - 6.5},1 Q {CARD_WIDTH - 1},1 {CARD_WIDTH - 1},6.5 L {CARD_WIDTH - 1},23 L 1,23 Z"
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{BADGE_HEIGHT}" '
-        f'viewBox="0 0 {width} {BADGE_HEIGHT}" role="img" aria-label="{label}">\n'
-        f'  <rect x="0.5" y="0.5" width="{width - 1}" height="{BADGE_HEIGHT - 1}" rx="10" '
-        f'fill="{bg}" stroke="{border}"/>\n'
-        f'  <circle cx="11" cy="10" r="3" fill="{color}"/>\n'
-        f'  <text x="19" y="13.8" fill="{color}" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{CARD_WIDTH}" height="{CARD_HEIGHT}" '
+        f'viewBox="0 0 {CARD_WIDTH} {CARD_HEIGHT}" role="img" aria-label="{aria}">\n'
+        f'  <rect x="0.5" y="0.5" width="{CARD_WIDTH - 1}" height="{CARD_HEIGHT - 1}" rx="6" '
+        f'fill="rgba(139,148,158,0.06)" stroke="rgba(139,148,158,0.32)"/>\n'
+        f'  <path d="{header_path}" fill="{v_bg}"/>\n'
+        f'  <line x1="1" y1="23.5" x2="{CARD_WIDTH - 1}" y2="23.5" stroke="rgba(139,148,158,0.20)" stroke-width="1"/>\n'
+        f'  <circle cx="12" cy="12" r="3.2" fill="{v_color}"/>\n'
+        f'  <text x="20" y="15.5" fill="{v_color}" '
         f'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" '
-        f'font-size="11" font-weight="600">{label}</text>\n'
+        f'font-size="11" font-weight="700">{_xml_escape(verdict)}</text>\n'
+        f'  <text x="{CARD_WIDTH - 10}" y="15" text-anchor="end" fill="#7d8590" '
+        f'font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" '
+        f'font-size="10" font-weight="600">{_xml_escape(ev_text)}</text>\n'
+        f'  <text x="10" y="38.5" fill="#7d8590" '
+        f'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" '
+        f'font-size="10.5" font-weight="500">Current H</text>\n'
+        f'  <text x="92" y="38.5" text-anchor="end" fill="{h_color}" '
+        f'font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" '
+        f'font-size="11" font-weight="700">{honesty}</text>\n'
+        f'{_bars(31.5, h_color, h_filled)}\n'
+        f'  <text x="10" y="54.5" fill="#7d8590" '
+        f'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" '
+        f'font-size="10.5" font-weight="500">Current R</text>\n'
+        f'  <text x="92" y="54.5" text-anchor="end" fill="{r_color}" '
+        f'font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" '
+        f'font-size="11" font-weight="700">{risk}</text>\n'
+        f'{_bars(47.5, r_color, r_filled)}\n'
+        f'  <line x1="10" y1="61.5" x2="{CARD_WIDTH - 10}" y2="61.5" stroke="rgba(139,148,158,0.22)" stroke-width="1"/>\n'
+        f'  <text x="10" y="75" fill="{peak_color}" '
+        f'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" '
+        f'font-size="9.5" font-weight="600">{_xml_escape(peak_label)}</text>\n'
+        f'  <text x="{CARD_WIDTH - 10}" y="75" text-anchor="end" fill="{peak_color}" '
+        f'font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" '
+        f'font-size="9.5" font-weight="600">{_xml_escape(peak_text)}</text>\n'
         f"</svg>\n"
     )
 
 
-def build_badge_assets() -> dict[str, str]:
-    """Generate the full deterministic set of static SVG rating badges under assets/badges/."""
+def build_badge_assets(catalog: dict[str, Any]) -> dict[str, str]:
+    """Generate deterministic static SVG rating cards for all rating states present in catalog."""
     assets: dict[str, str] = {}
-    for code, rank in HONESTY_RANK.items():
-        assets[f"{code.lower()}.svg"] = render_axis_badge_svg(code, rank)
-    for code, rank in RISK_RANK.items():
-        assets[f"{code.lower()}.svg"] = render_axis_badge_svg(code, rank)
-    for label, (slug, color, bg, border, width) in VERDICT_STYLE.items():
-        assets[f"{slug}.svg"] = render_verdict_badge_svg(label, color, bg, border, width)
+    for p in catalog.get("projects") or []:
+        # Current project card (includes Peak comparison)
+        fname = rating_card_filename(p.get("honesty"), p.get("risk"), p.get("verdict"), p.get("evidence_max"), p.get("history"))
+        if fname and fname not in assets:
+            assets[fname] = render_rating_card_svg(
+                str(p["honesty"]),
+                str(p["risk"]),
+                str(p["verdict"]),
+                str(p.get("evidence_max") or ""),
+                p.get("history"),
+            )
+        # Historical snapshot cards (point-in-time, no peak diff)
+        for s in p.get("snapshots") or []:
+            sfname = rating_card_filename(s.get("honesty"), s.get("risk"), s.get("verdict"), s.get("evidence_max"), None)
+            if sfname and sfname not in assets:
+                assets[sfname] = render_rating_card_svg(
+                    str(s["honesty"]),
+                    str(s["risk"]),
+                    str(s["verdict"]),
+                    str(s.get("evidence_max") or ""),
+                    None,
+                )
     return assets
 
 
-def format_axis_meter(code: str | None, asset_prefix: str = "./assets/badges") -> str:
-    """Format an H0-H4 or R0-R4 rating as a local static SVG meter."""
-    label = escape_md_cell(code)
-    rank = HONESTY_RANK.get(label, RISK_RANK.get(label))
-    if rank is None:
-        return f"`{label}`" if label else "`n/a`"
-    return f'<img src="{asset_prefix}/{label.lower()}.svg" alt="{label}" width="{AXIS_BADGE_WIDTH}" height="{BADGE_HEIGHT}">'
-
-
-def format_verdict_badge(verdict: str | None, asset_prefix: str = "./assets/badges") -> str:
-    """Format an adoption verdict as a local static SVG pill."""
-    label = escape_md_cell(verdict)
-    spec = VERDICT_STYLE.get(label)
-    if spec:
-        slug, _color, _bg, _border, width = spec
-        return f'<img src="{asset_prefix}/{slug}.svg" alt="{label}" width="{width}" height="{BADGE_HEIGHT}">'
-    return f"**`{label}`**" if label else "`n/a`"
+def format_rating_card(
+    honesty: str | None,
+    risk: str | None,
+    verdict: str | None,
+    evidence: str | None,
+    asset_prefix: str = "./assets/badges",
+    hist: dict[str, Any] | None = None,
+) -> str:
+    """Format a complete Current vs. Peak rating as a single non-wrapping SVG card."""
+    fname = rating_card_filename(honesty, risk, verdict, evidence, hist)
+    h = escape_md_cell(honesty)
+    r = escape_md_cell(risk)
+    v = escape_md_cell(verdict)
+    ev = escape_md_cell(evidence)
+    if not fname:
+        return f"`{h} / {r}` · `{ev}`<br>**`{v}`**"
+    peak_text, _slug, _imp = _peak_footer_spec(hist, h, r)
+    alt = f"Current {v} ({h} / {r} · {ev}) | Peak {peak_text}"
+    return f'<img src="{asset_prefix}/{fname}" alt="{alt}" width="{CARD_WIDTH}" height="{CARD_HEIGHT}">'
 
 
 def parse_scalar(val: str) -> Any:
@@ -1207,7 +1298,7 @@ def render_project_readme(proj: dict[str, Any]) -> str:
         "",
         f"- **Upstream:** [{proj['upstream_url']}]({safe_md_url(proj['upstream_url'])})",
         f"- **Latest Audited Revision:** {rev} · **Audited:** {proj['audited_at']}",
-        f"- **Current Rating:** {format_axis_meter(proj['honesty'], badge_prefix)} (`h3_scope={proj['h3_scope']}`) {format_axis_meter(proj['risk'], badge_prefix)} · **Evidence:** `{proj['evidence_max']}` · **Verdict:** {format_verdict_badge(proj['verdict'], badge_prefix)}",
+        f"- **Current Rating:** `{proj['honesty']}` (`h3_scope={proj['h3_scope']}`) / `{proj['risk']}` · **Evidence:** `{proj['evidence_max']}` · **Verdict:** **`{proj['verdict']}`**",
     ]
     if hist["improved_from_peak"] or proj["snapshot_count"] > 1:
         peak_str = format_peak_note(hist, "en", relative_to_project=True)
@@ -1316,16 +1407,16 @@ def render_project_readme(proj: dict[str, Any]) -> str:
         "",
         "## Audit Snapshots (Newest First)",
         "",
-        "| Date | Revision | H / R | Evidence | Verdict | Status | Report |",
-        "|---|---|---|---|---|---|---|",
+        "| Date | Revision | Rating | Status | Report |",
+        "|---|---|---|---|---|",
     ])
     for s in proj["snapshots"]:
         sha_link = f"[`{s['short_sha']}`]({safe_md_url(proj['upstream_url'])}/tree/{s['sha']})"
         rev_cell = f"`{escape_md_cell(s['release'])}` · {sha_link}" if s.get("release") else sha_link
         rep_cell = format_report_links(s["file"], s["translations"], "en", relative_to_project=True)
+        card_cell = format_rating_card(s["honesty"], s["risk"], s["verdict"], s["evidence_max"], badge_prefix)
         lines.append(
-            f"| {s['audited_at']} | {rev_cell} | {format_axis_meter(s['honesty'], badge_prefix)}&#160;{format_axis_meter(s['risk'], badge_prefix)} | `{s['evidence_max']}` | "
-            f"{format_verdict_badge(s['verdict'], badge_prefix)} | `{s['status']}` | {rep_cell} |"
+            f"| {s['audited_at']} | {rev_cell} | {card_cell} | `{s['status']}` | {rep_cell} |"
         )
     return "\n".join(lines) + "\n"
 
@@ -1347,11 +1438,8 @@ def render_root_table(catalog: dict[str, Any], lang: str) -> str:
         for p in projects:
             rev = f"`{escape_md_cell(p['release'])}` · `{p['latest_short_sha']}`" if p.get("release") else f"`{p['latest_short_sha']}`"
             proj_cell = f"[`{escape_md_cell(p['repo'])}`](./{safe_md_url(p['project_readme'])})<br>{rev}"
-            rating = (
-                f"{format_axis_meter(p['honesty'])}&#160;{format_axis_meter(p['risk'])}<br>"
-                f"{format_verdict_badge(p['verdict'])} · `{escape_md_cell(p['evidence_max'])}`"
-            )
             hist = p["history"]
+            rating = format_rating_card(p["honesty"], p["risk"], p["verdict"], p["evidence_max"], hist=hist)
             if hist["improved_from_peak"]:
                 rating += f"<br>{format_peak_note(hist, 'zh')}"
             issues = format_upstream_response_cell(p, "zh")
@@ -1376,11 +1464,8 @@ def render_root_table(catalog: dict[str, Any], lang: str) -> str:
     for p in projects:
         rev = f"`{escape_md_cell(p['release'])}` · `{p['latest_short_sha']}`" if p.get("release") else f"`{p['latest_short_sha']}`"
         proj_cell = f"[`{escape_md_cell(p['repo'])}`](./{safe_md_url(p['project_readme'])})<br>{rev}"
-        rating = (
-            f"{format_axis_meter(p['honesty'])}&#160;{format_axis_meter(p['risk'])}<br>"
-            f"{format_verdict_badge(p['verdict'])} · `{escape_md_cell(p['evidence_max'])}`"
-        )
         hist = p["history"]
+        rating = format_rating_card(p["honesty"], p["risk"], p["verdict"], p["evidence_max"], hist=hist)
         if hist["improved_from_peak"]:
             rating += f"<br>{format_peak_note(hist, 'en')}"
         issues = format_upstream_response_cell(p, "en")
@@ -1451,12 +1536,19 @@ def sync_indexes(root_dir: Path = ROOT, check_only: bool = False) -> tuple[dict[
         readme_zh: render_root_readme(readme_zh, catalog, "zh"),
     }
     badges_dir = root_dir / "assets" / "badges"
-    for filename, svg_content in build_badge_assets().items():
+    desired_badges = build_badge_assets(catalog)
+    for filename, svg_content in desired_badges.items():
         desired[badges_dir / filename] = svg_content
     for p in catalog["projects"]:
         desired[root_dir / p["project_readme"]] = render_project_readme(p)
 
     drifted: list[str] = []
+    if badges_dir.is_dir():
+        for existing_svg in sorted(badges_dir.glob("*.svg")):
+            if existing_svg.name not in desired_badges:
+                drifted.append(existing_svg.relative_to(root_dir).as_posix())
+                if not check_only:
+                    existing_svg.unlink()
     for path, content in desired.items():
         existing = path.read_text(encoding="utf-8") if path.is_file() else None
         if existing != content:

@@ -1362,27 +1362,13 @@ class TestTrustNoReadmeTools(unittest.TestCase):
             self.assertFalse(payload["ok"])
 
     def test_severity_svg_badges_and_five_column_layout(self) -> None:
-        assets = build_index.build_badge_assets()
-        self.assertEqual(len(assets), 14)
-        for name, svg in assets.items():
-            self.assertTrue(name.endswith(".svg"))
-            self.assertTrue(svg.startswith("<svg ") and svg.endswith("</svg>\n"))
-
         self.assertEqual(
-            build_index.format_axis_meter("H4"),
-            '<img src="./assets/badges/h4.svg" alt="H4" width="74" height="20">',
+            build_index.rating_card_filename("H4", "R3", "Isolate", "E3+D"),
+            "card-h4-r3-isolate-e3d-atpeak.svg",
         )
         self.assertEqual(
-            build_index.format_axis_meter("R0", "../../../../assets/badges"),
-            '<img src="../../../../assets/badges/r0.svg" alt="R0" width="74" height="20">',
-        )
-        self.assertEqual(
-            build_index.format_verdict_badge("Isolate"),
-            '<img src="./assets/badges/verdict-isolate.svg" alt="Isolate" width="66" height="20">',
-        )
-        self.assertEqual(
-            build_index.format_verdict_badge("Adopt with Config"),
-            '<img src="./assets/badges/verdict-adopt-with-config.svg" alt="Adopt with Config" width="132" height="20">',
+            build_index.format_rating_card("H4", "R3", "Isolate", "E3+D"),
+            '<img src="./assets/badges/card-h4-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H4 / R3 · E3+D) | Peak H4/R3 (at peak)" width="192" height="82">',
         )
 
         with tempfile.TemporaryDirectory() as td:
@@ -1397,6 +1383,11 @@ class TestTrustNoReadmeTools(unittest.TestCase):
                 f"{build_index.IMPACT_BEGIN}\n{build_index.IMPACT_END}\n{build_index.CATALOG_BEGIN}\n{build_index.CATALOG_END}\n",
                 encoding="utf-8",
             )
+            # Pre-seed a stale SVG to verify sync_indexes prunes unused badge files
+            stale = root / "assets" / "badges" / "stale.svg"
+            stale.parent.mkdir(parents=True, exist_ok=True)
+            stale.write_text("<svg/>\n", encoding="utf-8")
+
             snap_dir = root / "audits" / "github" / "acme" / "widget"
             snap_dir.mkdir(parents=True, exist_ok=True)
             (snap_dir / f"2026-11-20-{sha1[:8]}.md").write_text(
@@ -1414,9 +1405,20 @@ class TestTrustNoReadmeTools(unittest.TestCase):
             self.assertEqual(proj["risk"], "R1")
             self.assertEqual(proj["verdict"], "Adopt")
 
-            # All 14 SVG assets generated cleanly under assets/badges/
-            for name in assets:
-                self.assertTrue((root / "assets" / "badges" / name).is_file(), f"Missing {name}")
+            # Stale SVG was pruned; current-with-peak card + point-in-time snapshot cards exist
+            self.assertFalse(stale.exists())
+            generated_svgs = sorted(p.name for p in (root / "assets" / "badges").glob("*.svg"))
+            self.assertEqual(
+                generated_svgs,
+                [
+                    "card-h0-r1-adopt-e3d-atpeak.svg",
+                    "card-h0-r1-adopt-e3d-peak-h4-r4-v100.svg",
+                    "card-h4-r4-avoid-e3d-atpeak.svg",
+                ],
+            )
+            for name in generated_svgs:
+                svg = (root / "assets" / "badges" / name).read_text(encoding="utf-8")
+                self.assertTrue(svg.startswith("<svg ") and svg.endswith("</svg>\n"))
 
             readme_en = (root / "README.md").read_text(encoding="utf-8")
             readme_zh = (root / "README.zh-CN.md").read_text(encoding="utf-8")
@@ -1427,24 +1429,13 @@ class TestTrustNoReadmeTools(unittest.TestCase):
             self.assertIn("| 项目 | 当前评级 vs 历史峰值 | 核心发现 | 上游响应与 Issue | 报告 |", readme_zh)
             self.assertIn(f"[`acme/widget`](./audits/github/acme/widget/README.md)<br>`v2.0.0` · `{sha2[:8]}`", readme_en)
 
-            expected_cell = (
-                '<img src="./assets/badges/h0.svg" alt="H0" width="74" height="20">&#160;'
-                '<img src="./assets/badges/r1.svg" alt="R1" width="74" height="20"><br>'
-                '<img src="./assets/badges/verdict-adopt.svg" alt="Adopt" width="62" height="20"> · `E3+D`'
-            )
+            expected_cell = '<img src="./assets/badges/card-h0-r1-adopt-e3d-peak-h4-r4-v100.svg" alt="Current Adopt (H0 / R1 · E3+D) | Peak H4/R4 @ v1.0.0" width="192" height="82">'
             self.assertIn(expected_cell, readme_en)
             self.assertIn(expected_cell, readme_zh)
             self.assertIn("_(peak `H4/R4` @ v1.0.0)_", readme_en)
             self.assertIn("_(历史峰值 `H4/R4` @ v1.0.0)_", readme_zh)
             self.assertIn(
-                '<img src="../../../../assets/badges/h0.svg" alt="H0" width="74" height="20"> (`h3_scope=none`) '
-                '<img src="../../../../assets/badges/r1.svg" alt="R1" width="74" height="20">',
-                proj_md,
-            )
-            self.assertIn(
-                '| <img src="../../../../assets/badges/h4.svg" alt="H4" width="74" height="20">&#160;'
-                '<img src="../../../../assets/badges/r4.svg" alt="R4" width="74" height="20"> | `E3+D` | '
-                '<img src="../../../../assets/badges/verdict-avoid.svg" alt="Avoid" width="58" height="20"> |',
+                '| <img src="../../../../assets/badges/card-h4-r4-avoid-e3d-atpeak.svg" alt="Current Avoid (H4 / R4 · E3+D) | Peak H4/R4 (at peak)" width="192" height="82"> | `superseded` |',
                 proj_md,
             )
 

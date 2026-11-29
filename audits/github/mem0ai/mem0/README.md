@@ -4,7 +4,7 @@
 
 - **Upstream:** [https://github.com/mem0ai/mem0](https://github.com/mem0ai/mem0)
 - **Latest Audited Revision:** `mem0ai 2.2.1 / mem0-cli 0.2.13` (`cae3d8cd`) · **Audited:** 2026-11-28
-- **Current Rating:** <img src="../../../../assets/badges/h3.svg" alt="H3" width="74" height="20"> (`h3_scope=primary`) <img src="../../../../assets/badges/r3.svg" alt="R3" width="74" height="20"> · **Evidence:** `E3+D` · **Verdict:** <img src="../../../../assets/badges/verdict-isolate.svg" alt="Isolate" width="66" height="20">
+- **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3+D` · **Verdict:** **`Isolate`**
 - **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-11-29` · **Latest Upstream Release:** `v2.2.1` (2026-11-27)
 - **Category:** `dev-tool` · **Tags:** `telemetry-content-forwarding`, `fake-delete`, `person-profile-tracking`, `dry-run-ignored`, `pause-bypass`, `unpinned-runtime-reinstall`
 - **Headline (EN):** Hosted SDK sends raw instructions/emails to PostHog, 219-day fake delete & make clean retention, CLI $identify vs. anonymous copy
@@ -33,6 +33,6 @@
 
 ## Audit Snapshots (Newest First)
 
-| Date | Revision | H / R | Evidence | Verdict | Status | Report |
-|---|---|---|---|---|---|---|
-| 2026-11-28 | `mem0ai 2.2.1 / mem0-cli 0.2.13` · [`cae3d8cd`](https://github.com/mem0ai/mem0/tree/cae3d8cda89437863e047a311688d7f44cceef60) | <img src="../../../../assets/badges/h3.svg" alt="H3" width="74" height="20">&#160;<img src="../../../../assets/badges/r3.svg" alt="R3" width="74" height="20"> | `E3+D` | <img src="../../../../assets/badges/verdict-isolate.svg" alt="Isolate" width="66" height="20"> | `active` | [EN](./2026-11-28-cae3d8cd.md) · [中文](./2026-11-28-cae3d8cd.zh-CN.md) |
+| Date | Revision | Rating | Status | Report |
+|---|---|---|---|---|
+| 2026-11-28 | `mem0ai 2.2.1 / mem0-cli 0.2.13` · [`cae3d8cd`](https://github.com/mem0ai/mem0/tree/cae3d8cda89437863e047a311688d7f44cceef60) | <img src="../../../../assets/badges/card-h3-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H3 / R3 · E3+D) | Peak H3/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-28-cae3d8cd.md) · [中文](./2026-11-28-cae3d8cd.zh-CN.md) |

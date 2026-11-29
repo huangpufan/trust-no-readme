@@ -4,7 +4,7 @@
 
 - **Upstream:** [https://github.com/reporails/cli](https://github.com/reporails/cli)
 - **Latest Audited Revision:** `0.6.9` (`925c31ac`) · **Audited:** 2026-11-29
-- **Current Rating:** <img src="../../../../assets/badges/h3.svg" alt="H3" width="74" height="20"> (`h3_scope=primary`) <img src="../../../../assets/badges/r3.svg" alt="R3" width="74" height="20"> · **Evidence:** `E3+D` · **Verdict:** <img src="../../../../assets/badges/verdict-isolate.svg" alt="Isolate" width="66" height="20">
+- **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3+D` · **Verdict:** **`Isolate`**
 - **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-11-29` · **Latest Upstream Release:** `0.6.9` (2026-11-25)
 - **Category:** `dev-tool` · **Tags:** `offline-claim-mismatch`, `unpinned-remote-installer`, `plaintext-ci-cache`, `metadata-correlation`, `fail-open-ci-gate`, `rule-engine-mismatch`
 - **Headline (EN):** Cached runs still call /v1/handshake vs. 'offline' docs, unpinned npx uv installer, plaintext CI map cache & empty-2xx min-score pass.
@@ -25,6 +25,6 @@
 
 ## Audit Snapshots (Newest First)
 
-| Date | Revision | H / R | Evidence | Verdict | Status | Report |
-|---|---|---|---|---|---|---|
-| 2026-11-29 | `0.6.9` · [`925c31ac`](https://github.com/reporails/cli/tree/925c31ac743c7b685addd54b98dc3970b89095b9) | <img src="../../../../assets/badges/h3.svg" alt="H3" width="74" height="20">&#160;<img src="../../../../assets/badges/r3.svg" alt="R3" width="74" height="20"> | `E3+D` | <img src="../../../../assets/badges/verdict-isolate.svg" alt="Isolate" width="66" height="20"> | `active` | [EN](./2026-11-29-925c31ac.md) · [中文](./2026-11-29-925c31ac.zh-CN.md) |
+| Date | Revision | Rating | Status | Report |
+|---|---|---|---|---|
+| 2026-11-29 | `0.6.9` · [`925c31ac`](https://github.com/reporails/cli/tree/925c31ac743c7b685addd54b98dc3970b89095b9) | <img src="../../../../assets/badges/card-h3-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H3 / R3 · E3+D) | Peak H3/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-29-925c31ac.md) · [中文](./2026-11-29-925c31ac.zh-CN.md) |
