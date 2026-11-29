@@ -1,13 +1,13 @@
 {
   "schema_version": 3,
-  "project_count": 3,
-  "snapshot_count": 3,
+  "project_count": 4,
+  "snapshot_count": 4,
   "impact_summary": {
-    "projects_audited": 3,
-    "snapshots_verified": 3,
-    "audit_filed_issues": 7,
+    "projects_audited": 4,
+    "snapshots_verified": 4,
+    "audit_filed_issues": 10,
     "pre_existing_tracked": 1,
-    "private_cvd_embargoed": 1,
+    "private_cvd_embargoed": 2,
     "private_cvd_fixed": 0,
     "verified_fixes_total": 1,
     "verified_fixes_shipped": 0,
@@ -54,8 +54,14 @@
     }
   ],
   "by_tag": {
+    "dry-run-ignored": [
+      "mem0ai/mem0"
+    ],
     "fail-open-ci-gate": [
       "reporails/cli"
+    ],
+    "fake-delete": [
+      "mem0ai/mem0"
     ],
     "host-code-execution": [
       "browser-use/browser-use"
@@ -69,9 +75,13 @@
     "offline-claim-mismatch": [
       "reporails/cli"
     ],
+    "pause-bypass": [
+      "mem0ai/mem0"
+    ],
     "person-profile-tracking": [
       "CherryHQ/cherry-studio",
-      "browser-use/browser-use"
+      "browser-use/browser-use",
+      "mem0ai/mem0"
     ],
     "personal-browser-profile": [
       "browser-use/browser-use"
@@ -94,6 +104,9 @@
     "silent-policy-removal": [
       "browser-use/browser-use"
     ],
+    "telemetry-content-forwarding": [
+      "mem0ai/mem0"
+    ],
     "telemetry-opt-out-bypass": [
       "browser-use/browser-use"
     ],
@@ -108,6 +121,9 @@
     ],
     "unpinned-remote-installer": [
       "reporails/cli"
+    ],
+    "unpinned-runtime-reinstall": [
+      "mem0ai/mem0"
     ],
     "zero-click-diagram-egress": [
       "CherryHQ/cherry-studio"
@@ -369,6 +385,356 @@
               "url": "https://github.com/reporails/cli/issues/76",
               "label": "F6: CODEX:S:0003 misses inline TOML [hooks] tables due to JSON-only regex",
               "ref": "#76"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "forge": "github",
+      "repo": "mem0ai/mem0",
+      "upstream_url": "https://github.com/mem0ai/mem0",
+      "project_readme": "audits/github/mem0ai/mem0/README.md",
+      "latest_report": "audits/github/mem0ai/mem0/2026-11-28-cae3d8cd.md",
+      "latest_translations": {
+        "zh-CN": "audits/github/mem0ai/mem0/2026-11-28-cae3d8cd.zh-CN.md"
+      },
+      "latest_sha": "cae3d8cda89437863e047a311688d7f44cceef60",
+      "latest_short_sha": "cae3d8cd",
+      "release": "mem0ai 2.2.1 / mem0-cli 0.2.13",
+      "audited_at": "2026-11-28",
+      "category": "dev-tool",
+      "honesty": "H3",
+      "h3_scope": "primary",
+      "risk": "R3",
+      "verdict": "Isolate",
+      "evidence_max": "E3+D",
+      "coverage": "full-exhaustive",
+      "verification": "static+release-diff+dynamic",
+      "disclosure": "partially-redacted",
+      "status": "active",
+      "headline_en": "Hosted SDK sends raw instructions/emails to PostHog, 219-day fake delete & make clean retention, CLI $identify vs. anonymous copy",
+      "headline_zh": "托管 SDK 原文进 PostHog、219 天三层假删除含 make clean 留盘、CLI 实测发邮箱缝合及开关漏网",
+      "companion_repos": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/mem0ai/mem0/issues/8075",
+          "label": "Hosted Python SDK forwards raw instructions/emails/feedback to PostHog; CLI & .env.example docs claim anonymous/no-PII",
+          "ref": "#8075",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/mem0ai/mem0/issues/8076",
+          "label": "Self-hosted make clean leaves host ./history/history.db intact; Dashboard permanently removed retains old_memory in SQLite history",
+          "ref": "#8076",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/mem0ai/mem0/issues/8077",
+          "label": "Claude Code plugin flush_worker.py skips paused check and forget_local_repo leaves pending/*.json on disk",
+          "ref": "#8077",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
+      "tags": [
+        "telemetry-content-forwarding",
+        "fake-delete",
+        "person-profile-tracking",
+        "dry-run-ignored",
+        "pause-bypass",
+        "unpinned-runtime-reinstall"
+      ],
+      "has_responses": false,
+      "has_tracking": true,
+      "history": {
+        "initial_audited_at": "2026-11-28",
+        "initial_release": "mem0ai 2.2.1 / mem0-cli 0.2.13",
+        "initial_short_sha": "cae3d8cd",
+        "initial_honesty": "H3",
+        "initial_risk": "R3",
+        "initial_verdict": "Isolate",
+        "peak_honesty": "H3",
+        "peak_honesty_release": "mem0ai 2.2.1 / mem0-cli 0.2.13",
+        "peak_honesty_short_sha": "cae3d8cd",
+        "peak_honesty_file": "audits/github/mem0ai/mem0/2026-11-28-cae3d8cd.md",
+        "peak_risk": "R3",
+        "peak_risk_release": "mem0ai 2.2.1 / mem0-cli 0.2.13",
+        "peak_risk_short_sha": "cae3d8cd",
+        "peak_risk_file": "audits/github/mem0ai/mem0/2026-11-28-cae3d8cd.md",
+        "peak_axes_split": false,
+        "peak_combined_honesty": "H3",
+        "peak_combined_risk": "R3",
+        "peak_release": "mem0ai 2.2.1 / mem0-cli 0.2.13",
+        "peak_short_sha": "cae3d8cd",
+        "peak_file": "audits/github/mem0ai/mem0/2026-11-28-cae3d8cd.md",
+        "improved_from_peak": false
+      },
+      "remediation": {
+        "last_checked_at": "2026-11-29",
+        "latest_upstream_release": {
+          "tag": "v2.2.1",
+          "published_at": "2026-11-27T00:00:00Z",
+          "url": "https://pypi.org/project/mem0ai/2.2.1/"
+        },
+        "posture": {
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
+          "max_silent_days": 0
+        },
+        "counts": {
+          "total": 3,
+          "audit_filed": 3,
+          "pre_existing": 0,
+          "upstream_proactive": 0,
+          "verified_shipped": 0,
+          "verified_main": 0,
+          "partial_fix": 0,
+          "fix_claimed": 0,
+          "acknowledged": 0,
+          "pr_open_maintainer": 0,
+          "pr_open_external": 0,
+          "triaged": 0,
+          "open": 3,
+          "wontfix": 0,
+          "closed_unfixed": 0,
+          "regressed": 0,
+          "silent_14d_plus": 0,
+          "silent_30d_plus": 0,
+          "maintainer_replied": 0
+        },
+        "items": [
+          {
+            "id": "mem0-8075",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-cae3d8cd.md",
+            "finding_ids": [
+              "F2",
+              "F3"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/mem0ai/mem0/issues/8075",
+            "ref": "#8075",
+            "title_en": "Hosted Python SDK forwards raw instructions/emails/feedback to PostHog; CLI & .env.example docs claim anonymous/no-PII",
+            "title_zh": "托管 Python SDK 将项目指令/成员邮箱/反馈原文发往 PostHog，且 CLI/.env.example 文档口径冲突",
+            "latent_days": null,
+            "filed_at": "2026-11-29T08:17:30Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-11-29",
+                "kind": "filed",
+                "url": "https://github.com/mem0ai/mem0/issues/8075",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2 and F3 at cae3d8cd.",
+                "summary_zh": "基于 cae3d8cd 提交覆盖 F2 与 F3 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "mem0-8076",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-cae3d8cd.md",
+            "finding_ids": [
+              "F1"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/mem0ai/mem0/issues/8076",
+            "ref": "#8076",
+            "title_en": "Self-hosted make clean leaves host ./history/history.db intact; Dashboard permanently removed retains old_memory in SQLite history",
+            "title_zh": "自托管 make clean 遗留宿主机 ./history/history.db，且面板永久删除仍留可读历史明文",
+            "latent_days": 219,
+            "filed_at": "2026-11-29T08:17:35Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-11-29",
+                "kind": "filed",
+                "url": "https://github.com/mem0ai/mem0/issues/8076",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1 at cae3d8cd.",
+                "summary_zh": "基于 cae3d8cd 提交覆盖 F1 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "mem0-8077",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-cae3d8cd.md",
+            "finding_ids": [
+              "F5"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/mem0ai/mem0/issues/8077",
+            "ref": "#8077",
+            "title_en": "Claude Code plugin flush_worker.py skips paused check and forget_local_repo leaves pending/*.json on disk",
+            "title_zh": "Claude Code 插件 flush_worker.py 漏查 paused，forget_local_repo 漏删 pending/*.json",
+            "latent_days": null,
+            "filed_at": "2026-11-29T08:17:40Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-11-29",
+                "kind": "filed",
+                "url": "https://github.com/mem0ai/mem0/issues/8077",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F5 at cae3d8cd.",
+                "summary_zh": "基于 cae3d8cd 提交覆盖 F5 的上游 Issue。"
+              }
+            ]
+          }
+        ],
+        "private_disclosures": [
+          {
+            "id": "cvd-1",
+            "snapshot": "2026-11-28-cae3d8cd.md",
+            "reported_at": "2026-11-29",
+            "window_days": 90,
+            "status": "embargoed",
+            "summary_en": "1 withheld security finding under 90-day coordinated private disclosure (details omitted).",
+            "summary_zh": "1 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+          }
+        ]
+      },
+      "snapshot_count": 1,
+      "snapshots": [
+        {
+          "file": "audits/github/mem0ai/mem0/2026-11-28-cae3d8cd.md",
+          "translations": {
+            "zh-CN": "audits/github/mem0ai/mem0/2026-11-28-cae3d8cd.zh-CN.md"
+          },
+          "sha": "cae3d8cda89437863e047a311688d7f44cceef60",
+          "short_sha": "cae3d8cd",
+          "release": "mem0ai 2.2.1 / mem0-cli 0.2.13",
+          "audited_at": "2026-11-28",
+          "honesty": "H3",
+          "h3_scope": "primary",
+          "risk": "R3",
+          "verdict": "Isolate",
+          "evidence_max": "E3+D",
+          "coverage": "full-exhaustive",
+          "verification": "static+release-diff+dynamic",
+          "git_depth": "full",
+          "disclosure": "partially-redacted",
+          "status": "active",
+          "companion_repos": [],
+          "upstream_issues": [
+            {
+              "state": "open",
+              "url": "https://github.com/mem0ai/mem0/issues/8075",
+              "label": "F2+F3: Hosted Python SDK forwards raw custom_instructions/emails/feedback_reason to PostHog; CLI & .env.example docs claim anonymous/no-PII",
+              "ref": "#8075"
+            },
+            {
+              "state": "open",
+              "url": "https://github.com/mem0ai/mem0/issues/8076",
+              "label": "F1: Self-hosted make clean leaves host ./history/history.db intact; Dashboard permanently removed retains old_memory in SQLite history",
+              "ref": "#8076"
+            },
+            {
+              "state": "open",
+              "url": "https://github.com/mem0ai/mem0/issues/8077",
+              "label": "F5: Claude Code plugin flush_worker.py skips paused check and forget_local_repo leaves pending/*.json on disk",
+              "ref": "#8077"
+            },
+            {
+              "state": "open",
+              "url": "https://github.com/mem0ai/mem0/issues/7588",
+              "label": "F4: CLI project-wide deletion ignores --dry-run and issues a DELETE request",
+              "ref": "#7588"
+            },
+            {
+              "state": "open",
+              "url": "https://github.com/mem0ai/mem0/issues/7452",
+              "label": "F1: delete_all() leaves scope session messages in SQLite",
+              "ref": "#7452"
             }
           ]
         }
