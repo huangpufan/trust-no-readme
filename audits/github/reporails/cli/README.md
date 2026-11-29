@@ -27,4 +27,4 @@
 
 | Date | Revision | Rating | Status | Report |
 |---|---|---|---|---|
-| 2026-11-29 | `0.6.9` · [`925c31ac`](https://github.com/reporails/cli/tree/925c31ac743c7b685addd54b98dc3970b89095b9) | <img src="../../../../assets/badges/card-h3-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H3 / R3 · E3+D) | Peak H3/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-29-925c31ac.md) · [中文](./2026-11-29-925c31ac.zh-CN.md) |
+| 2026-11-29 | `0.6.9` · [`925c31ac`](https://github.com/reporails/cli/tree/925c31ac743c7b685addd54b98dc3970b89095b9) | <img src="../../../../assets/badges/card-h3-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H3 / R3, E3+D); Peak H3/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-29-925c31ac.md) · [中文](./2026-11-29-925c31ac.zh-CN.md) |

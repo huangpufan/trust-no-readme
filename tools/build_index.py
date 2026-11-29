@@ -160,7 +160,7 @@ def render_rating_card_svg(
     peak_text, _peak_slug, improved = _peak_footer_spec(hist, honesty, risk)
     peak_color = "#2ea043" if improved else "#7d8590"
     peak_label = "Peak (improved)" if improved else "Peak"
-    aria = _xml_escape(f"Current: {verdict}, Honesty {honesty}, Risk {risk}, Evidence {ev_text} | Peak: {peak_text}")
+    aria = _xml_escape(f"Current: {verdict}, Honesty {honesty}, Risk {risk}, Evidence {ev_text}; Peak: {peak_text}")
 
     def _bars(y: float, color: str, filled: int) -> str:
         out: list[str] = []
@@ -255,7 +255,7 @@ def format_rating_card(
     if not fname:
         return f"`{h} / {r}` · `{ev}`<br>**`{v}`**"
     peak_text, _slug, _imp = _peak_footer_spec(hist, h, r)
-    alt = f"Current {v} ({h} / {r} · {ev}) | Peak {peak_text}"
+    alt = _xml_escape(f"Current {v} ({h} / {r}, {ev}); Peak {peak_text}").replace("|", "-")
     return f'<img src="{asset_prefix}/{fname}" alt="{alt}" width="{CARD_WIDTH}" height="{CARD_HEIGHT}">'
 
 

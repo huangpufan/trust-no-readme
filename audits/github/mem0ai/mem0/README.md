@@ -35,4 +35,4 @@
 
 | Date | Revision | Rating | Status | Report |
 |---|---|---|---|---|
-| 2026-11-28 | `mem0ai 2.2.1 / mem0-cli 0.2.13` · [`cae3d8cd`](https://github.com/mem0ai/mem0/tree/cae3d8cda89437863e047a311688d7f44cceef60) | <img src="../../../../assets/badges/card-h3-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H3 / R3 · E3+D) | Peak H3/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-28-cae3d8cd.md) · [中文](./2026-11-28-cae3d8cd.zh-CN.md) |
+| 2026-11-28 | `mem0ai 2.2.1 / mem0-cli 0.2.13` · [`cae3d8cd`](https://github.com/mem0ai/mem0/tree/cae3d8cda89437863e047a311688d7f44cceef60) | <img src="../../../../assets/badges/card-h3-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H3 / R3, E3+D); Peak H3/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-28-cae3d8cd.md) · [中文](./2026-11-28-cae3d8cd.zh-CN.md) |

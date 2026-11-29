@@ -31,4 +31,4 @@
 
 | Date | Revision | Rating | Status | Report |
 |---|---|---|---|---|
-| 2026-11-26 | `1.0.8` · [`94784c1f`](https://github.com/browser-use/browser-use/tree/94784c1f7ecb6b0a5f565b7f9fba59e395b7e048) | <img src="../../../../assets/badges/card-h4-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H4 / R3 · E3+D) | Peak H4/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-26-94784c1f.md) · [中文](./2026-11-26-94784c1f.zh-CN.md) |
+| 2026-11-26 | `1.0.8` · [`94784c1f`](https://github.com/browser-use/browser-use/tree/94784c1f7ecb6b0a5f565b7f9fba59e395b7e048) | <img src="../../../../assets/badges/card-h4-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H4 / R3, E3+D); Peak H4/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-26-94784c1f.md) · [中文](./2026-11-26-94784c1f.zh-CN.md) |

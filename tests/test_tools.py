@@ -1368,8 +1368,9 @@ class TestTrustNoReadmeTools(unittest.TestCase):
         )
         self.assertEqual(
             build_index.format_rating_card("H4", "R3", "Isolate", "E3+D"),
-            '<img src="./assets/badges/card-h4-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H4 / R3 · E3+D) | Peak H4/R3 (at peak)" width="192" height="82">',
+            '<img src="./assets/badges/card-h4-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H4 / R3, E3+D); Peak H4/R3 (at peak)" width="192" height="82">',
         )
+        self.assertNotIn("|", build_index.format_rating_card("H4", "R3", "Isolate", "E3+D"))
 
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
@@ -1429,15 +1430,29 @@ class TestTrustNoReadmeTools(unittest.TestCase):
             self.assertIn("| 项目 | 当前评级 vs 历史峰值 | 核心发现 | 上游响应与 Issue | 报告 |", readme_zh)
             self.assertIn(f"[`acme/widget`](./audits/github/acme/widget/README.md)<br>`v2.0.0` · `{sha2[:8]}`", readme_en)
 
-            expected_cell = '<img src="./assets/badges/card-h0-r1-adopt-e3d-peak-h4-r4-v100.svg" alt="Current Adopt (H0 / R1 · E3+D) | Peak H4/R4 @ v1.0.0" width="192" height="82">'
+            expected_cell = '<img src="./assets/badges/card-h0-r1-adopt-e3d-peak-h4-r4-v100.svg" alt="Current Adopt (H0 / R1, E3+D); Peak H4/R4 @ v1.0.0" width="192" height="82">'
             self.assertIn(expected_cell, readme_en)
             self.assertIn(expected_cell, readme_zh)
             self.assertIn("_(peak `H4/R4` @ v1.0.0)_", readme_en)
             self.assertIn("_(历史峰值 `H4/R4` @ v1.0.0)_", readme_zh)
             self.assertIn(
-                '| <img src="../../../../assets/badges/card-h4-r4-avoid-e3d-atpeak.svg" alt="Current Avoid (H4 / R4 · E3+D) | Peak H4/R4 (at peak)" width="192" height="82"> | `superseded` |',
+                '| <img src="../../../../assets/badges/card-h4-r4-avoid-e3d-atpeak.svg" alt="Current Avoid (H4 / R4, E3+D); Peak H4/R4 (at peak)" width="192" height="82"> | `superseded` |',
                 proj_md,
             )
+
+            # Mechanical guard: every Markdown table row must have the exact same unescaped `|` count as its header
+            import re as _re
+            for doc_name, doc_text in (("README.md", readme_en), ("README.zh-CN.md", readme_zh), ("proj/README.md", proj_md)):
+                header_cols: int | None = None
+                for line in doc_text.splitlines():
+                    if line.startswith("|") and line.endswith("|"):
+                        unescaped_pipes = len(_re.findall(r"(?<!\\)\|", line))
+                        if header_cols is None:
+                            header_cols = unescaped_pipes
+                        else:
+                            self.assertEqual(unescaped_pipes, header_cols, f"Column drift in {doc_name}: {line}")
+                    else:
+                        header_cols = None
 
 
 if __name__ == "__main__":
