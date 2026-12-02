@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "repo": "Kilo-Org/kilocode",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "v7.8.40",
+    "published_at": "2026-11-27T09:22:50Z",
+    "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.40"
+  },
+  "items": [
+    {
+      "id": "kilocode-16570",
+      "origin": "pre_existing",
+      "snapshot": "2026-11-28-e7ab222e.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/Kilo-Org/kilocode/issues/16570",
+      "ref": "#16570",
+      "title_en": "Make private cloud sync opt-in per session",
+      "title_zh": "将私有云同步改为按会话显式启用",
+      "latent_days": null,
+      "filed_at": "2026-11-25T16:38:43Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Pre-existing open community feature request related to F1 session cloud sync; awaiting maintainer response.",
+        "summary_zh": "与 F1 会话云同步相关的社区既有开放功能请求，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-11-25",
+          "kind": "filed",
+          "url": "https://github.com/Kilo-Org/kilocode/issues/16570",
+          "commit": null,
+          "summary_en": "Pre-existing community issue opened requesting per-session opt-in for private cloud sync.",
+          "summary_zh": "社区既有开放 Issue，请求将私有云同步改为按会话显式启用。"
+        }
+      ]
+    }
+  ],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-28-e7ab222e.md",
+      "reported_at": "2026-12-02",
+      "window_days": 90,
+      "status": "embargoed",
+      "advisory_url": null,
+      "fix_commit": null,
+      "fix_release": null,
+      "disclosed_at": null,
+      "summary_en": "3 withheld security findings under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "3 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}

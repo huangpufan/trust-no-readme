@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "repo": "unclecode/crawl4ai",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "v0.9.6",
+    "published_at": "2026-11-20T09:46:52Z",
+    "url": "https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6"
+  },
+  "items": [
+    {
+      "id": "crawl4ai-2437",
+      "origin": "pre_existing",
+      "snapshot": "2026-11-28-4e4bab5d.md",
+      "finding_ids": [
+        "F5"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/unclecode/crawl4ai/issues/2437",
+      "ref": "#2437",
+      "title_en": "Discussion: migrate BrowserConfig.ignore_https_errors default to False",
+      "title_zh": "讨论将 BrowserConfig.ignore_https_errors 默认值迁移为 False",
+      "latent_days": null,
+      "filed_at": "2026-10-22T17:20:41Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Pre-existing community discussion tracking the default ignore_https_errors=True behavior.",
+        "summary_zh": "社区既有讨论帖，跟踪默认 ignore_https_errors=True 行为。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [
+          "🩺 Needs Triage"
+        ],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-10-22",
+          "kind": "filed",
+          "url": "https://github.com/unclecode/crawl4ai/issues/2437",
+          "commit": null,
+          "summary_en": "Pre-existing upstream discussion opened on migrating ignore_https_errors default to False.",
+          "summary_zh": "社区成员提交将 ignore_https_errors 默认值迁至 False 的讨论。"
+        }
+      ]
+    }
+  ],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-28-4e4bab5d.md",
+      "reported_at": "2026-12-02",
+      "window_days": 90,
+      "status": "embargoed",
+      "advisory_url": null,
+      "fix_commit": null,
+      "fix_release": null,
+      "disclosed_at": null,
+      "summary_en": "3 withheld security findings under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "3 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}

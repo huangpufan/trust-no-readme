@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "repo": "google-gemini/gemini-cli",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "v0.72.0",
+    "published_at": "2026-12-02T05:40:47Z",
+    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0"
+  },
+  "items": [
+    {
+      "id": "gemini-cli-29885",
+      "origin": "pre_existing",
+      "snapshot": "2026-11-29-60f8082b.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/google-gemini/gemini-cli/issues/29885",
+      "ref": "#29885",
+      "title_en": "Usage statistics include signed-in Google account email despite docs excluding email",
+      "title_zh": "默认使用统计附带已登录 Google 账号邮箱，与文档排除邮箱说明冲突",
+      "latent_days": null,
+      "filed_at": "2026-10-22T21:15:56Z",
+      "status": "triaged",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Pre-existing open issue labeled area/security and status/need-triage; no fix merged yet.",
+        "summary_zh": "上游已有开放 Issue（标有 area/security 与 status/need-triage），尚未合并修复。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [
+          "area/security",
+          "status/need-triage"
+        ],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-10-22",
+          "kind": "filed",
+          "url": "https://github.com/google-gemini/gemini-cli/issues/29885",
+          "commit": null,
+          "summary_en": "Pre-existing upstream issue opened reporting Google account email in usage statistics vs. docs.",
+          "summary_zh": "上游已有 Issue 指出默认使用统计包含账号邮箱且与文档冲突。"
+        }
+      ]
+    }
+  ],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-29-60f8082b.md",
+      "reported_at": "2026-12-02",
+      "window_days": 90,
+      "status": "embargoed",
+      "advisory_url": null,
+      "fix_commit": null,
+      "fix_release": null,
+      "disclosed_at": null,
+      "summary_en": "6 withheld security findings under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "6 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}

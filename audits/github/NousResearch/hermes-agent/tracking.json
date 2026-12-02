@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "repo": "NousResearch/hermes-agent",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "v0.23.6",
+    "published_at": "2026-12-02T05:35:59Z",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6"
+  },
+  "items": [
+    {
+      "id": "hermes-agent-161554",
+      "origin": "pre_existing",
+      "snapshot": "2026-11-29-844a42a7.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/NousResearch/hermes-agent/issues/161554",
+      "ref": "#161554",
+      "title_en": "_credential_fingerprint reads full external CLI credential files when adopt_external_logins is false",
+      "title_zh": "关闭 adopt_external_logins 后 _credential_fingerprint 仍全字节读取外部 CLI 凭据文件",
+      "latent_days": null,
+      "filed_at": "2026-11-29T18:27:40Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Pre-existing community issue remains open; awaiting maintainer response.",
+        "summary_zh": "社区既有 Issue 处于开启状态，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-11-29",
+          "kind": "filed",
+          "url": "https://github.com/NousResearch/hermes-agent/issues/161554",
+          "commit": null,
+          "summary_en": "Community issue opened reporting _credential_fingerprint reading external CLI credential files with adopt_external_logins disabled.",
+          "summary_zh": "社区提交 Issue 报告关闭 adopt_external_logins 后 _credential_fingerprint 仍读取外部 CLI 凭据文件。"
+        }
+      ]
+    },
+    {
+      "id": "hermes-agent-153425",
+      "origin": "pre_existing",
+      "snapshot": "2026-11-29-844a42a7.md",
+      "finding_ids": [
+        "F2"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/NousResearch/hermes-agent/issues/153425",
+      "ref": "#153425",
+      "title_en": "Desktop keychain toggle leaves shared gateway tokens plaintext in gateway-connections.json",
+      "title_zh": "Desktop 钥匙串开关开启后共享网关令牌仍以明文保存于 gateway-connections.json",
+      "latent_days": null,
+      "filed_at": "2026-11-11T11:48:03Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Pre-existing community issue remains open; awaiting maintainer response.",
+        "summary_zh": "社区既有 Issue 处于开启状态，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-11-11",
+          "kind": "filed",
+          "url": "https://github.com/NousResearch/hermes-agent/issues/153425",
+          "commit": null,
+          "summary_en": "Community issue opened reporting plaintext gateway tokens in gateway-connections.json despite Desktop keychain toggle.",
+          "summary_zh": "社区提交 Issue 报告开启 Desktop 钥匙串后 gateway-connections.json 仍明文保存网关令牌。"
+        }
+      ]
+    }
+  ],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-29-844a42a7.md",
+      "reported_at": "2026-11-29",
+      "window_days": 90,
+      "status": "embargoed",
+      "advisory_url": null,
+      "fix_commit": null,
+      "fix_release": null,
+      "disclosed_at": null,
+      "summary_en": "2 withheld security findings under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "2 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}

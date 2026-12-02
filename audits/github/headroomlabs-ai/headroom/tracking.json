@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "repo": "headroomlabs-ai/headroom",
+  "forge": "github",
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "v0.45.0",
+    "published_at": "2026-11-22T01:25:35Z",
+    "url": "https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0"
+  },
+  "items": [],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-29-403e2d4f.md",
+      "reported_at": "2026-12-02",
+      "window_days": 90,
+      "status": "embargoed",
+      "summary_en": "4 withheld security findings under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "4 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}

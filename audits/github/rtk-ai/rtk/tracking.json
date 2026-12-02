@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "repo": "rtk-ai/rtk",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "v1.3.0",
+    "published_at": "2026-11-30T08:01:25Z",
+    "url": "https://github.com/rtk-ai/rtk/releases/tag/v1.3.0"
+  },
+  "items": [
+    {
+      "id": "rtk-2956",
+      "origin": "pre_existing",
+      "snapshot": "2026-11-28-895e1e1e.md",
+      "finding_ids": [
+        "F5"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/rtk-ai/rtk/issues/2956",
+      "ref": "#2956",
+      "title_en": "telemetry forget ignores RTK_DB_PATH/config.tracking.database_path, misses redirected tracking DB",
+      "title_zh": "telemetry forget 忽略自定义数据库路径并遗漏重定向后的跟踪库",
+      "latent_days": null,
+      "filed_at": "2026-07-11T20:05:11Z",
+      "status": "triaged",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Pre-existing open issue labeled bug, area:config, priority:medium; no fix merged yet.",
+        "summary_zh": "上游已有开放 Issue（标有 bug、area:config、priority:medium），尚未合并修复。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [
+          "area:config",
+          "bug",
+          "good first issue",
+          "priority:medium"
+        ],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-07-11",
+          "kind": "filed",
+          "url": "https://github.com/rtk-ai/rtk/issues/2956",
+          "commit": null,
+          "summary_en": "Pre-existing upstream issue opened reporting telemetry forget ignores custom tracking DB path.",
+          "summary_zh": "上游已有 Issue 指出 telemetry forget 忽略自定义跟踪库路径。"
+        }
+      ]
+    }
+  ],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-28-895e1e1e.md",
+      "reported_at": "2026-12-02",
+      "window_days": 90,
+      "status": "embargoed",
+      "advisory_url": null,
+      "fix_commit": null,
+      "fix_release": null,
+      "disclosed_at": null,
+      "summary_en": "3 withheld security findings under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "3 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}

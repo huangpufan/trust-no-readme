@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "repo": "Significant-Gravitas/AutoGPT",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "autogpt-platform-beta-v0.12.1",
+    "published_at": "2026-11-26T09:11:17Z",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.1"
+  },
+  "items": [],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-28-0a0e0111.md",
+      "reported_at": "2026-12-02",
+      "window_days": 90,
+      "status": "embargoed",
+      "advisory_url": null,
+      "fix_commit": null,
+      "fix_release": null,
+      "disclosed_at": null,
+      "summary_en": "2 withheld security findings under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "2 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}

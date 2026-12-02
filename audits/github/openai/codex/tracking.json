@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "repo": "openai/codex",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "rust-v0.173.0",
+    "published_at": "2026-12-02T02:16:28Z",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0"
+  },
+  "items": [
+    {
+      "id": "codex-27277",
+      "origin": "pre_existing",
+      "snapshot": "2026-11-28-065e18b0.md",
+      "finding_ids": [
+        "F4"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/openai/codex/issues/27277",
+      "ref": "#27277",
+      "title_en": "Python SDK accepts command and file approvals by default in the low-level client",
+      "title_zh": "Python SDK 底层客户端的默认回调同意命令和文件审批",
+      "latent_days": null,
+      "filed_at": "2026-06-10T02:03:58Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "One public comment. GitHub lists its author's association as NONE. No maintainer reply observed.",
+        "summary_zh": "公开讨论中有一条评论，GitHub 标示评论者与该仓库的关系为 NONE，未见维护者回复。"
+      },
+      "remediation": null,
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [
+          "bug",
+          "sandbox",
+          "safety-check",
+          "app-server"
+        ],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-06-10",
+          "kind": "filed",
+          "url": "https://github.com/openai/codex/issues/27277",
+          "summary_en": "Python SDK accepts command and file approvals by default in the low-level client.",
+          "summary_zh": "Python SDK 底层客户端的默认回调同意命令和文件审批。"
+        }
+      ]
+    },
+    {
+      "id": "codex-35967",
+      "origin": "pre_existing",
+      "snapshot": "2026-11-28-065e18b0.md",
+      "finding_ids": [
+        "F2"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/openai/codex/issues/35967",
+      "ref": "#35967",
+      "title_en": "Local development builds ignore explicit keyring storage for CLI and MCP credentials",
+      "title_zh": "本地开发构建忽略 CLI 和 MCP 的显式密钥环存储设置",
+      "latent_days": null,
+      "filed_at": "2026-07-29T14:24:47Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "One public comment. GitHub lists its author's association as NONE. No maintainer reply observed.",
+        "summary_zh": "公开讨论中有一条评论，GitHub 标示评论者与该仓库的关系为 NONE，未见维护者回复。"
+      },
+      "remediation": null,
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [
+          "bug",
+          "auth",
+          "CLI",
+          "config"
+        ],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-07-29",
+          "kind": "filed",
+          "url": "https://github.com/openai/codex/issues/35967",
+          "summary_en": "Local development builds ignore explicit keyring storage for CLI and MCP credentials.",
+          "summary_zh": "本地开发构建忽略 CLI 和 MCP 的显式密钥环存储设置。"
+        }
+      ]
+    }
+  ],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-28-065e18b0.md",
+      "reported_at": "2026-12-02",
+      "window_days": 90,
+      "status": "embargoed",
+      "summary_en": "2 withheld security findings under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "2 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}

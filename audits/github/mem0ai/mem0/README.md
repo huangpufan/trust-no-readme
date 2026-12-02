@@ -5,7 +5,7 @@
 - **Upstream:** [https://github.com/mem0ai/mem0](https://github.com/mem0ai/mem0)
 - **Latest Audited Revision:** `mem0ai 2.2.1 / mem0-cli 0.2.13` (`cae3d8cd`) · **Audited:** 2026-11-28
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3+D` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-11-29` · **Latest Upstream Release:** `v2.2.1` (2026-11-27)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `ts-v3.3.1` (2026-09-25)
 - **Category:** `dev-tool` · **Tags:** `telemetry-content-forwarding`, `fake-delete`, `person-profile-tracking`, `dry-run-ignored`, `pause-bypass`, `unpinned-runtime-reinstall`
 - **Headline (EN):** Hosted SDK sends raw instructions/emails to PostHog, 219-day fake delete & make clean retention, CLI $identify vs. anonymous copy
 - **核心摘要 (ZH):** 托管 SDK 原文进 PostHog、219 天三层假删除含 make clean 留盘、CLI 实测发邮箱缝合及开关漏网
@@ -15,9 +15,10 @@
 
 | Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
 |---|---|---|---|---|---|---|
-| [#8075](https://github.com/mem0ai/mem0/issues/8075) | `audit_filed` | `F2`, `F3` | `open` | No maintainer reply (0d as of 2026-11-29) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
-| [#8076](https://github.com/mem0ai/mem0/issues/8076) | `audit_filed` | `F1` | `open` | No maintainer reply (0d as of 2026-11-29) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
-| [#8077](https://github.com/mem0ai/mem0/issues/8077) | `audit_filed` | `F5` | `open` | No maintainer reply (0d as of 2026-11-29) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#8075](https://github.com/mem0ai/mem0/issues/8075) | `audit_filed` | `F2`, `F3` | `triaged` | No maintainer reply (3d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#8076](https://github.com/mem0ai/mem0/issues/8076) | `audit_filed` | `F1` | `triaged` | No maintainer reply (3d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#8077](https://github.com/mem0ai/mem0/issues/8077) | `audit_filed` | `F5` | `triaged` | No maintainer reply (3d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; external community user independently reproduced both parts on 2026-11-29; awaiting maintainer response. |
+| [#8079](https://github.com/mem0ai/mem0/issues/8079) | `audit_filed` | `F3`, `F1` | `triaged` | No maintainer reply (3d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
@@ -27,6 +28,7 @@
 
 ## Upstream Timeline
 
+- `2026-11-29` · #8079 · `filed`: Filed follow-up upstream bug issue covering TS SDK telemetry case check, whoami telemetry, CLI auth config rewrite, and partial delete_all failures at cae3d8cd. ([link](https://github.com/mem0ai/mem0/issues/8079))
 - `2026-11-29` · #8077 · `filed`: Filed upstream bug issue covering F5 at cae3d8cd. ([link](https://github.com/mem0ai/mem0/issues/8077))
 - `2026-11-29` · #8076 · `filed`: Filed upstream bug issue covering F1 at cae3d8cd. ([link](https://github.com/mem0ai/mem0/issues/8076))
 - `2026-11-29` · #8075 · `filed`: Filed upstream bug issue covering F2 and F3 at cae3d8cd. ([link](https://github.com/mem0ai/mem0/issues/8075))
@@ -35,4 +37,4 @@
 
 | Date | Revision | Rating | Status | Report |
 |---|---|---|---|---|
-| 2026-11-28 | `mem0ai 2.2.1 / mem0-cli 0.2.13` · [`cae3d8cd`](https://github.com/mem0ai/mem0/tree/cae3d8cda89437863e047a311688d7f44cceef60) | <img src="../../../../assets/badges/card-h3-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H3 / R3, E3+D); Peak H3/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-28-cae3d8cd.md) · [中文](./2026-11-28-cae3d8cd.zh-CN.md) |
+| 2026-11-28 | `mem0ai 2.2.1 / mem0-cli 0.2.13` · [`cae3d8cd`](https://github.com/mem0ai/mem0/tree/cae3d8cda89437863e047a311688d7f44cceef60) | <img src="../../../../assets/badges/verdict-isolate.svg" alt="Isolate" width="68" height="20">&#160;`E3+D`<br><img src="../../../../assets/badges/meter-h3.svg" alt="H3" width="74" height="20">&#160;<img src="../../../../assets/badges/meter-r3.svg" alt="R3" width="74" height="20"> | `active` | [EN](./2026-11-28-cae3d8cd.md) · [中文](./2026-11-28-cae3d8cd.zh-CN.md) |

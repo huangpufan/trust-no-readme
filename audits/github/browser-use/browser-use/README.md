@@ -5,7 +5,7 @@
 - **Upstream:** [https://github.com/browser-use/browser-use](https://github.com/browser-use/browser-use)
 - **Latest Audited Revision:** `1.0.8` (`94784c1f`) · **Audited:** 2026-11-26
 - **Current Rating:** `H4` (`h3_scope=primary`) / `R3` · **Evidence:** `E3+D` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **Community PRs Only** (仅社区 PR·维护者未回复) · **Last Checked:** `2026-11-27` · **Latest Upstream Release:** `1.0.9` (2026-11-26)
+- **Upstream Response Posture:** **Community PRs Only** (仅社区 PR·维护者未回复) · **Last Checked:** `2026-11-29` · **Latest Upstream Release:** `1.0.9` (2026-11-26)
 - **Category:** `browser-agent` · **Tags:** `telemetry-opt-out-bypass`, `pinned-dependency-leak`, `prompt-driven-feedback`, `person-profile-tracking`, `silent-policy-removal`, `host-code-execution`, `personal-browser-profile`, `temp-file-retention`
 - **Headline (EN):** 141-day raw script/password telemetry (PR #733 rejected), 46s README wipe, coding-agent opt-out bypass & silent --help tracking.
 - **核心摘要 (ZH):** 持续141天上传脚本与密码（拒合PR#733）、46秒删光README遥测节、借编程Agent绕过关闭开关、连--help也开人物画像。
@@ -15,12 +15,13 @@
 
 | Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
 |---|---|---|---|---|---|---|
-| [#6541](https://github.com/browser-use/browser-use/issues/6541) | `audit_filed` | `F1`, `F4` | `pr_open` | No maintainer reply (1d as of 2026-11-27) | [PR #6545](https://github.com/browser-use/browser-use/pull/6545) (community) | External contributor opened partial PR #6545 (CLI person-profile only); release 1.0.9 shipped without addressing #6541 and maintainers have not replied yet. |
-| [#6542](https://github.com/browser-use/browser-use/issues/6542) | `audit_filed` | `F5` | `pr_open` | No maintainer reply (1d as of 2026-11-27) | [PR #6549](https://github.com/browser-use/browser-use/pull/6549) (community) | External contributor opened PR #6549; release 1.0.9 shipped without addressing #6542 and maintainers have not replied yet. |
-| [#6467](https://github.com/browser-use/browser-use/issues/6467) | `pre_existing` | `F3` | `pr_open` | No maintainer reply (9d as of 2026-11-27) | [PR #6470](https://github.com/browser-use/browser-use/pull/6470) (contributor) | Pre-existing community issue open since 2026-11-18 with external PR #6470 unmerged; no maintainer response recorded. |
+| [#6541](https://github.com/browser-use/browser-use/issues/6541) | `audit_filed` | `F1`, `F4` | `pr_open` | No maintainer reply (3d as of 2026-11-29) | [PR #6545](https://github.com/browser-use/browser-use/pull/6545) (community) | External contributors opened two partial PRs (#6545 on 2026-11-26 and #6557 on 2026-11-28, both targeting CLI $process_person_profile only); release 1.0.9 shipped without addressing #6541 and maintainers have not replied. |
+| [#6542](https://github.com/browser-use/browser-use/issues/6542) | `audit_filed` | `F5` | `pr_open` | No maintainer reply (3d as of 2026-11-29) | [PR #6549](https://github.com/browser-use/browser-use/pull/6549) (community) | External contributor opened PR #6549 (community reviewer noted _send() edge cases on 2026-11-27, CLA unsigned); release 1.0.9 shipped without addressing #6542 and maintainers have not replied. |
+| [#6467](https://github.com/browser-use/browser-use/issues/6467) | `pre_existing` | `F3` | `pr_open` | No maintainer reply (11d as of 2026-11-29) | [PR #6470](https://github.com/browser-use/browser-use/pull/6470) (contributor) | Pre-existing community issue open since 2026-11-18; contributor updated PR #6470 on 2026-11-27 with standalone feedback disclosures across skills and READMEs, still unmerged with no maintainer response. |
 
 ## Upstream Timeline
 
+- `2026-11-28` · #6541 · `pr_opened`: Second community contributor opened partial PR #6557 stripping $process_person_profile in scrub_cli_event; awaiting maintainer review. ([link](https://github.com/browser-use/browser-use/pull/6557))
 - `2026-11-27` · #6542 · `pr_opened`: Community contributor opened PR #6549 dropping queued non-consent events on runtime disable; awaiting maintainer review. ([link](https://github.com/browser-use/browser-use/pull/6549))
 - `2026-11-26` · #6542 · `filed`: Filed upstream bug issue covering F5 at 94784c1f / 1.0.8. ([link](https://github.com/browser-use/browser-use/issues/6542))
 - `2026-11-26` · #6541 · `filed`: Filed upstream bug issue covering F1 and F4 at 94784c1f / 1.0.8. ([link](https://github.com/browser-use/browser-use/issues/6541))
@@ -31,4 +32,4 @@
 
 | Date | Revision | Rating | Status | Report |
 |---|---|---|---|---|
-| 2026-11-26 | `1.0.8` · [`94784c1f`](https://github.com/browser-use/browser-use/tree/94784c1f7ecb6b0a5f565b7f9fba59e395b7e048) | <img src="../../../../assets/badges/card-h4-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H4 / R3, E3+D); Peak H4/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-26-94784c1f.md) · [中文](./2026-11-26-94784c1f.zh-CN.md) |
+| 2026-11-26 | `1.0.8` · [`94784c1f`](https://github.com/browser-use/browser-use/tree/94784c1f7ecb6b0a5f565b7f9fba59e395b7e048) | <img src="../../../../assets/badges/verdict-isolate.svg" alt="Isolate" width="68" height="20">&#160;`E3+D`<br><img src="../../../../assets/badges/meter-h4.svg" alt="H4" width="74" height="20">&#160;<img src="../../../../assets/badges/meter-r3.svg" alt="R3" width="74" height="20"> | `active` | [EN](./2026-11-26-94784c1f.md) · [中文](./2026-11-26-94784c1f.zh-CN.md) |

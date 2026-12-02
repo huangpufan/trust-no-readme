@@ -5,7 +5,7 @@
 - **Upstream:** [https://github.com/reporails/cli](https://github.com/reporails/cli)
 - **Latest Audited Revision:** `0.6.9` (`925c31ac`) · **Audited:** 2026-11-29
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3+D` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-11-29` · **Latest Upstream Release:** `0.6.9` (2026-11-25)
+- **Upstream Response Posture:** **Fixed on Main (Unreleased)** (主干已全修·待发版) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `0.6.10` (2026-12-01)
 - **Category:** `dev-tool` · **Tags:** `offline-claim-mismatch`, `unpinned-remote-installer`, `plaintext-ci-cache`, `metadata-correlation`, `fail-open-ci-gate`, `rule-engine-mismatch`
 - **Headline (EN):** Cached runs still call /v1/handshake vs. 'offline' docs, unpinned npx uv installer, plaintext CI map cache & empty-2xx min-score pass.
 - **核心摘要 (ZH):** 缓存模型仍须联网握手（文档称离线）、npx冷启动无校验装uv、Action缓存明文分析、残缺2xx放行评分门禁。
@@ -15,11 +15,15 @@
 
 | Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
 |---|---|---|---|---|---|---|
-| [#75](https://github.com/reporails/cli/issues/75) | `audit_filed` | `F5` | `open` | No maintainer reply (0d as of 2026-11-29) | None yet | min-score gate passes (exit 0) when /v1/diagnose returns 2xx without report |
-| [#76](https://github.com/reporails/cli/issues/76) | `audit_filed` | `F6` | `open` | No maintainer reply (0d as of 2026-11-29) | None yet | CODEX:S:0003 misses inline TOML [hooks] tables due to JSON-only regex |
+| [#75](https://github.com/reporails/cli/issues/75) | `audit_filed` | `F5` | `verified_main` | No maintainer reply (3d as of 2026-12-02)<br>Merged in **2d** | [PR #77](https://github.com/reporails/cli/pull/77) (contributor)<br>[`66b8eae1`](https://github.com/reporails/cli/commit/66b8eae153caeb03ebd318ba16e65a25022323fc)<br>Shipped `0.6.10` | Verified commit 66b8eae1 diff: _deserialize_lint_result() now raises ValueError when report is missing or not a dict, returning malformed_response FunnelError; action/parse_result.py emits server-unavailable and action/min_score_gate.py exits 1. |
+| [#76](https://github.com/reporails/cli/issues/76) | `audit_filed` | `F6` | `verified_main` | No maintainer reply (3d as of 2026-12-02)<br>Merged in **2d** | [PR #77](https://github.com/reporails/cli/pull/77) (contributor)<br>[`66b8eae1`](https://github.com/reporails/cli/commit/66b8eae153caeb03ebd318ba16e65a25022323fc)<br>Shipped `0.6.10` | Verified commit 66b8eae1 diff: CODEX:S:0003 replaced JSON-only regexes with mechanical hook_handlers require.event check over read_hook_config() supporting both JSON and TOML [hooks] tables, with TOML pass/fail fixtures added. |
 
 ## Upstream Timeline
 
+- `2026-12-02` · #76 · `verified_main`: Verified F6 fix in commit 66b8eae1 diff across hook-valid-event-types/checks.yml and hook_handlers.py. ([`66b8eae1`](https://github.com/reporails/cli/commit/66b8eae153caeb03ebd318ba16e65a25022323fc))
+- `2026-12-02` · #75 · `verified_main`: Verified F5 fix in commit 66b8eae1 diff across api_client.py, parse_result.py, and min_score_gate.py. ([`66b8eae1`](https://github.com/reporails/cli/commit/66b8eae153caeb03ebd318ba16e65a25022323fc))
+- `2026-12-01` · #76 · `fix_merged`: Merged PR #77 (shipped in 0.6.10) closing #76. ([`66b8eae1`](https://github.com/reporails/cli/commit/66b8eae153caeb03ebd318ba16e65a25022323fc))
+- `2026-12-01` · #75 · `fix_merged`: Merged PR #77 (shipped in 0.6.10) closing #75. ([`66b8eae1`](https://github.com/reporails/cli/commit/66b8eae153caeb03ebd318ba16e65a25022323fc))
 - `2026-11-29` · #76 · `filed`: Filed upstream bug issue covering F6 at 925c31ac and 0.6.9. ([link](https://github.com/reporails/cli/issues/76))
 - `2026-11-29` · #75 · `filed`: Filed upstream bug issue covering F5 at 925c31ac and 0.6.9. ([link](https://github.com/reporails/cli/issues/75))
 
@@ -27,4 +31,4 @@
 
 | Date | Revision | Rating | Status | Report |
 |---|---|---|---|---|
-| 2026-11-29 | `0.6.9` · [`925c31ac`](https://github.com/reporails/cli/tree/925c31ac743c7b685addd54b98dc3970b89095b9) | <img src="../../../../assets/badges/card-h3-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H3 / R3, E3+D); Peak H3/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-29-925c31ac.md) · [中文](./2026-11-29-925c31ac.zh-CN.md) |
+| 2026-11-29 | `0.6.9` · [`925c31ac`](https://github.com/reporails/cli/tree/925c31ac743c7b685addd54b98dc3970b89095b9) | <img src="../../../../assets/badges/verdict-isolate.svg" alt="Isolate" width="68" height="20">&#160;`E3+D`<br><img src="../../../../assets/badges/meter-h3.svg" alt="H3" width="74" height="20">&#160;<img src="../../../../assets/badges/meter-r3.svg" alt="R3" width="74" height="20"> | `active` | [EN](./2026-11-29-925c31ac.md) · [中文](./2026-11-29-925c31ac.zh-CN.md) |

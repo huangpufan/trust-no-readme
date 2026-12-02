@@ -3,11 +3,11 @@
   "repo": "reporails/cli",
   "forge": "github",
   "official_bots": [],
-  "last_checked_at": "2026-11-29",
+  "last_checked_at": "2026-12-02",
   "latest_upstream_release": {
-    "tag": "0.6.9",
-    "published_at": "2026-11-25T12:27:15Z",
-    "url": "https://github.com/reporails/cli/releases/tag/0.6.9"
+    "tag": "0.6.10",
+    "published_at": "2026-12-01T12:25:19Z",
+    "url": "https://github.com/reporails/cli/releases/tag/0.6.10"
   },
   "items": [
     {
@@ -17,40 +17,51 @@
       "finding_ids": [
         "F5"
       ],
-      "resolved_findings": [],
+      "resolved_findings": [
+        "F5"
+      ],
       "url": "https://github.com/reporails/cli/issues/75",
       "ref": "#75",
       "title_en": "min-score gate passes (exit 0) when /v1/diagnose returns 2xx without report",
       "title_zh": "缺少 report 的残缺 2xx 响应使 Action min-score 门禁退出 0 放行",
       "latent_days": null,
       "filed_at": "2026-11-29T04:56:30Z",
-      "status": "open",
+      "status": "verified_main",
       "maintainer_response": {
         "replied": false,
         "first_reply_at": null,
-        "first_decision_at": null,
-        "actor": null,
-        "summary_en": null,
-        "summary_zh": null
+        "first_decision_at": "2026-12-01T12:10:59Z",
+        "actor": "cleverhoods",
+        "summary_en": "Closed via release PR #77 (0.6.10) on 2026-12-01 with no issue comments.",
+        "summary_zh": "于 2026-12-01 通过发布 PR #77（0.6.10）关闭，Issue 下无评论。"
       },
       "remediation": {
-        "pr_url": null,
-        "pr_author_type": null,
-        "fix_commit": null,
-        "merged_at": null,
-        "fix_release": null,
-        "verified_at": null,
+        "pr_url": "https://github.com/reporails/cli/pull/77",
+        "pr_author_type": "contributor",
+        "fix_commit": "66b8eae153caeb03ebd318ba16e65a25022323fc",
+        "merged_at": "2026-12-01T12:10:59Z",
+        "fix_release": "0.6.10",
+        "verified_at": "2026-12-02",
         "verified_snapshot": null,
-        "verification_summary_en": null,
-        "verification_summary_zh": null
+        "verification_summary_en": "Verified commit 66b8eae1 diff: _deserialize_lint_result() now raises ValueError when report is missing or not a dict, returning malformed_response FunnelError; action/parse_result.py emits server-unavailable and action/min_score_gate.py exits 1.",
+        "verification_summary_zh": "已核验提交 66b8eae1 diff：_deserialize_lint_result() 在缺少 report 或非字典时抛出 ValueError 并返回 malformed_response 错误，action/parse_result.py 输出 server-unavailable，action/min_score_gate.py 退出 1。"
       },
-      "resolution_evidence_url": null,
+      "resolution_evidence_url": "https://github.com/reporails/cli/pull/77",
       "observed": {
-        "github_state": "open",
-        "state_reason": null,
+        "github_state": "closed",
+        "state_reason": "completed",
         "labels": [],
-        "closed_at": null,
-        "linked_prs": []
+        "closed_at": "2026-12-01T12:11:01Z",
+        "linked_prs": [
+          {
+            "number": 77,
+            "url": "https://github.com/reporails/cli/pull/77",
+            "state": "closed",
+            "merged": true,
+            "merge_commit_sha": "66b8eae153caeb03ebd318ba16e65a25022323fc",
+            "author_association": "CONTRIBUTOR"
+          }
+        ]
       },
       "events": [
         {
@@ -60,6 +71,22 @@
           "commit": null,
           "summary_en": "Filed upstream bug issue covering F5 at 925c31ac and 0.6.9.",
           "summary_zh": "基于 925c31ac 与 0.6.9 提交覆盖 F5 的上游缺陷 Issue。"
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "fix_merged",
+          "url": "https://github.com/reporails/cli/pull/77",
+          "commit": "66b8eae153caeb03ebd318ba16e65a25022323fc",
+          "summary_en": "Merged PR #77 (shipped in 0.6.10) closing #75.",
+          "summary_zh": "合并 PR #77（随 0.6.10 发布）并关闭 #75。"
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "verified_main",
+          "url": "https://github.com/reporails/cli/pull/77",
+          "commit": "66b8eae153caeb03ebd318ba16e65a25022323fc",
+          "summary_en": "Verified F5 fix in commit 66b8eae1 diff across api_client.py, parse_result.py, and min_score_gate.py.",
+          "summary_zh": "核验提交 66b8eae1 中 api_client.py、parse_result.py 与 min_score_gate.py 的 F5 修复 diff。"
         }
       ]
     },
@@ -70,40 +97,51 @@
       "finding_ids": [
         "F6"
       ],
-      "resolved_findings": [],
+      "resolved_findings": [
+        "F6"
+      ],
       "url": "https://github.com/reporails/cli/issues/76",
       "ref": "#76",
       "title_en": "CODEX:S:0003 misses inline TOML [hooks] tables due to JSON-only regex",
       "title_zh": "CODEX:S:0003 因仅匹配 JSON 正则而漏报内联 TOML [hooks] 表",
       "latent_days": null,
       "filed_at": "2026-11-29T04:56:31Z",
-      "status": "open",
+      "status": "verified_main",
       "maintainer_response": {
         "replied": false,
         "first_reply_at": null,
-        "first_decision_at": null,
-        "actor": null,
-        "summary_en": null,
-        "summary_zh": null
+        "first_decision_at": "2026-12-01T12:10:59Z",
+        "actor": "cleverhoods",
+        "summary_en": "Closed via release PR #77 (0.6.10) on 2026-12-01 with no issue comments.",
+        "summary_zh": "于 2026-12-01 通过发布 PR #77（0.6.10）关闭，Issue 下无评论。"
       },
       "remediation": {
-        "pr_url": null,
-        "pr_author_type": null,
-        "fix_commit": null,
-        "merged_at": null,
-        "fix_release": null,
-        "verified_at": null,
+        "pr_url": "https://github.com/reporails/cli/pull/77",
+        "pr_author_type": "contributor",
+        "fix_commit": "66b8eae153caeb03ebd318ba16e65a25022323fc",
+        "merged_at": "2026-12-01T12:10:59Z",
+        "fix_release": "0.6.10",
+        "verified_at": "2026-12-02",
         "verified_snapshot": null,
-        "verification_summary_en": null,
-        "verification_summary_zh": null
+        "verification_summary_en": "Verified commit 66b8eae1 diff: CODEX:S:0003 replaced JSON-only regexes with mechanical hook_handlers require.event check over read_hook_config() supporting both JSON and TOML [hooks] tables, with TOML pass/fail fixtures added.",
+        "verification_summary_zh": "已核验提交 66b8eae1 diff：CODEX:S:0003 已将仅匹配 JSON 的正则替换为基于 read_hook_config() 的机械检查 hook_handlers require.event，同时支持 JSON 与 TOML [hooks] 表并补充 TOML 测试用例。"
       },
-      "resolution_evidence_url": null,
+      "resolution_evidence_url": "https://github.com/reporails/cli/pull/77",
       "observed": {
-        "github_state": "open",
-        "state_reason": null,
+        "github_state": "closed",
+        "state_reason": "completed",
         "labels": [],
-        "closed_at": null,
-        "linked_prs": []
+        "closed_at": "2026-12-01T12:11:03Z",
+        "linked_prs": [
+          {
+            "number": 77,
+            "url": "https://github.com/reporails/cli/pull/77",
+            "state": "closed",
+            "merged": true,
+            "merge_commit_sha": "66b8eae153caeb03ebd318ba16e65a25022323fc",
+            "author_association": "CONTRIBUTOR"
+          }
+        ]
       },
       "events": [
         {
@@ -113,6 +151,22 @@
           "commit": null,
           "summary_en": "Filed upstream bug issue covering F6 at 925c31ac and 0.6.9.",
           "summary_zh": "基于 925c31ac 与 0.6.9 提交覆盖 F6 的上游缺陷 Issue。"
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "fix_merged",
+          "url": "https://github.com/reporails/cli/pull/77",
+          "commit": "66b8eae153caeb03ebd318ba16e65a25022323fc",
+          "summary_en": "Merged PR #77 (shipped in 0.6.10) closing #76.",
+          "summary_zh": "合并 PR #77（随 0.6.10 发布）并关闭 #76。"
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "verified_main",
+          "url": "https://github.com/reporails/cli/pull/77",
+          "commit": "66b8eae153caeb03ebd318ba16e65a25022323fc",
+          "summary_en": "Verified F6 fix in commit 66b8eae1 diff across hook-valid-event-types/checks.yml and hook_handlers.py.",
+          "summary_zh": "核验提交 66b8eae1 中 hook-valid-event-types/checks.yml 与 hook_handlers.py 的 F6 修复 diff。"
         }
       ]
     }

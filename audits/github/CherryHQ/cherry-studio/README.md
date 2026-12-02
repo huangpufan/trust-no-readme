@@ -40,4 +40,4 @@
 
 | Date | Revision | Rating | Status | Report |
 |---|---|---|---|---|
-| 2026-11-27 | `v2.2.3` · [`62867d8f`](https://github.com/CherryHQ/cherry-studio/tree/62867d8f0047919e37a1cd05315057d5cfcec09e) | <img src="../../../../assets/badges/card-h3-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H3 / R3, E3+D); Peak H3/R3 (at peak)" width="192" height="82"> | `active` | [EN](./2026-11-27-62867d8f.md) · [中文](./2026-11-27-62867d8f.zh-CN.md) |
+| 2026-11-27 | `v2.2.3` · [`62867d8f`](https://github.com/CherryHQ/cherry-studio/tree/62867d8f0047919e37a1cd05315057d5cfcec09e) | <img src="../../../../assets/badges/verdict-isolate.svg" alt="Isolate" width="68" height="20">&#160;`E3+D`<br><img src="../../../../assets/badges/meter-h3.svg" alt="H3" width="74" height="20">&#160;<img src="../../../../assets/badges/meter-r3.svg" alt="R3" width="74" height="20"> | `active` | [EN](./2026-11-27-62867d8f.md) · [中文](./2026-11-27-62867d8f.zh-CN.md) |

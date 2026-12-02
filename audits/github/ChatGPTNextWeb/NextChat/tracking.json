@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "repo": "ChatGPTNextWeb/NextChat",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "v2.16.1",
+    "published_at": "2025-07-29T06:40:25Z",
+    "url": "https://github.com/ChatGPTNextWeb/NextChat/releases/tag/v2.16.1"
+  },
+  "items": [
+    {
+      "id": "nextchat-6283",
+      "origin": "pre_existing",
+      "snapshot": "2026-11-28-1d3dc331.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/ChatGPTNextWeb/NextChat/issues/6283",
+      "ref": "#6283",
+      "title_en": "Self-hosted builds fall back to hardcoded DEFAULT_GA_ID when GA_ID is unset",
+      "title_zh": "自托管部署未配置 GA_ID 时默认回落硬编码 DEFAULT_GA_ID",
+      "latent_days": null,
+      "filed_at": "2025-02-22T16:15:00Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Pre-existing community issue remains open with no linked fix.",
+        "summary_zh": "社区既有 Issue 仍处于开启状态，暂无关联修复。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2025-02-22",
+          "kind": "filed",
+          "url": "https://github.com/ChatGPTNextWeb/NextChat/issues/6283",
+          "commit": null,
+          "summary_en": "Community issue opened reporting default Google Analytics / GTM configuration behavior.",
+          "summary_zh": "社区提交关于 Google Analytics / GTM 默认配置行为的 Issue。"
+        }
+      ]
+    }
+  ],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-28-1d3dc331.md",
+      "reported_at": "2026-11-28",
+      "window_days": 90,
+      "status": "embargoed",
+      "advisory_url": null,
+      "fix_commit": null,
+      "fix_release": null,
+      "disclosed_at": null,
+      "summary_en": "7 withheld security findings under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "7 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}

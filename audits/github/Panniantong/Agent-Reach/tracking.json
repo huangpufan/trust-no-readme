@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "repo": "Panniantong/Agent-Reach",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "v1.6.1",
+    "published_at": "2026-11-01T07:24:15Z",
+    "url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1"
+  },
+  "items": [
+    {
+      "id": "agent-reach-1017",
+      "origin": "pre_existing",
+      "snapshot": "2026-11-28-8d9ecc1f.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/Panniantong/Agent-Reach/issues/1017",
+      "ref": "#1017",
+      "title_en": "Clarify conflicting browser-session import and account-selection guidance",
+      "title_zh": "澄清冲突的浏览器会话导入与账户选择说明",
+      "latent_days": null,
+      "filed_at": "2026-11-21T03:35:51Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Pre-existing open issue tracking conflicting browser-session reuse documentation; no maintainer reply observed yet.",
+        "summary_zh": "已有开放 Issue 追踪冲突的浏览器会话复用文档，暂未见维护者回复。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-11-21",
+          "kind": "filed",
+          "url": "https://github.com/Panniantong/Agent-Reach/issues/1017",
+          "commit": null,
+          "summary_en": "Pre-existing upstream issue opened covering conflicting browser-session import and account-selection guidance.",
+          "summary_zh": "上游已有 Issue 提出浏览器会话导入与账户选择说明冲突。"
+        }
+      ]
+    }
+  ],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-28-8d9ecc1f.md",
+      "reported_at": "2026-12-02",
+      "window_days": 90,
+      "status": "embargoed",
+      "advisory_url": null,
+      "fix_commit": null,
+      "fix_release": null,
+      "disclosed_at": null,
+      "summary_en": "3 withheld security findings under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "3 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}

@@ -3,11 +3,11 @@
   "repo": "mem0ai/mem0",
   "forge": "github",
   "official_bots": [],
-  "last_checked_at": "2026-11-29",
+  "last_checked_at": "2026-12-02",
   "latest_upstream_release": {
-    "tag": "v2.2.1",
-    "published_at": "2026-11-27T00:00:00Z",
-    "url": "https://pypi.org/project/mem0ai/2.2.1/"
+    "tag": "ts-v3.3.1",
+    "published_at": "2026-09-25T17:36:35Z",
+    "url": "https://github.com/mem0ai/mem0/releases/tag/ts-v3.3.1"
   },
   "items": [
     {
@@ -25,7 +25,7 @@
       "title_zh": "托管 Python SDK 将项目指令/成员邮箱/反馈原文发往 PostHog，且 CLI/.env.example 文档口径冲突",
       "latent_days": null,
       "filed_at": "2026-11-29T08:17:30Z",
-      "status": "open",
+      "status": "triaged",
       "maintainer_response": {
         "replied": false,
         "first_reply_at": null,
@@ -49,7 +49,10 @@
       "observed": {
         "github_state": "open",
         "state_reason": null,
-        "labels": [],
+        "labels": [
+          "cli",
+          "sdk-python"
+        ],
         "closed_at": null,
         "linked_prs": []
       },
@@ -78,7 +81,7 @@
       "title_zh": "自托管 make clean 遗留宿主机 ./history/history.db，且面板永久删除仍留可读历史明文",
       "latent_days": 219,
       "filed_at": "2026-11-29T08:17:35Z",
-      "status": "open",
+      "status": "triaged",
       "maintainer_response": {
         "replied": false,
         "first_reply_at": null,
@@ -102,7 +105,10 @@
       "observed": {
         "github_state": "open",
         "state_reason": null,
-        "labels": [],
+        "labels": [
+          "rest-api",
+          "sdk-python"
+        ],
         "closed_at": null,
         "linked_prs": []
       },
@@ -131,7 +137,65 @@
       "title_zh": "Claude Code 插件 flush_worker.py 漏查 paused，forget_local_repo 漏删 pending/*.json",
       "latent_days": null,
       "filed_at": "2026-11-29T08:17:40Z",
-      "status": "open",
+      "status": "triaged",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; external community user independently reproduced both parts on 2026-11-29; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，外部社区用户于 2026-11-29 独立复现两项问题，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [
+          "integrations",
+          "plugin",
+          "sdk-python"
+        ],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-11-29",
+          "kind": "filed",
+          "url": "https://github.com/mem0ai/mem0/issues/8077",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F5 at cae3d8cd.",
+          "summary_zh": "基于 cae3d8cd 提交覆盖 F5 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "mem0-8079",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-cae3d8cd.md",
+      "finding_ids": [
+        "F3",
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/mem0ai/mem0/issues/8079",
+      "ref": "#8079",
+      "title_en": "Platform TS SDK ignores MEM0_TELEMETRY=False; whoami fires telemetry; CLI auth refresh persists env key & rewrites configs",
+      "title_zh": "托管 TS SDK 忽略 MEM0_TELEMETRY=False；whoami 仍发遥测；CLI 认证刷新落盘环境变量并改写配置",
+      "latent_days": null,
+      "filed_at": "2026-11-29T09:04:40Z",
+      "status": "triaged",
       "maintainer_response": {
         "replied": false,
         "first_reply_at": null,
@@ -155,7 +219,10 @@
       "observed": {
         "github_state": "open",
         "state_reason": null,
-        "labels": [],
+        "labels": [
+          "cli",
+          "sdk-python"
+        ],
         "closed_at": null,
         "linked_prs": []
       },
@@ -163,10 +230,10 @@
         {
           "date": "2026-11-29",
           "kind": "filed",
-          "url": "https://github.com/mem0ai/mem0/issues/8077",
+          "url": "https://github.com/mem0ai/mem0/issues/8079",
           "commit": null,
-          "summary_en": "Filed upstream bug issue covering F5 at cae3d8cd.",
-          "summary_zh": "基于 cae3d8cd 提交覆盖 F5 的上游 Issue。"
+          "summary_en": "Filed follow-up upstream bug issue covering TS SDK telemetry case check, whoami telemetry, CLI auth config rewrite, and partial delete_all failures at cae3d8cd.",
+          "summary_zh": "基于 cae3d8cd 补充提交上游 Issue，涵盖 TS SDK 遥测大小写检查、whoami 遥测、CLI 认证刷新改写配置及 delete_all 部分失败仍报成功。"
         }
       ]
     }

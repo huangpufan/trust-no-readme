@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "repo": "janhq/jan",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "v0.8.8",
+    "published_at": "2026-10-28T03:31:54Z",
+    "url": "https://github.com/janhq/jan/releases/tag/v0.8.8"
+  },
+  "items": [
+    {
+      "id": "jan-7834",
+      "origin": "pre_existing",
+      "snapshot": "2026-11-28-49a84bde.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/janhq/jan/issues/7834",
+      "ref": "#7834",
+      "title_en": "How do I stop Jan from automatically downloading models on startup?",
+      "title_zh": "如何阻止 Jan 在启动时自动下载模型",
+      "latent_days": null,
+      "filed_at": "2026-03-27T02:52:49Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Pre-existing open community issue related to F1 automatic startup model downloads; awaiting maintainer resolution.",
+        "summary_zh": "与 F1 启动时自动下载模型相关的社区既有开放 Issue，等待维护者处理。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-03-27",
+          "kind": "filed",
+          "url": "https://github.com/janhq/jan/issues/7834",
+          "commit": null,
+          "summary_en": "Pre-existing community issue reporting automatic model downloads on startup without user opt-out.",
+          "summary_zh": "社区既有开放 Issue，反馈启动时未经用户同意自动下载模型。"
+        }
+      ]
+    }
+  ],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-28-49a84bde.md",
+      "reported_at": "2026-12-02",
+      "window_days": 90,
+      "status": "embargoed",
+      "advisory_url": null,
+      "fix_commit": null,
+      "fix_release": null,
+      "disclosed_at": null,
+      "summary_en": "7 withheld security findings under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "7 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}

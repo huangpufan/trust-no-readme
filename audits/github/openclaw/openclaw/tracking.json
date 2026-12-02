@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "repo": "openclaw/openclaw",
+  "forge": "github",
+  "official_bots": [],
+  "last_checked_at": "2026-12-02",
+  "latest_upstream_release": {
+    "tag": "v2026.12.1",
+    "published_at": "2026-12-02T05:55:13Z",
+    "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1"
+  },
+  "items": [],
+  "private_disclosures": [
+    {
+      "id": "cvd-1",
+      "snapshot": "2026-11-28-918efa7f.md",
+      "reported_at": "2026-12-02",
+      "window_days": 90,
+      "status": "embargoed",
+      "advisory_url": null,
+      "fix_commit": null,
+      "fix_release": null,
+      "disclosed_at": null,
+      "summary_en": "1 withheld security finding under 90-day coordinated private disclosure (details omitted).",
+      "summary_zh": "1 项处于 90 天负责任私密披露期的暂隐安全问题（细节暂隐）。"
+    }
+  ]
+}
