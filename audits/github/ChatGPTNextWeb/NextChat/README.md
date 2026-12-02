@@ -16,6 +16,7 @@
 | Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
 |---|---|---|---|---|---|---|
 | [#6283](https://github.com/ChatGPTNextWeb/NextChat/issues/6283) | `pre_existing` | `F1` | `open` | No maintainer reply (648d as of 2026-12-02) | None yet | Pre-existing community issue remains open with no linked fix. |
+| [#6970](https://github.com/ChatGPTNextWeb/NextChat/issues/6970) | `audit_filed` | `F2`, `F3` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
@@ -25,6 +26,7 @@
 
 ## Upstream Timeline
 
+- `2026-12-02` · #6970 · `filed`: Filed upstream bug issue covering F2, F3 at 1d3dc331. ([link](https://github.com/ChatGPTNextWeb/NextChat/issues/6970))
 - `2025-02-22` · #6283 · `filed`: Community issue opened reporting default Google Analytics / GTM configuration behavior. ([link](https://github.com/ChatGPTNextWeb/NextChat/issues/6283))
 
 ## Audit Snapshots (Newest First)

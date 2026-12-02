@@ -9,7 +9,114 @@
     "published_at": "2026-12-01T23:51:49Z",
     "url": "https://github.com/ruvnet/ruflo/releases/tag/v3.82.0"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "ruflo-5231",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-2d4180f6.md",
+      "finding_ids": [
+        "F4"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/ruvnet/ruflo/issues/5231",
+      "ref": "#5231",
+      "title_en": "Funnel confirms opt-out and local deletion after state I/O fails",
+      "title_zh": "Funnel 可在存储操作失败后确认已撤回并删除",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:57:13Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/ruvnet/ruflo/issues/5231",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F4 at 2d4180f6.",
+          "summary_zh": "基于 2d4180f6 提交覆盖 F4 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "ruflo-5232",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-2d4180f6.md",
+      "finding_ids": [
+        "F8"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/ruvnet/ruflo/issues/5232",
+      "ref": "#5232",
+      "title_en": "Neural import displays “Signature Verified” without a successful verifier result",
+      "title_zh": "Neural 导入可在没有验证结论时显示签名已验证",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:57:19Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/ruvnet/ruflo/issues/5232",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F8 at 2d4180f6.",
+          "summary_zh": "基于 2d4180f6 提交覆盖 F8 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

@@ -9,7 +9,114 @@
     "published_at": "2026-11-26T17:52:02Z",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "ollama-20096",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-05414188.md",
+      "finding_ids": [
+        "F3"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/ollama/ollama/issues/20096",
+      "ref": "#20096",
+      "title_en": "Desktop ModelPicker sends unmatched search queries and local model names to ollama.com before cloudDisabled filtering",
+      "title_zh": "[桌面模型选择器向注册表发送未匹配输入和本地模型名](#f3-桌面模型选择器向注册表发送未匹配输入和本地模型名)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:55:58Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/ollama/ollama/issues/20096",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F3 at 05414188.",
+          "summary_zh": "基于 05414188 提交覆盖 F3 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "ollama-20097",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-05414188.md",
+      "finding_ids": [
+        "F11"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/ollama/ollama/issues/20097",
+      "ref": "#20097",
+      "title_en": "CLI /set nohistory still buffers prompts in memory and persists them if history is re-enabled in the same session",
+      "title_zh": "[CLI 关闭历史后仍缓冲输入，同一会话重新开启可写回](#f11-cli-关闭历史后仍缓冲输入同一会话重新开启可写回)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:56:07Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/ollama/ollama/issues/20097",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F11 at 05414188.",
+          "summary_zh": "基于 05414188 提交覆盖 F11 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

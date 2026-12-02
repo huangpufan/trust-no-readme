@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/ollama/ollama](https://github.com/ollama/ollama)
 - **Latest Audited Revision:** `v0.40.19 (+2 commits)` (`05414188`) · **Audited:** 2026-11-29
 - **Current Rating:** `H2` (`h3_scope=none`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v0.40.19` (2026-11-26)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v0.40.19` (2026-11-26)
 - **Category:** `local-llm-runtime` · **Tags:** `model-picker-egress`, `persistent-device-id`, `signed-startup-refresh`, `codex-auth-temp-copy`, `cli-nohistory-buffer`, `chat-delete-cache-error`
 - **Headline (EN):** Desktop model picker probes ollama.com with unmatched input, updater runs before download toggle with device ID, nohistory buffers
 - **核心摘要 (ZH):** 桌面模型选择器向注册表外发未匹配输入，更新检查早于下载开关且带持久设备 ID，关闭历史仍缓冲输入
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#20096](https://github.com/ollama/ollama/issues/20096) | `audit_filed` | `F3` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#20097](https://github.com/ollama/ollama/issues/20097) | `audit_filed` | `F11` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #20097 · `filed`: Filed upstream bug issue covering F11 at 05414188. ([link](https://github.com/ollama/ollama/issues/20097))
+- `2026-12-02` · #20096 · `filed`: Filed upstream bug issue covering F3 at 05414188. ([link](https://github.com/ollama/ollama/issues/20096))
 
 ## Audit Snapshots (Newest First)
 

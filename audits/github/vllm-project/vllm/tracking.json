@@ -9,7 +9,114 @@
     "published_at": "2026-11-16T23:22:00Z",
     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "vllm-71291",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-3a0b7f12.md",
+      "finding_ids": [
+        "F5"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/vllm-project/vllm/issues/71291",
+      "ref": "#71291",
+      "title_en": "gfx1250 image build skips TLS certificate verification for two bundled scripts",
+      "title_zh": "[gfx1250 服务镜像继承了下载时未校验证书的脚本](#finding-5)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:57:56Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/vllm-project/vllm/issues/71291",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F5 at 3a0b7f12.",
+          "summary_zh": "基于 3a0b7f12 提交覆盖 F5 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "vllm-71292",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-3a0b7f12.md",
+      "finding_ids": [
+        "F6"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/vllm-project/vllm/issues/71292",
+      "ref": "#71292",
+      "title_en": "gRPC trace exporter sets insecure=True when an OTLP endpoint is configured",
+      "title_zh": "[gRPC 追踪导出器显式请求不安全传输](#finding-6)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:58:04Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/vllm-project/vllm/issues/71292",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F6 at 3a0b7f12.",
+          "summary_zh": "基于 3a0b7f12 提交覆盖 F6 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

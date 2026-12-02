@@ -62,6 +62,166 @@
           "summary_zh": "社区既有开放 Issue，反馈启动时未经用户同意自动下载模型。"
         }
       ]
+    },
+    {
+      "id": "jan-9748",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-49a84bde.md",
+      "finding_ids": [
+        "F2"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/janhq/jan/issues/9748",
+      "ref": "#9748",
+      "title_en": "Nightly CLI TUI dispatches signed install-ID update/usage check on every launch despite \"Once every 24h\" help text",
+      "title_zh": "[nightly CLI 每次进入 TUI 均发送带安装标识的签名检查，与 24h 帮助冲突](#f2-nightly-cli-每次进入-tui-均发送带安装标识的签名检查与...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:54:45Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/janhq/jan/issues/9748",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F2 at 49a84bde.",
+          "summary_zh": "基于 49a84bde 提交覆盖 F2 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "jan-9749",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-49a84bde.md",
+      "finding_ids": [
+        "F1",
+        "F3"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/janhq/jan/issues/9749",
+      "ref": "#9749",
+      "title_en": "llama.cpp bootstrapDefaultEmbedder skips hasSetupConsent() on first start, and AnalyticProvider async callback can re-enable PostHog...",
+      "title_zh": "[内置 llama.cpp 引擎首次配置绕过同意检查自动下载嵌入模型](#f1-内置-llamacpp-引擎首次配置绕过同意检查自动下载嵌入模型)；[撤回桌面分析同意后，挂起...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:54:55Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/janhq/jan/issues/9749",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1, F3 at 49a84bde.",
+          "summary_zh": "基于 49a84bde 提交覆盖 F1、F3 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "jan-9750",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-49a84bde.md",
+      "finding_ids": [
+        "F11"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/janhq/jan/issues/9750",
+      "ref": "#9750",
+      "title_en": "CLI self-updater and install scripts proceed with binary replacement when SHA-256 digest is absent",
+      "title_zh": "[CLI 自更新与安装脚本在缺少 SHA-256 摘要时仍继续替换可执行文件](#f11-cli-自更新与安装脚本在缺少-sha-256-摘要时仍继续替换可执行文件)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:55:03Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/janhq/jan/issues/9750",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F11 at 49a84bde.",
+          "summary_zh": "基于 49a84bde 提交覆盖 F11 的上游 Issue。"
+        }
+      ]
     }
   ],
   "private_disclosures": [

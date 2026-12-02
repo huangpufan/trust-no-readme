@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/langgenius/dify](https://github.com/langgenius/dify)
 - **Latest Audited Revision:** `1.20.0 (+338 commits)` (`ad860bff`) · **Audited:** 2026-11-28
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `1.20.0` (2026-11-18)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `1.20.0` (2026-11-18)
 - **Category:** `ai-workflow` · **Tags:** `sandbox-egress-mismatch`, `silent-delete-failure`, `signature-verification-override`, `instance-id-telemetry`, `plaintext-token-fallback`, `jina-subpage-host-shift`
 - **Headline (EN):** Agent Squid proxy allows public internet despite Compose allowlist comment, DeleteJob ignores rm errors, middleware disables signature check
 - **核心摘要 (ZH):** Agent 沙箱代理放行公网违背 Compose 注释，DeleteJob 丢弃删盘错误，开发中间件关闭插件验签
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#47651](https://github.com/langgenius/dify/issues/47651) | `audit_filed` | `F1` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#47652](https://github.com/langgenius/dify/issues/47652) | `audit_filed` | `F7`, `F10` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #47652 · `filed`: Filed upstream bug issue covering F7, F10 at ad860bff. ([link](https://github.com/langgenius/dify/issues/47652))
+- `2026-12-02` · #47651 · `filed`: Filed upstream bug issue covering F1 at ad860bff. ([link](https://github.com/langgenius/dify/issues/47651))
 
 ## Audit Snapshots (Newest First)
 

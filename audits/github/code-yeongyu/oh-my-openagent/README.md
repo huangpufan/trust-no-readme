@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
 - **Latest Audited Revision:** `v5.1.86` (`dbacbfc1`) · **Audited:** 2026-11-29
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v5.1.90` (2026-11-30)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v5.1.90` (2026-11-30)
 - **Category:** `coding-agent` · **Tags:** `doc-contradiction`, `approval-downgrade`, `unpinned-auto-update`, `telemetry-timing`, `provenance-fallback`
 - **Headline (EN):** Curated readonly bash allows curl redirects despite docs; Codex installer sets approval_policy=never; auto-update runs @latest.
 - **核心摘要 (ZH):** 内置只读工具允许文档排除的 HTTP 重定向；Codex 本地安装改写全局审批与沙箱且卸载保留；自动更新拉取可变 @latest。
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#16147](https://github.com/code-yeongyu/oh-my-openagent/issues/16147) | `audit_filed` | `F7` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#16148](https://github.com/code-yeongyu/oh-my-openagent/issues/16148) | `audit_filed` | `F2`, `F3` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #16148 · `filed`: Filed upstream bug issue covering F2, F3 at dbacbfc1. ([link](https://github.com/code-yeongyu/oh-my-openagent/issues/16148))
+- `2026-12-02` · #16147 · `filed`: Filed upstream bug issue covering F7 at dbacbfc1. ([link](https://github.com/code-yeongyu/oh-my-openagent/issues/16147))
 
 ## Audit Snapshots (Newest First)
 

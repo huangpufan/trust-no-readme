@@ -17,6 +17,8 @@
 |---|---|---|---|---|---|---|
 | [#161554](https://github.com/NousResearch/hermes-agent/issues/161554) | `pre_existing` | `F1` | `open` | No maintainer reply (3d as of 2026-12-02) | None yet | Pre-existing community issue remains open; awaiting maintainer response. |
 | [#153425](https://github.com/NousResearch/hermes-agent/issues/153425) | `pre_existing` | `F2` | `open` | No maintainer reply (21d as of 2026-12-02) | None yet | Pre-existing community issue remains open; awaiting maintainer response. |
+| [#162849](https://github.com/NousResearch/hermes-agent/issues/162849) | `audit_filed` | `F9` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#162850](https://github.com/NousResearch/hermes-agent/issues/162850) | `audit_filed` | `F4`, `F10` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
@@ -26,6 +28,8 @@
 
 ## Upstream Timeline
 
+- `2026-12-02` · #162850 · `filed`: Filed upstream bug issue covering F4, F10 at 844a42a7. ([link](https://github.com/NousResearch/hermes-agent/issues/162850))
+- `2026-12-02` · #162849 · `filed`: Filed upstream bug issue covering F9 at 844a42a7. ([link](https://github.com/NousResearch/hermes-agent/issues/162849))
 - `2026-11-29` · #161554 · `filed`: Community issue opened reporting _credential_fingerprint reading external CLI credential files with adopt_external_logins disabled. ([link](https://github.com/NousResearch/hermes-agent/issues/161554))
 - `2026-11-11` · #153425 · `filed`: Community issue opened reporting plaintext gateway tokens in gateway-connections.json despite Desktop keychain toggle. ([link](https://github.com/NousResearch/hermes-agent/issues/153425))
 

@@ -9,7 +9,114 @@
     "published_at": "2026-11-24T12:54:17Z",
     "url": "https://github.com/lobehub/lobehub/releases/tag/v2.3.6"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "lobehub-24276",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-b0cd437c.md",
+      "finding_ids": [
+        "F3"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/lobehub/lobehub/issues/24276",
+      "ref": "#24276",
+      "title_en": "[Docs/Bug]: Topic deletion guide claims 'Deletion is permanent and cannot be undone' while standard delete soft-deletes to Trash",
+      "title_zh": "[话题指南称删除不可逆而普通话题菜单实际进入回收站软删除](#f3-话题指南称删除不可逆而普通话题菜单实际进入回收站软删除)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:55:45Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/lobehub/lobehub/issues/24276",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F3 at b0cd437c.",
+          "summary_zh": "基于 b0cd437c 提交覆盖 F3 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "lobehub-24277",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-b0cd437c.md",
+      "finding_ids": [
+        "F4"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/lobehub/lobehub/issues/24277",
+      "ref": "#24277",
+      "title_en": "Root package.json declares 'license': 'MIT', contradicting README and LICENSE (LobeHub Community License)",
+      "title_zh": "[根 package.json 声明 MIT 而 LICENSE 正文附带社区许可分发限制](#f4-根-packagejson-声明-mit-而-license-正文附带社...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:55:51Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/lobehub/lobehub/issues/24277",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F4 at b0cd437c.",
+          "summary_zh": "基于 b0cd437c 提交覆盖 F4 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

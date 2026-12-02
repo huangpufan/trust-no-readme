@@ -16,6 +16,8 @@
 | Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
 |---|---|---|---|---|---|---|
 | [#16570](https://github.com/Kilo-Org/kilocode/issues/16570) | `pre_existing` | `F1` | `open` | No maintainer reply (7d as of 2026-12-02) | None yet | Pre-existing open community feature request related to F1 session cloud sync; awaiting maintainer response. |
+| [#16768](https://github.com/Kilo-Org/kilocode/issues/16768) | `audit_filed` | `F1`, `F2`, `F3`, `F4` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#16769](https://github.com/Kilo-Org/kilocode/issues/16769) | `audit_filed` | `F8` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
@@ -25,6 +27,8 @@
 
 ## Upstream Timeline
 
+- `2026-12-02` · #16769 · `filed`: Filed upstream bug issue covering F8 at e7ab222e. ([link](https://github.com/Kilo-Org/kilocode/issues/16769))
+- `2026-12-02` · #16768 · `filed`: Filed upstream bug issue covering F1, F2, F3, F4 at e7ab222e. ([link](https://github.com/Kilo-Org/kilocode/issues/16768))
 - `2026-11-25` · #16570 · `filed`: Pre-existing community issue opened requesting per-session opt-in for private cloud sync. ([link](https://github.com/Kilo-Org/kilocode/issues/16570))
 
 ## Audit Snapshots (Newest First)

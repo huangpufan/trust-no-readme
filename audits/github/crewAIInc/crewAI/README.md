@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
 - **Latest Audited Revision:** `1.15.45 (+20 commits)` (`77237aec`) · **Audited:** 2026-11-29
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `1.15.45` (2026-11-24)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `1.15.45` (2026-11-24)
 - **Category:** `autonomous-agent` · **Tags:** `deterministic-telemetry-keys`, `upload-cleanup-cache-drop`, `reset-error-masking`, `deploy-env-fallback`, `eval-exit-code`
 - **Headline (EN):** Default telemetry sends deterministic MD5 task/crew keys vs random-key docs, upload cleanup clears failed entries, Flow reset hides errors
 - **核心摘要 (ZH):** 默认遥测发送任务定义 MD5 摘要与随机键文档冲突、上传清理清空失败与未选条目、Flow 内存重置吞错后报完成
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#10156](https://github.com/crewAIInc/crewAI/issues/10156) | `audit_filed` | `F1` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#10157](https://github.com/crewAIInc/crewAI/issues/10157) | `audit_filed` | `F5`, `F8` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #10157 · `filed`: Filed upstream bug issue covering F5, F8 at 77237aec. ([link](https://github.com/crewAIInc/crewAI/issues/10157))
+- `2026-12-02` · #10156 · `filed`: Filed upstream bug issue covering F1 at 77237aec. ([link](https://github.com/crewAIInc/crewAI/issues/10156))
 
 ## Audit Snapshots (Newest First)
 

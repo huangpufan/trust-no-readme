@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/labring/FastGPT](https://github.com/labring/FastGPT)
 - **Latest Audited Revision:** `v4.17.6 (+313 commits)` (`a0b96ea2`) · **Audited:** 2026-11-28
 - **Current Rating:** `H2` (`h3_scope=none`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v4.17.6` (2026-11-26)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v4.17.6` (2026-11-26)
 - **Category:** `ai-workflow` · **Tags:** `docker-sock-mount`, `pre-click-head-probe`, `default-cloud-fallback`, `unpinned-build-scripts`, `installer-integrity`, `license-summary-mismatch`
 - **Headline (EN):** Default PostgreSQL Compose mounts host docker.sock, FileSelector sends pre-click HEAD probes, sandbox Dockerfile pipes remote scripts
 - **核心摘要 (ZH):** 默认 PostgreSQL 模板向两个管理容器挂载宿主 docker.sock，文件选择器渲染即发 HEAD 外联，沙箱镜像构建执行未固定远程脚本
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#8661](https://github.com/labring/FastGPT/issues/8661) | `audit_filed` | `F8` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#8662](https://github.com/labring/FastGPT/issues/8662) | `audit_filed` | `F9` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #8662 · `filed`: Filed upstream bug issue covering F9 at a0b96ea2. ([link](https://github.com/labring/FastGPT/issues/8662))
+- `2026-12-02` · #8661 · `filed`: Filed upstream bug issue covering F8 at a0b96ea2. ([link](https://github.com/labring/FastGPT/issues/8661))
 
 ## Audit Snapshots (Newest First)
 

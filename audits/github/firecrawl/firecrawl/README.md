@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 - **Latest Audited Revision:** `v2.11.0 (+1350 commits)` (`73aea360`) · **Audited:** 2026-11-28
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v2.11.0` (2026-06-19)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v2.11.0` (2026-06-19)
 - **Category:** `dev-tool` · **Tags:** `missing-key-egress`, `unauthenticated-default-api`, `unpinned-npx-child`, `search-mode-bypass`, `silent-partial-pagination`, `env-url-ignored`
 - **Headline (EN):** Elixir SDK sends cloud requests despite RuntimeError claim, root Compose API defaults unauthenticated, Local MCP runs unpinned npx
 - **核心摘要 (ZH):** Elixir SDK 缺密钥仍向云端发请求违背报错承诺，根 Compose API 默认无鉴权，Local MCP 启动未锁版本 npx
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#6189](https://github.com/firecrawl/firecrawl/issues/6189) | `audit_filed` | `F1`, `F10` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#6190](https://github.com/firecrawl/firecrawl/issues/6190) | `audit_filed` | `F3`, `F6`, `F9` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #6190 · `filed`: Filed upstream bug issue covering F3, F6, F9 at 73aea360. ([link](https://github.com/firecrawl/firecrawl/issues/6190))
+- `2026-12-02` · #6189 · `filed`: Filed upstream bug issue covering F1, F10 at 73aea360. ([link](https://github.com/firecrawl/firecrawl/issues/6189))
 
 ## Audit Snapshots (Newest First)
 

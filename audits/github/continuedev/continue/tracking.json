@@ -9,7 +9,114 @@
     "published_at": "2026-06-19T00:24:01Z",
     "url": "https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "continue-13528",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-5522c6f4.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/continuedev/continue/issues/13528",
+      "ref": "#13528",
+      "title_en": "Headless CLI writes process.env.ANTHROPIC_API_KEY in plaintext to ~/.continue/config.yaml when --config is omitted",
+      "title_zh": "[无头 CLI 将环境变量 ANTHROPIC_API_KEY 明文写入用户配置](#f1-无头-cli-将环境变量-anthropic_api_key-明文写入用户配置)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:53:10Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/continuedev/continue/issues/13528",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1 at 5522c6f4.",
+          "summary_zh": "基于 5522c6f4 提交覆盖 F1 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "continue-13529",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-5522c6f4.md",
+      "finding_ids": [
+        "F2"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/continuedev/continue/issues/13529",
+      "ref": "#13529",
+      "title_en": "CLI version check sends machineIdSync() to api.continue.dev on module import with no opt-out",
+      "title_zh": "[CLI 版本查询在模块加载时自动携带机器标识](#f2-cli-版本查询在模块加载时自动携带机器标识)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:53:17Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/continuedev/continue/issues/13529",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F2 at 5522c6f4.",
+          "summary_zh": "基于 5522c6f4 提交覆盖 F2 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

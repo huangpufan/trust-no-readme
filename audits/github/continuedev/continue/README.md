@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/continuedev/continue](https://github.com/continuedev/continue)
 - **Latest Audited Revision:** `v2.0.0-vscode (+3 commits)` (`5522c6f4`) · **Audited:** 2026-11-28
 - **Current Rating:** `H2` (`h3_scope=none`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v2.0.0-vscode` (2026-06-19)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v2.0.0-vscode` (2026-06-19)
 - **Category:** `coding-agent` · **Tags:** `plaintext-key-persistence`, `machine-id-version-check`, `dev-data-retention`, `pr-diff-artifact-upload`, `mcp-env-inheritance`, `unpinned-action-deps`
 - **Headline (EN):** Headless CLI persists ANTHROPIC_API_KEY in plaintext YAML, version check sends machineIdSync on import, PR review uploads full diff/prompt
 - **核心摘要 (ZH):** 无头 CLI 把环境变量密钥明文落盘 YAML，版本查询在模块加载时发送机器标识，PR 评审上传完整 diff 与提示词
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#13528](https://github.com/continuedev/continue/issues/13528) | `audit_filed` | `F1` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#13529](https://github.com/continuedev/continue/issues/13529) | `audit_filed` | `F2` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #13529 · `filed`: Filed upstream bug issue covering F2 at 5522c6f4. ([link](https://github.com/continuedev/continue/issues/13529))
+- `2026-12-02` · #13528 · `filed`: Filed upstream bug issue covering F1 at 5522c6f4. ([link](https://github.com/continuedev/continue/issues/13528))
 
 ## Audit Snapshots (Newest First)
 

@@ -5,17 +5,31 @@
 - **Upstream:** [https://github.com/thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
 - **Latest Audited Revision:** `v17.0.2 (+4 commits)` (`ad682a38`) · **Audited:** 2026-11-28
 - **Current Rating:** `H3` (`h3_scope=edge`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v17.2.0` (2026-12-02)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v17.2.0` (2026-12-02)
 - **Category:** `dev-tool` · **Tags:** `unpinned-install-script`, `docker-quickstart-mismatch`, `uninstall-host-setting-loss`, `telemetry-consent-cache`, `mutable-action-tag`, `reinstall-zip-token`
 - **Headline (EN):** Runtime bootstrap pipes unpinned install scripts, Docker quickstart starts server not shell, uninstall clears host auto-memory setting
 - **核心摘要 (ZH):** 安装流程执行未校验远端脚本，Docker 快速开始默认启服务非交互 shell，卸载误删宿主原有记忆偏好
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#6709](https://github.com/thedotmack/claude-mem/issues/6709) | `audit_filed` | `F3` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#6710](https://github.com/thedotmack/claude-mem/issues/6710) | `audit_filed` | `F4`, `F7` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#6711](https://github.com/thedotmack/claude-mem/issues/6711) | `audit_filed` | `F1`, `F9`, `F11` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #6711 · `filed`: Filed upstream bug issue covering F1, F9, F11 at ad682a38. ([link](https://github.com/thedotmack/claude-mem/issues/6711))
+- `2026-12-02` · #6710 · `filed`: Filed upstream bug issue covering F4, F7 at ad682a38. ([link](https://github.com/thedotmack/claude-mem/issues/6710))
+- `2026-12-02` · #6709 · `filed`: Filed upstream bug issue covering F3 at ad682a38. ([link](https://github.com/thedotmack/claude-mem/issues/6709))
 
 ## Audit Snapshots (Newest First)
 

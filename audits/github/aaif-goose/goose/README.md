@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/aaif-goose/goose](https://github.com/aaif-goose/goose)
 - **Latest Audited Revision:** `v1.61.1` (`c546eaa1`) · **Audited:** 2026-11-28
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v1.61.1` (2026-11-26)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v1.61.1` (2026-11-26)
 - **Category:** `coding-agent` · **Tags:** `offline-claim-contradiction`, `cross-tool-credential-read`, `silent-delete-error`, `local-history-retention`, `env-inheritance`, `unverified-installer`
 - **Headline (EN):** Local inference fetches models.dev & updates despite no-API-calls claim; desktop reads Muse CLI tokens; delete ignores key errors.
 - **核心摘要 (ZH):** 本地推理仍默认请求 models.dev 与更新检查，与无 API 调用声明冲突；桌面枚举供应商读取 Muse CLI 凭据；删自定义供应商吞掉密钥删除错误。
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#13981](https://github.com/aaif-goose/goose/issues/13981) | `audit_filed` | `F2` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#13982](https://github.com/aaif-goose/goose/issues/13982) | `audit_filed` | `F3` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #13982 · `filed`: Filed upstream bug issue covering F3 at c546eaa1. ([link](https://github.com/aaif-goose/goose/issues/13982))
+- `2026-12-02` · #13981 · `filed`: Filed upstream bug issue covering F2 at c546eaa1. ([link](https://github.com/aaif-goose/goose/issues/13981))
 
 ## Audit Snapshots (Newest First)
 

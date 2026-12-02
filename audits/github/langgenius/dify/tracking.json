@@ -9,7 +9,115 @@
     "published_at": "2026-11-18T09:55:28Z",
     "url": "https://github.com/langgenius/dify/releases/tag/1.20.0"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "dify-47651",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-ad860bff.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/langgenius/dify/issues/47651",
+      "ref": "#47651",
+      "title_en": "docker-compose.yaml comments that agent Squid proxy only allows agent_backend and Dify API, while squid-agent.conf.template ends with...",
+      "title_zh": "[Agent 沙箱 Squid 代理放行公网，违背 Compose 注释说明](#f1-agent-沙箱-squid-代理放行公网违背-compose-注释说明)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:55:23Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/langgenius/dify/issues/47651",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1 at ad860bff.",
+          "summary_zh": "基于 ad860bff 提交覆盖 F1 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "dify-47652",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-ad860bff.md",
+      "finding_ids": [
+        "F7",
+        "F10"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/langgenius/dify/issues/47652",
+      "ref": "#47652",
+      "title_en": "DeleteJob discards os.RemoveAll errors and returns Deleted: true; docker-compose.middleware.yaml hardcodes FORCE_VERIFYING_SIGNATURE: false",
+      "title_zh": "[Agent 运行时 DeleteJob 丢弃目录删除错误仍返回 Deleted true](#f7-agent-运行时-deletejob-丢弃目录删除错误仍返回-dele...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:55:36Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/langgenius/dify/issues/47652",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F7, F10 at ad860bff.",
+          "summary_zh": "基于 ad860bff 提交覆盖 F7、F10 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

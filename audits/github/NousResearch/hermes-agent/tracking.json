@@ -115,6 +115,113 @@
           "summary_zh": "社区提交 Issue 报告开启 Desktop 钥匙串后 gateway-connections.json 仍明文保存网关令牌。"
         }
       ]
+    },
+    {
+      "id": "hermes-agent-162849",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-844a42a7.md",
+      "finding_ids": [
+        "F9"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/NousResearch/hermes-agent/issues/162849",
+      "ref": "#162849",
+      "title_en": "WhatsApp Cloud /health exposes phone_number_id, webhook_path, and counters despite docs stating config-presence booleans only",
+      "title_zh": "[WhatsApp Cloud /health 返回 phone_number_id、webhook_path 与计数器，超出文档说明](#f9-whatsapp-cloud...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:49:30Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/NousResearch/hermes-agent/issues/162849",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F9 at 844a42a7.",
+          "summary_zh": "基于 844a42a7 提交覆盖 F9 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "hermes-agent-162850",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-844a42a7.md",
+      "finding_ids": [
+        "F4",
+        "F10"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/NousResearch/hermes-agent/issues/162850",
+      "ref": "#162850",
+      "title_en": "Silent cleanup failures in logout_command (_clear_shared_nous_state) and remove_job (clear_notepad) still report success",
+      "title_zh": "[Nous 退出在共享凭据清理失败时仍打印成功](#f4-nous-退出在共享凭据清理失败时仍打印成功)；[定时任务 remove_job 在 clear_notepad 失...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:49:35Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/NousResearch/hermes-agent/issues/162850",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F4, F10 at 844a42a7.",
+          "summary_zh": "基于 844a42a7 提交覆盖 F4、F10 的上游 Issue。"
+        }
+      ]
     }
   ],
   "private_disclosures": [

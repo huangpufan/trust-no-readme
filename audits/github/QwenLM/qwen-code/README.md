@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)
 - **Latest Audited Revision:** `sdk-typescript-v0.1.40 (+20 commits)` (`f4aade41`) · **Audited:** 2026-11-29
 - **Current Rating:** `H2` (`h3_scope=none`) / `R2` · **Evidence:** `E3` · **Verdict:** **`Adopt with Config`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `sdk-typescript-v0.1.43` (2026-12-02)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `sdk-typescript-v0.1.43` (2026-12-02)
 - **Category:** `coding-agent` · **Tags:** `telemetry-opt-out`, `update-verification`, `credential-cleanup`, `session-deletion`
 - **Headline (EN):** Harness startup needs a separate telemetry opt-out, and standalone updates accept a matching checksum without a signature.
 - **核心摘要 (ZH):** Harness 启动统计需单独关闭，Standalone 更新默认接受缺少签名但哈希吻合的归档。
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#18965](https://github.com/QwenLM/qwen-code/issues/18965) | `audit_filed` | `F1` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#18966](https://github.com/QwenLM/qwen-code/issues/18966) | `audit_filed` | `F9` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #18966 · `filed`: Filed upstream bug issue covering F9 at f4aade41. ([link](https://github.com/QwenLM/qwen-code/issues/18966))
+- `2026-12-02` · #18965 · `filed`: Filed upstream bug issue covering F1 at f4aade41. ([link](https://github.com/QwenLM/qwen-code/issues/18965))
 
 ## Audit Snapshots (Newest First)
 

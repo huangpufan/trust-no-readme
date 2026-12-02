@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)
 - **Latest Audited Revision:** `autogpt-platform-beta-v0.12.1` (`0a0e0111`) · **Audited:** 2026-11-28
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `autogpt-platform-beta-v0.12.1` (2026-11-26)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `autogpt-platform-beta-v0.12.1` (2026-11-26)
 - **Category:** `autonomous-agent` · **Tags:** `account-erasure-default-off`, `unverified-installer`, `unpinned-ci-bootstrap`, `telemetry-consent-gap`, `license-summary-mismatch`
 - **Headline (EN):** UI promises 14-day account erasure while self-hosted sweep defaults off, unverified installer bootstrap, unpinned preview CI Poetry script
 - **核心摘要 (ZH):** 界面承诺 14 天后擦除账户但自托管任务默认关闭、桌面安装脚本无摘要校验、预览 CI 执行未固定 Poetry 引导程序
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#17692](https://github.com/Significant-Gravitas/AutoGPT/issues/17692) | `audit_filed` | `F1` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#17693](https://github.com/Significant-Gravitas/AutoGPT/issues/17693) | `audit_filed` | `F2`, `F3` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #17693 · `filed`: Filed upstream bug issue covering F2, F3 at 0a0e0111. ([link](https://github.com/Significant-Gravitas/AutoGPT/issues/17693))
+- `2026-12-02` · #17692 · `filed`: Filed upstream bug issue covering F1 at 0a0e0111. ([link](https://github.com/Significant-Gravitas/AutoGPT/issues/17692))
 
 ## Audit Snapshots (Newest First)
 

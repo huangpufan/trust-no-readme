@@ -9,7 +9,170 @@
     "published_at": "2026-12-02T00:43:18Z",
     "url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.2.0"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "claude-mem-6709",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-ad682a38.md",
+      "finding_ids": [
+        "F3"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/thedotmack/claude-mem/issues/6709",
+      "ref": "#6709",
+      "title_en": "Docker quickstart launches server daemon instead of documented interactive shell",
+      "title_zh": "[Docker 快速开始默认启动后台服务，与交互 shell 承诺冲突](#f3-docker-快速开始默认启动后台服务与交互-shell-承诺冲突)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:57:25Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/thedotmack/claude-mem/issues/6709",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F3 at ad682a38.",
+          "summary_zh": "基于 ad682a38 提交覆盖 F3 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "claude-mem-6710",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-ad682a38.md",
+      "finding_ids": [
+        "F4",
+        "F7"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/thedotmack/claude-mem/issues/6710",
+      "ref": "#6710",
+      "title_en": "Uninstall removes pre-existing CLAUDE_CODE_DISABLE_AUTO_MEMORY setting, and running worker caches telemetry consent for 30s after CLI...",
+      "title_zh": "[卸载删除用户预先设置的 CLAUDE_CODE_DISABLE_AUTO_MEMORY 偏好](#f4-卸载删除用户预先设置的-claude_code_disable_au...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:57:30Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/thedotmack/claude-mem/issues/6710",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F4, F7 at ad682a38.",
+          "summary_zh": "基于 ad682a38 提交覆盖 F4、F7 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "claude-mem-6711",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-ad682a38.md",
+      "finding_ids": [
+        "F1",
+        "F9",
+        "F11"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/thedotmack/claude-mem/issues/6711",
+      "ref": "#6711",
+      "title_en": "Runtime bootstrap pipes remote scripts without checksum pinning, deploy-install-scripts workflow uses mutable Action tag, and Cowork zip...",
+      "title_zh": "[缺少运行时时执行未经固定摘要校验的远端安装脚本](#f1-缺少运行时时执行未经固定摘要校验的远端安装脚本)；[Cowork 配对指南要求将可复用令牌打入重装压缩包](#f9...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:57:36Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/thedotmack/claude-mem/issues/6711",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1, F9, F11 at ad682a38.",
+          "summary_zh": "基于 ad682a38 提交覆盖 F1、F9、F11 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

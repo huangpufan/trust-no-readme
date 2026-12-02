@@ -16,6 +16,8 @@
 | Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
 |---|---|---|---|---|---|---|
 | [#2956](https://github.com/rtk-ai/rtk/issues/2956) | `pre_existing` | `F5` | `triaged` | No maintainer reply (144d as of 2026-12-02) | None yet | Pre-existing open issue labeled bug, area:config, priority:medium; no fix merged yet. |
+| [#5406](https://github.com/rtk-ai/rtk/issues/5406) | `audit_filed` | `F6` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#5407](https://github.com/rtk-ai/rtk/issues/5407) | `audit_filed` | `F7` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
@@ -25,6 +27,8 @@
 
 ## Upstream Timeline
 
+- `2026-12-02` · #5407 · `filed`: Filed upstream bug issue covering F7 at 895e1e1e. ([link](https://github.com/rtk-ai/rtk/issues/5407))
+- `2026-12-02` · #5406 · `filed`: Filed upstream bug issue covering F6 at 895e1e1e. ([link](https://github.com/rtk-ai/rtk/issues/5406))
 - `2026-07-11` · #2956 · `filed`: Pre-existing upstream issue opened reporting telemetry forget ignores custom tracking DB path. ([link](https://github.com/rtk-ai/rtk/issues/2956))
 
 ## Audit Snapshots (Newest First)

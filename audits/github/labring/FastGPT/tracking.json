@@ -9,7 +9,114 @@
     "published_at": "2026-11-26T13:02:02Z",
     "url": "https://github.com/labring/FastGPT/releases/tag/v4.17.6"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "fastgpt-8661",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-a0b96ea2.md",
+      "finding_ids": [
+        "F8"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/labring/FastGPT/issues/8661",
+      "ref": "#8661",
+      "title_en": "FileSelector sends browser HEAD requests to external HTTP(S) URLs on render before user interaction",
+      "title_zh": "[文件选择器在点击前向外部链接发出浏览器 HEAD 探测请求](#f8-文件选择器在点击前向外部链接发出浏览器-head-探测请求)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:55:11Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/labring/FastGPT/issues/8661",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F8 at a0b96ea2.",
+          "summary_zh": "基于 a0b96ea2 提交覆盖 F8 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "fastgpt-8662",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-a0b96ea2.md",
+      "finding_ids": [
+        "F9"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/labring/FastGPT/issues/8662",
+      "ref": "#8662",
+      "title_en": "[Docs/Bug]: Go SDK silently falls back to https://cloud.fastgpt.cn when FASTGPT_BASE_URL is unset",
+      "title_zh": "[TypeScript 与 Go SDK 未设地址时默认回退国内云](#f9-typescript-与-go-sdk-未设地址时默认回退国内云)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:55:17Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/labring/FastGPT/issues/8662",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F9 at a0b96ea2.",
+          "summary_zh": "基于 a0b96ea2 提交覆盖 F9 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

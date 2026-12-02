@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/openclaw/openclaw](https://github.com/openclaw/openclaw)
 - **Latest Audited Revision:** `v2026.11.10 (+4111 commits)` (`918efa7f`) · **Audited:** 2026-11-28
 - **Current Rating:** `H2` (`h3_scope=none`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v2026.12.1` (2026-12-02)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v2026.12.1` (2026-12-02)
 - **Category:** `autonomous-agent` · **Tags:** `plaintext-oauth-sqlite`, `unsandboxed-host-exec`, `shared-workspace-delete-ui`, `unpinned-bootstrap-script`, `codex-home-fallback`, `gravatar-email-hash`
 - **Headline (EN):** OAuth tokens saved in plaintext SQLite, approved exec defaults to unsandboxed host, agent delete UI omits shared workspace retention
 - **核心摘要 (ZH):** OAuth 凭据明文写入 SQLite，已获准 exec 默认无沙箱落盘宿主执行，删除 Agent 确认框遗漏共享工作区保留
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#210708](https://github.com/openclaw/openclaw/issues/210708) | `audit_filed` | `F4` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#210709](https://github.com/openclaw/openclaw/issues/210709) | `audit_filed` | `F6` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #210709 · `filed`: Filed upstream bug issue covering F6 at 918efa7f. ([link](https://github.com/openclaw/openclaw/issues/210709))
+- `2026-12-02` · #210708 · `filed`: Filed upstream bug issue covering F4 at 918efa7f. ([link](https://github.com/openclaw/openclaw/issues/210708))
 
 ## Audit Snapshots (Newest First)
 

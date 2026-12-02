@@ -9,7 +9,114 @@
     "published_at": "2026-11-26T19:32:24Z",
     "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.13"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "t3code-47418",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-be0e8a5f.md",
+      "finding_ids": [
+        "F3"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/pingdotgg/t3code/issues/47418",
+      "ref": "#47418",
+      "title_en": "Mobile Codex sign-out drops the warning when remote revocation is unconfirmed",
+      "title_zh": "[Codex 远端撤销未获确认时，移动端遗漏提示](#f3)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:56:40Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/pingdotgg/t3code/issues/47418",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F3 at be0e8a5f.",
+          "summary_zh": "基于 be0e8a5f 提交覆盖 F3 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "t3code-47419",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-be0e8a5f.md",
+      "finding_ids": [
+        "F4"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/pingdotgg/t3code/issues/47419",
+      "ref": "#47419",
+      "title_en": "Resource diagnostics history includes monitored process arguments in ordinary read access",
+      "title_zh": "[有诊断读取权限的用户可看到受监控进程的命令行参数](#f4)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:56:45Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/pingdotgg/t3code/issues/47419",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F4 at be0e8a5f.",
+          "summary_zh": "基于 be0e8a5f 提交覆盖 F4 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

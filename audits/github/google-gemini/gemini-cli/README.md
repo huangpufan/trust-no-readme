@@ -16,6 +16,8 @@
 | Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
 |---|---|---|---|---|---|---|
 | [#29885](https://github.com/google-gemini/gemini-cli/issues/29885) | `pre_existing` | `F1` | `triaged` | No maintainer reply (41d as of 2026-12-02) | None yet | Pre-existing open issue labeled area/security and status/need-triage; no fix merged yet. |
+| [#30582](https://github.com/google-gemini/gemini-cli/issues/30582) | `audit_filed` | `F2` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#30583](https://github.com/google-gemini/gemini-cli/issues/30583) | `audit_filed` | `F10` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
@@ -25,6 +27,8 @@
 
 ## Upstream Timeline
 
+- `2026-12-02` · #30583 · `filed`: Filed upstream bug issue covering F10 at 60f8082b. ([link](https://github.com/google-gemini/gemini-cli/issues/30583))
+- `2026-12-02` · #30582 · `filed`: Filed upstream bug issue covering F2 at 60f8082b. ([link](https://github.com/google-gemini/gemini-cli/issues/30582))
 - `2026-10-22` · #29885 · `filed`: Pre-existing upstream issue opened reporting Google account email in usage statistics vs. docs. ([link](https://github.com/google-gemini/gemini-cli/issues/29885))
 
 ## Audit Snapshots (Newest First)

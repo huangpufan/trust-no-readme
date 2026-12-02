@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
 - **Latest Audited Revision:** `v3.8.54` (`5c36ba1c`) · **Audited:** 2026-11-28
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v3.8.54` (2026-11-17)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v3.8.54` (2026-11-17)
 - **Category:** `model-proxy` · **Tags:** `startup-egress`, `offline-preset-mismatch`, `plaintext-fallback`, `oauth-localstorage-retention`, `in-process-vm-eval`
 - **Headline (EN):** Default Arena ELO sync fires on boot vs no-external-transmission terms, offline-friendly preset keeps remote candidates, vm challenge eval
 - **核心摘要 (ZH):** 默认启动同步 Arena 榜单与无外联条款冲突、offline-friendly 预设保留远端候选、回调写入 localStorage 及进程内执行上游 JS
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#21940](https://github.com/cheaper-inference/OmniRoute/issues/21940) | `audit_filed` | `F1`, `F2` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#21941](https://github.com/cheaper-inference/OmniRoute/issues/21941) | `audit_filed` | `F4`, `F8` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #21941 · `filed`: Filed upstream bug issue covering F4, F8 at 5c36ba1c. ([link](https://github.com/cheaper-inference/OmniRoute/issues/21941))
+- `2026-12-02` · #21940 · `filed`: Filed upstream bug issue covering F1, F2 at 5c36ba1c. ([link](https://github.com/cheaper-inference/OmniRoute/issues/21940))
 
 ## Audit Snapshots (Newest First)
 

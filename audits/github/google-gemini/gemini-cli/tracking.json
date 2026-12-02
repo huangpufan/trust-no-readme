@@ -65,6 +65,112 @@
           "summary_zh": "上游已有 Issue 指出默认使用统计包含账号邮箱且与文档冲突。"
         }
       ]
+    },
+    {
+      "id": "gemini-cli-30582",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-60f8082b.md",
+      "finding_ids": [
+        "F2"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/google-gemini/gemini-cli/issues/30582",
+      "ref": "#30582",
+      "title_en": "/auth signout omits CLI-saved Gemini API key despite promising to clear all cached credentials",
+      "title_zh": "[退出登录遗漏已保存的 Gemini API key 且 OAuth 清理出错仍继续](#f2-退出登录遗漏已保存的-gemini-api-key-且-oauth-清理出错仍继续)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:54:11Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/google-gemini/gemini-cli/issues/30582",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F2 at 60f8082b.",
+          "summary_zh": "基于 60f8082b 提交覆盖 F2 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "gemini-cli-30583",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-60f8082b.md",
+      "finding_ids": [
+        "F10"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/google-gemini/gemini-cli/issues/30583",
+      "ref": "#30583",
+      "title_en": "Session deletion reports completion even when primary file or artifact unlink fails",
+      "title_zh": "[会话删除在主文件或附属文件删除失败后仍呈现完成](#f10-会话删除在主文件或附属文件删除失败后仍呈现完成)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:54:20Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/google-gemini/gemini-cli/issues/30583",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F10 at 60f8082b.",
+          "summary_zh": "基于 60f8082b 提交覆盖 F10 的上游 Issue。"
+        }
+      ]
     }
   ],
   "private_disclosures": [

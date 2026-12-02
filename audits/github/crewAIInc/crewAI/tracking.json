@@ -9,7 +9,115 @@
     "published_at": "2026-11-24T03:54:54Z",
     "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.45"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "crewai-10156",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-77237aec.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/crewAIInc/crewAI/issues/10156",
+      "ref": "#10156",
+      "title_en": "Default telemetry exports deterministic MD5 task_key and crew_key despite docs describing keys as randomly generated",
+      "title_zh": "[默认用量遥测发送任务定义 MD5 摘要，与随机键文档冲突](#f1-默认用量遥测发送任务定义-md5-摘要与随机键文档冲突)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:53:36Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/crewAIInc/crewAI/issues/10156",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1 at 77237aec.",
+          "summary_zh": "基于 77237aec 提交覆盖 F1 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "crewai-10157",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-77237aec.md",
+      "finding_ids": [
+        "F5",
+        "F8"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/crewAIInc/crewAI/issues/10157",
+      "ref": "#10157",
+      "title_en": "cleanup_uploaded_files() clears entire cache after partial/filtered deletion, and Flow memory reset prints completion after skipping...",
+      "title_zh": "[上传清理无条件清空整个本地缓存，丢失失败与未选提供商记录](#f5-上传清理无条件清空整个本地缓存丢失失败与未选提供商记录)；[Flow 内存重置捕获并跳过存储错误后仍向...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:53:45Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/crewAIInc/crewAI/issues/10157",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F5, F8 at 77237aec.",
+          "summary_zh": "基于 77237aec 提交覆盖 F5、F8 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

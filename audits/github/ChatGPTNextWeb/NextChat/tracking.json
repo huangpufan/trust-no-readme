@@ -62,6 +62,60 @@
           "summary_zh": "社区提交关于 Google Analytics / GTM 默认配置行为的 Issue。"
         }
       ]
+    },
+    {
+      "id": "nextchat-6970",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-1d3dc331.md",
+      "finding_ids": [
+        "F2",
+        "F3"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/ChatGPTNextWeb/NextChat/issues/6970",
+      "ref": "#6970",
+      "title_en": "Chat export/sync bundles API keys without opt-in, Clear All Data omits Service Worker image cache, and error recovery auto-exports...",
+      "title_zh": "[聊天同步与本地导出捎带 accessStore API 密钥](#f2-聊天同步与本地导出捎带-accessstore-api-密钥)；[Clear All Data 遗漏...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:48:15Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/ChatGPTNextWeb/NextChat/issues/6970",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F2, F3 at 1d3dc331.",
+          "summary_zh": "基于 1d3dc331 提交覆盖 F2、F3 的上游 Issue。"
+        }
+      ]
     }
   ],
   "private_disclosures": [

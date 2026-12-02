@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)
 - **Latest Audited Revision:** `v0.45.0 (+46 commits)` (`403e2d4f`) · **Audited:** 2026-11-29
 - **Current Rating:** `H2` (`h3_scope=none`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v0.45.0` (2026-11-22)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v0.45.0` (2026-11-22)
 - **Category:** `model-proxy` · **Tags:** `telemetry-opt-out`, `credential-access`, `docker-mounts`, `cache-retention`, `uninstall`
 - **Headline (EN):** Docker drops the host tracking opt-out, and the default quota poller looks for local Claude Code credentials.
 - **核心摘要 (ZH):** Docker 遗漏宿主的遥测退出设置，默认配额轮询会查找本机 Claude Code 凭据。
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#5128](https://github.com/headroomlabs-ai/headroom/issues/5128) | `audit_filed` | `F2` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#5129](https://github.com/headroomlabs-ai/headroom/issues/5129) | `audit_filed` | `F9` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #5129 · `filed`: Filed upstream bug issue covering F9 at 403e2d4f. ([link](https://github.com/headroomlabs-ai/headroom/issues/5129))
+- `2026-12-02` · #5128 · `filed`: Filed upstream bug issue covering F2 at 403e2d4f. ([link](https://github.com/headroomlabs-ai/headroom/issues/5128))
 
 ## Audit Snapshots (Newest First)
 

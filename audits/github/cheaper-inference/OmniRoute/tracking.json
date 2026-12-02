@@ -9,7 +9,116 @@
     "published_at": "2026-11-17T14:04:45Z",
     "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "omniroute-21940",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-5c36ba1c.md",
+      "finding_ids": [
+        "F1",
+        "F2"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/cheaper-inference/OmniRoute/issues/21940",
+      "ref": "#21940",
+      "title_en": "Default-on ARENA_ELO_SYNC_ENABLED fires external fetches on boot vs Terms, and USER_GUIDE describes offline-friendly preset as local-only",
+      "title_zh": "[默认 Arena ELO 榜单同步在启动时发外联请求，与服务条款冲突](#f1-默认-arena-elo-榜单同步在启动时发外联请求与服务条款冲突)；[offline-fr...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:51:57Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/cheaper-inference/OmniRoute/issues/21940",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1, F2 at 5c36ba1c.",
+          "summary_zh": "基于 5c36ba1c 提交覆盖 F1、F2 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "omniroute-21941",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-5c36ba1c.md",
+      "finding_ids": [
+        "F4",
+        "F8"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/cheaper-inference/OmniRoute/issues/21941",
+      "ref": "#21941",
+      "title_en": "encryptApiKeySecret() falls back to plaintext on error, and OAuth callback unconditionally writes full URL to localStorage",
+      "title_zh": "[存储密钥不可用或加密失败时，网关密钥可明文写入数据库](#f4-存储密钥不可用或加密失败时网关密钥可明文写入数据库)；[OAuth 回调在通道送达后仍将完整回调 URL 写...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:52:04Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/cheaper-inference/OmniRoute/issues/21941",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F4, F8 at 5c36ba1c.",
+          "summary_zh": "基于 5c36ba1c 提交覆盖 F4、F8 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

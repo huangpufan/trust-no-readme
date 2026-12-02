@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/vllm-project/vllm](https://github.com/vllm-project/vllm)
 - **Latest Audited Revision:** `v0.34.0 (+1561 commits)` (`3a0b7f12`) · **Audited:** 2026-11-28
 - **Current Rating:** `H1` (`h3_scope=none`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v0.34.0` (2026-11-16)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v0.34.0` (2026-11-16)
 - **Category:** `local-llm-runtime` · **Tags:** `server-bind-default`, `usage-stats-opt-out`, `image-build-integrity`, `trace-transport`, `persistent-volume-reclaim`
 - **Headline (EN):** The Python server listens on all IPv4 interfaces by default, and a running usage reporter keeps its initial opt-out decision.
 - **核心摘要 (ZH):** Python 服务默认监听所有 IPv4 接口，运行中的统计上报线程沿用首次读取的退出设置。
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#71291](https://github.com/vllm-project/vllm/issues/71291) | `audit_filed` | `F5` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#71292](https://github.com/vllm-project/vllm/issues/71292) | `audit_filed` | `F6` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #71292 · `filed`: Filed upstream bug issue covering F6 at 3a0b7f12. ([link](https://github.com/vllm-project/vllm/issues/71292))
+- `2026-12-02` · #71291 · `filed`: Filed upstream bug issue covering F5 at 3a0b7f12. ([link](https://github.com/vllm-project/vllm/issues/71291))
 
 ## Audit Snapshots (Newest First)
 

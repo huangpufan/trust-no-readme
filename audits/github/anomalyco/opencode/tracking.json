@@ -9,7 +9,114 @@
     "published_at": "2026-11-17T07:21:32Z",
     "url": "https://github.com/anomalyco/opencode/releases/tag/v1.19.6"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "opencode-67750",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-eeeeaa0d.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/anomalyco/opencode/issues/67750",
+      "ref": "#67750",
+      "title_en": "Plan agent inherits wildcard allow for shell commands, contradicting README and SECURITY.md",
+      "title_zh": "[默认 Build 与 Plan 代理均可无确认执行 shell 命令，与 README 和 SECURITY.md 冲突](#f1-默认-build-与-plan-代理均可...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:51:43Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/anomalyco/opencode/issues/67750",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1 at eeeeaa0d.",
+          "summary_zh": "基于 eeeeaa0d 提交覆盖 F1 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "opencode-67751",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-eeeeaa0d.md",
+      "finding_ids": [
+        "F2"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/anomalyco/opencode/issues/67751",
+      "ref": "#67751",
+      "title_en": "[Enhancement]: Gate automatic discovery and reading of local Claude IDE lock files behind explicit user opt-in in TUI",
+      "title_zh": "[TypeScript TUI 启动时自动发现并读取本机 Claude IDE 锁文件令牌](#f2-typescript-tui-启动时自动发现并读取本机-claude-i...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:51:49Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/anomalyco/opencode/issues/67751",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F2 at eeeeaa0d.",
+          "summary_zh": "基于 eeeeaa0d 提交覆盖 F2 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

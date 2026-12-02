@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/cline/cline](https://github.com/cline/cline)
 - **Latest Audited Revision:** `v4.1.28` (`cbc7d141`) · **Audited:** 2026-11-28
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v4.1.28` (2026-11-26)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v4.1.28` (2026-11-26)
 - **Category:** `coding-agent` · **Tags:** `auto-approve-default`, `doc-contradiction`, `silent-sync-failure`, `env-inheritance`, `min-release-age-bypass`, `local-event-retention`
 - **Headline (EN):** Default CLI runs in auto-approve mode despite overview promise; prompt sync swallows write errors; CLI update bypasses min-release-age.
 - **核心摘要 (ZH):** 普通 CLI 默认自动批准与总览承诺冲突；提示词同步吞掉写入异常仍标成功；CLI 自动更新绕过包管理器最小发布年龄。
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#15936](https://github.com/cline/cline/issues/15936) | `audit_filed` | `F1` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#15937](https://github.com/cline/cline/issues/15937) | `audit_filed` | `F4` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #15937 · `filed`: Filed upstream bug issue covering F4 at cbc7d141. ([link](https://github.com/cline/cline/issues/15937))
+- `2026-12-02` · #15936 · `filed`: Filed upstream bug issue covering F1 at cbc7d141. ([link](https://github.com/cline/cline/issues/15936))
 
 ## Audit Snapshots (Newest First)
 

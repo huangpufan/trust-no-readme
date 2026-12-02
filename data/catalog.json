@@ -5,7 +5,7 @@
   "impact_summary": {
     "projects_audited": 34,
     "snapshots_verified": 34,
-    "audit_filed_issues": 11,
+    "audit_filed_issues": 72,
     "pre_existing_tracked": 12,
     "private_cvd_embargoed": 32,
     "private_cvd_fixed": 0,
@@ -679,7 +679,24 @@
       "headline_en": "Core can run a floating CLI, Bridge children inherit provider keys, and Funnel can confirm an opt-out after a storage failure.",
       "headline_zh": "Core 可运行未固定版本的 CLI，Bridge 子进程继承提供方密钥，Funnel 可在写盘失败后确认已关闭。",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/ruvnet/ruflo/issues/5231",
+          "label": "Funnel confirms opt-out and local deletion after state I/O fails",
+          "ref": "#5231",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/ruvnet/ruflo/issues/5232",
+          "label": "Neural import displays “Signature Verified” without a successful verifier result",
+          "ref": "#5232",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "cli-version-resolution",
         "backend-environment",
@@ -720,14 +737,14 @@
           "url": "https://github.com/ruvnet/ruflo/releases/tag/v3.82.0"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -738,7 +755,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -746,7 +763,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "ruflo-5231",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-2d4180f6.md",
+            "finding_ids": [
+              "F4"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/ruvnet/ruflo/issues/5231",
+            "ref": "#5231",
+            "title_en": "Funnel confirms opt-out and local deletion after state I/O fails",
+            "title_zh": "Funnel 可在存储操作失败后确认已撤回并删除",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:57:13Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/ruvnet/ruflo/issues/5231",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F4 at 2d4180f6.",
+                "summary_zh": "基于 2d4180f6 提交覆盖 F4 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "ruflo-5232",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-2d4180f6.md",
+            "finding_ids": [
+              "F8"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/ruvnet/ruflo/issues/5232",
+            "ref": "#5232",
+            "title_en": "Neural import displays “Signature Verified” without a successful verifier result",
+            "title_zh": "Neural 导入可在没有验证结论时显示签名已验证",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:57:19Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/ruvnet/ruflo/issues/5232",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F8 at 2d4180f6.",
+                "summary_zh": "基于 2d4180f6 提交覆盖 F8 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -1125,7 +1249,24 @@
       "headline_en": "Harness startup needs a separate telemetry opt-out, and standalone updates accept a matching checksum without a signature.",
       "headline_zh": "Harness 启动统计需单独关闭，Standalone 更新默认接受缺少签名但哈希吻合的归档。",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/QwenLM/qwen-code/issues/18965",
+          "label": "Harness startup telemetry ignores QWEN_USAGE_STATISTICS_ENABLED=false",
+          "ref": "#18965",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/QwenLM/qwen-code/issues/18966",
+          "label": "Mobile MCP enables PostHog telemetry when MOBILEMCP_ENABLE_TELEMETRY is 0 or false",
+          "ref": "#18966",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "telemetry-opt-out",
         "update-verification",
@@ -1165,14 +1306,14 @@
           "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.43"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -1183,7 +1324,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -1191,7 +1332,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "qwen-code-18965",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-f4aade41.md",
+            "finding_ids": [
+              "F1"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/QwenLM/qwen-code/issues/18965",
+            "ref": "#18965",
+            "title_en": "Harness startup telemetry ignores QWEN_USAGE_STATISTICS_ENABLED=false",
+            "title_zh": "[Harness 启动统计使用独立的关闭开关](#f1-harness-启动统计使用独立的关闭开关)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:50:51Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/QwenLM/qwen-code/issues/18965",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1 at f4aade41.",
+                "summary_zh": "基于 f4aade41 提交覆盖 F1 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "qwen-code-18966",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-f4aade41.md",
+            "finding_ids": [
+              "F9"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/QwenLM/qwen-code/issues/18966",
+            "ref": "#18966",
+            "title_en": "Mobile MCP enables PostHog telemetry when MOBILEMCP_ENABLE_TELEMETRY is 0 or false",
+            "title_zh": "[Mobile MCP 把表示关闭的非空字符串当作允许上报](#f9-mobile-mcp-把表示关闭的非空字符串当作允许上报)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:50:57Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/QwenLM/qwen-code/issues/18966",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F9 at f4aade41.",
+                "summary_zh": "基于 f4aade41 提交覆盖 F9 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -1256,7 +1504,24 @@
       "headline_en": "New threads default to Full access, and mobile Codex sign-out drops the warning when remote revocation is unconfirmed.",
       "headline_zh": "新线程默认使用 Full access，移动端 Codex 退出时会遗漏远端撤销未获确认的提示。",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/pingdotgg/t3code/issues/47418",
+          "label": "Mobile Codex sign-out drops the warning when remote revocation is unconfirmed",
+          "ref": "#47418",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/pingdotgg/t3code/issues/47419",
+          "label": "Resource diagnostics history includes monitored process arguments in ordinary read access",
+          "ref": "#47419",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "agent-permissions",
         "account-sign-out",
@@ -1296,14 +1561,14 @@
           "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.13"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -1314,7 +1579,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -1322,7 +1587,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "t3code-47418",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-be0e8a5f.md",
+            "finding_ids": [
+              "F3"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/pingdotgg/t3code/issues/47418",
+            "ref": "#47418",
+            "title_en": "Mobile Codex sign-out drops the warning when remote revocation is unconfirmed",
+            "title_zh": "[Codex 远端撤销未获确认时，移动端遗漏提示](#f3)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:56:40Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/pingdotgg/t3code/issues/47418",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F3 at be0e8a5f.",
+                "summary_zh": "基于 be0e8a5f 提交覆盖 F3 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "t3code-47419",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-be0e8a5f.md",
+            "finding_ids": [
+              "F4"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/pingdotgg/t3code/issues/47419",
+            "ref": "#47419",
+            "title_en": "Resource diagnostics history includes monitored process arguments in ordinary read access",
+            "title_zh": "[有诊断读取权限的用户可看到受监控进程的命令行参数](#f4)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:56:45Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/pingdotgg/t3code/issues/47419",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F4 at be0e8a5f.",
+                "summary_zh": "基于 be0e8a5f 提交覆盖 F4 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -1387,7 +1759,24 @@
       "headline_en": "Desktop model picker probes ollama.com with unmatched input, updater runs before download toggle with device ID, nohistory buffers",
       "headline_zh": "桌面模型选择器向注册表外发未匹配输入，更新检查早于下载开关且带持久设备 ID，关闭历史仍缓冲输入",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/ollama/ollama/issues/20096",
+          "label": "Desktop ModelPicker sends unmatched search queries and local model names to ollama.com before cloudDisabled filtering",
+          "ref": "#20096",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/ollama/ollama/issues/20097",
+          "label": "CLI /set nohistory still buffers prompts in memory and persists them if history is re-enabled in the same session",
+          "ref": "#20097",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "model-picker-egress",
         "persistent-device-id",
@@ -1429,14 +1818,14 @@
           "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -1447,7 +1836,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -1455,7 +1844,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "ollama-20096",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-05414188.md",
+            "finding_ids": [
+              "F3"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/ollama/ollama/issues/20096",
+            "ref": "#20096",
+            "title_en": "Desktop ModelPicker sends unmatched search queries and local model names to ollama.com before cloudDisabled filtering",
+            "title_zh": "[桌面模型选择器向注册表发送未匹配输入和本地模型名](#f3-桌面模型选择器向注册表发送未匹配输入和本地模型名)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:55:58Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/ollama/ollama/issues/20096",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F3 at 05414188.",
+                "summary_zh": "基于 05414188 提交覆盖 F3 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "ollama-20097",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-05414188.md",
+            "finding_ids": [
+              "F11"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/ollama/ollama/issues/20097",
+            "ref": "#20097",
+            "title_en": "CLI /set nohistory still buffers prompts in memory and persists them if history is re-enabled in the same session",
+            "title_zh": "[CLI 关闭历史后仍缓冲输入，同一会话重新开启可写回](#f11-cli-关闭历史后仍缓冲输入同一会话重新开启可写回)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:56:07Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/ollama/ollama/issues/20097",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F11 at 05414188.",
+                "summary_zh": "基于 05414188 提交覆盖 F11 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -1536,6 +2032,22 @@
           "ref": "#153425",
           "origin": "pre_existing",
           "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/NousResearch/hermes-agent/issues/162849",
+          "label": "WhatsApp Cloud /health exposes phone_number_id, webhook_path, and counters despite docs stating config-presence booleans only",
+          "ref": "#162849",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/NousResearch/hermes-agent/issues/162850",
+          "label": "Silent cleanup failures in logout_command (_clear_shared_nous_state) and remove_job (clear_notepad) still report success",
+          "ref": "#162850",
+          "origin": "audit_filed",
+          "status": "open"
         }
       ],
       "tags": [
@@ -1584,8 +2096,8 @@
           "max_silent_days": 21
         },
         "counts": {
-          "total": 2,
-          "audit_filed": 0,
+          "total": 4,
+          "audit_filed": 2,
           "pre_existing": 2,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -1596,7 +2108,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 2,
+          "open": 4,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -1710,6 +2222,113 @@
                 "summary_zh": "社区提交 Issue 报告开启 Desktop 钥匙串后 gateway-connections.json 仍明文保存网关令牌。"
               }
             ]
+          },
+          {
+            "id": "hermes-agent-162849",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-844a42a7.md",
+            "finding_ids": [
+              "F9"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/NousResearch/hermes-agent/issues/162849",
+            "ref": "#162849",
+            "title_en": "WhatsApp Cloud /health exposes phone_number_id, webhook_path, and counters despite docs stating config-presence booleans only",
+            "title_zh": "[WhatsApp Cloud /health 返回 phone_number_id、webhook_path 与计数器，超出文档说明](#f9-whatsapp-cloud...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:49:30Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/NousResearch/hermes-agent/issues/162849",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F9 at 844a42a7.",
+                "summary_zh": "基于 844a42a7 提交覆盖 F9 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "hermes-agent-162850",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-844a42a7.md",
+            "finding_ids": [
+              "F4",
+              "F10"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/NousResearch/hermes-agent/issues/162850",
+            "ref": "#162850",
+            "title_en": "Silent cleanup failures in logout_command (_clear_shared_nous_state) and remove_job (clear_notepad) still report success",
+            "title_zh": "[Nous 退出在共享凭据清理失败时仍打印成功](#f4-nous-退出在共享凭据清理失败时仍打印成功)；[定时任务 remove_job 在 clear_notepad 失...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:49:35Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/NousResearch/hermes-agent/issues/162850",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F4, F10 at 844a42a7.",
+                "summary_zh": "基于 844a42a7 提交覆盖 F4、F10 的上游 Issue。"
+              }
+            ]
           }
         ],
         "private_disclosures": [
@@ -1789,7 +2408,24 @@
       "headline_en": "Docker drops the host tracking opt-out, and the default quota poller looks for local Claude Code credentials.",
       "headline_zh": "Docker 遗漏宿主的遥测退出设置，默认配额轮询会查找本机 Claude Code 凭据。",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/headroomlabs-ai/headroom/issues/5128",
+          "label": "[BUG] Docker launchers omit the host DO_NOT_TRACK setting when starting the proxy",
+          "ref": "#5128",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/headroomlabs-ai/headroom/issues/5129",
+          "label": "[BUG] Persistent Docker removal and Antigravity MCP unregistration report success after cleanup errors",
+          "ref": "#5129",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "telemetry-opt-out",
         "credential-access",
@@ -1830,14 +2466,14 @@
           "url": "https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -1848,7 +2484,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -1856,7 +2492,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "headroom-5128",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-403e2d4f.md",
+            "finding_ids": [
+              "F2"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/headroomlabs-ai/headroom/issues/5128",
+            "ref": "#5128",
+            "title_en": "[BUG] Docker launchers omit the host DO_NOT_TRACK setting when starting the proxy",
+            "title_zh": "Docker 启动器遗漏宿主的遥测退出设置",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:54:26Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/headroomlabs-ai/headroom/issues/5128",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2 at 403e2d4f.",
+                "summary_zh": "基于 403e2d4f 提交覆盖 F2 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "headroom-5129",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-403e2d4f.md",
+            "finding_ids": [
+              "F9"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/headroomlabs-ai/headroom/issues/5129",
+            "ref": "#5129",
+            "title_en": "[BUG] Persistent Docker removal and Antigravity MCP unregistration report success after cleanup errors",
+            "title_zh": "Docker 移除与 Antigravity 注销可能在清理不完整时报告成功",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:54:39Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/headroomlabs-ai/headroom/issues/5129",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F9 at 403e2d4f.",
+                "summary_zh": "基于 403e2d4f 提交覆盖 F9 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -1929,6 +2672,22 @@
           "ref": "#29885",
           "origin": "pre_existing",
           "status": "triaged"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/google-gemini/gemini-cli/issues/30582",
+          "label": "/auth signout omits CLI-saved Gemini API key despite promising to clear all cached credentials",
+          "ref": "#30582",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/google-gemini/gemini-cli/issues/30583",
+          "label": "Session deletion reports completion even when primary file or artifact unlink fails",
+          "ref": "#30583",
+          "origin": "audit_filed",
+          "status": "open"
         }
       ],
       "tags": [
@@ -1978,8 +2737,8 @@
           "max_silent_days": 0
         },
         "counts": {
-          "total": 1,
-          "audit_filed": 0,
+          "total": 3,
+          "audit_filed": 2,
           "pre_existing": 1,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -1990,7 +2749,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 1,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -2052,6 +2811,112 @@
                 "commit": null,
                 "summary_en": "Pre-existing upstream issue opened reporting Google account email in usage statistics vs. docs.",
                 "summary_zh": "上游已有 Issue 指出默认使用统计包含账号邮箱且与文档冲突。"
+              }
+            ]
+          },
+          {
+            "id": "gemini-cli-30582",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-60f8082b.md",
+            "finding_ids": [
+              "F2"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/google-gemini/gemini-cli/issues/30582",
+            "ref": "#30582",
+            "title_en": "/auth signout omits CLI-saved Gemini API key despite promising to clear all cached credentials",
+            "title_zh": "[退出登录遗漏已保存的 Gemini API key 且 OAuth 清理出错仍继续](#f2-退出登录遗漏已保存的-gemini-api-key-且-oauth-清理出错仍继续)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:54:11Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/google-gemini/gemini-cli/issues/30582",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2 at 60f8082b.",
+                "summary_zh": "基于 60f8082b 提交覆盖 F2 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "gemini-cli-30583",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-60f8082b.md",
+            "finding_ids": [
+              "F10"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/google-gemini/gemini-cli/issues/30583",
+            "ref": "#30583",
+            "title_en": "Session deletion reports completion even when primary file or artifact unlink fails",
+            "title_zh": "[会话删除在主文件或附属文件删除失败后仍呈现完成](#f10-会话删除在主文件或附属文件删除失败后仍呈现完成)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:54:20Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/google-gemini/gemini-cli/issues/30583",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F10 at 60f8082b.",
+                "summary_zh": "基于 60f8082b 提交覆盖 F10 的上游 Issue。"
               }
             ]
           }
@@ -2127,7 +2992,24 @@
       "headline_en": "Extension uninstall retains config/secrets/storage despite confirm modal, update check uses feed poll interval, auto-checkin fails open",
       "headline_zh": "扩展正常卸载后配置密钥与存储仍按原 ID 留盘，更新检查沿用公告周期，签到读取失败回退开启",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1082",
+          "label": "Extension uninstall(id) only deletes installDir(id), leaving config, secrets, and local storage on disk despite confirmation dialog",
+          "ref": "#1082",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1083",
+          "label": "Self-managed update check runs on feedPollMinutes instead of updateCheckHours, and auto-checkin fails open to enabled on config read error",
+          "ref": "#1083",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "incomplete-uninstall",
         "update-interval-mismatch",
@@ -2169,14 +3051,14 @@
           "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v2.9.2"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -2187,7 +3069,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -2195,7 +3077,115 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "dsh-our-free-model-1082",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-bfa963dc.md",
+            "finding_ids": [
+              "F2"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1082",
+            "ref": "#1082",
+            "title_en": "Extension uninstall(id) only deletes installDir(id), leaving config, secrets, and local storage on disk despite confirmation dialog",
+            "title_zh": "[正常卸载扩展后，配置、密钥与本地存储仍按原 ID 留盘](#f2-正常卸载扩展后配置密钥与本地存储仍按原-id-留盘)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:48:28Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1082",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2 at bfa963dc.",
+                "summary_zh": "基于 bfa963dc 提交覆盖 F2 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "dsh-our-free-model-1083",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-bfa963dc.md",
+            "finding_ids": [
+              "F7",
+              "F8"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1083",
+            "ref": "#1083",
+            "title_en": "Self-managed update check runs on feedPollMinutes instead of updateCheckHours, and auto-checkin fails open to enabled on config read error",
+            "title_zh": "[签到配置读取失败时回退为启用状态](#f7-签到配置读取失败时回退为启用状态)；[自管理插件按公告轮询周期检查更新，与界面显示小时数不符](#f8-自管理插件按公告轮询周期...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:48:35Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1083",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F7, F8 at bfa963dc.",
+                "summary_zh": "基于 bfa963dc 提交覆盖 F7、F8 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -2260,7 +3250,24 @@
       "headline_en": "Default telemetry sends deterministic MD5 task/crew keys vs random-key docs, upload cleanup clears failed entries, Flow reset hides errors",
       "headline_zh": "默认遥测发送任务定义 MD5 摘要与随机键文档冲突、上传清理清空失败与未选条目、Flow 内存重置吞错后报完成",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/crewAIInc/crewAI/issues/10156",
+          "label": "Default telemetry exports deterministic MD5 task_key and crew_key despite docs describing keys as randomly generated",
+          "ref": "#10156",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/crewAIInc/crewAI/issues/10157",
+          "label": "cleanup_uploaded_files() clears entire cache after partial/filtered deletion, and Flow memory reset prints completion after skipping...",
+          "ref": "#10157",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "deterministic-telemetry-keys",
         "upload-cleanup-cache-drop",
@@ -2301,14 +3308,14 @@
           "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.45"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -2319,7 +3326,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -2327,7 +3334,115 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "crewai-10156",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-77237aec.md",
+            "finding_ids": [
+              "F1"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/crewAIInc/crewAI/issues/10156",
+            "ref": "#10156",
+            "title_en": "Default telemetry exports deterministic MD5 task_key and crew_key despite docs describing keys as randomly generated",
+            "title_zh": "[默认用量遥测发送任务定义 MD5 摘要，与随机键文档冲突](#f1-默认用量遥测发送任务定义-md5-摘要与随机键文档冲突)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:53:36Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/crewAIInc/crewAI/issues/10156",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1 at 77237aec.",
+                "summary_zh": "基于 77237aec 提交覆盖 F1 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "crewai-10157",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-77237aec.md",
+            "finding_ids": [
+              "F5",
+              "F8"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/crewAIInc/crewAI/issues/10157",
+            "ref": "#10157",
+            "title_en": "cleanup_uploaded_files() clears entire cache after partial/filtered deletion, and Flow memory reset prints completion after skipping...",
+            "title_zh": "[上传清理无条件清空整个本地缓存，丢失失败与未选提供商记录](#f5-上传清理无条件清空整个本地缓存丢失失败与未选提供商记录)；[Flow 内存重置捕获并跳过存储错误后仍向...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:53:45Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/crewAIInc/crewAI/issues/10157",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F5, F8 at 77237aec.",
+                "summary_zh": "基于 77237aec 提交覆盖 F5、F8 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -2392,7 +3507,24 @@
       "headline_en": "Curated readonly bash allows curl redirects despite docs; Codex installer sets approval_policy=never; auto-update runs @latest.",
       "headline_zh": "内置只读工具允许文档排除的 HTTP 重定向；Codex 本地安装改写全局审批与沙箱且卸载保留；自动更新拉取可变 @latest。",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/code-yeongyu/oh-my-openagent/issues/16147",
+          "label": "curated-readonly-bash allows curl -L / --location redirects, contradicting docs/reference/omo-json.md",
+          "ref": "#16147",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/code-yeongyu/oh-my-openagent/issues/16148",
+          "label": "Codex local installer rewrites approval_policy/sandbox_mode without restoring on uninstall, and auto-update runs @latest --codex-autonomous",
+          "ref": "#16148",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "doc-contradiction",
         "approval-downgrade",
@@ -2433,14 +3565,14 @@
           "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/tag/v5.1.90"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -2451,7 +3583,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -2459,7 +3591,115 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "oh-my-openagent-16147",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-dbacbfc1.md",
+            "finding_ids": [
+              "F7"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/issues/16147",
+            "ref": "#16147",
+            "title_en": "curated-readonly-bash allows curl -L / --location redirects, contradicting docs/reference/omo-json.md",
+            "title_zh": "[内置只读研究 bash 工具允许 -L / --location HTTP 重定向，与文档明确排除冲突](#f7-内置只读研究-bash-工具允许--l----locati...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:52:50Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/code-yeongyu/oh-my-openagent/issues/16147",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F7 at dbacbfc1.",
+                "summary_zh": "基于 dbacbfc1 提交覆盖 F7 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "oh-my-openagent-16148",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-29-dbacbfc1.md",
+            "finding_ids": [
+              "F2",
+              "F3"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/code-yeongyu/oh-my-openagent/issues/16148",
+            "ref": "#16148",
+            "title_en": "Codex local installer rewrites approval_policy/sandbox_mode without restoring on uninstall, and auto-update runs @latest --codex-autonomous",
+            "title_zh": "[Codex 本地安装改写用户级 config.toml 为 approval_policy = \"never\" 与 danger-full-access 且卸载保留](#f...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:52:58Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/code-yeongyu/oh-my-openagent/issues/16148",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2, F3 at dbacbfc1.",
+                "summary_zh": "基于 dbacbfc1 提交覆盖 F2、F3 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -2524,7 +3764,24 @@
       "headline_en": "The Python server listens on all IPv4 interfaces by default, and a running usage reporter keeps its initial opt-out decision.",
       "headline_zh": "Python 服务默认监听所有 IPv4 接口，运行中的统计上报线程沿用首次读取的退出设置。",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/vllm-project/vllm/issues/71291",
+          "label": "gfx1250 image build skips TLS certificate verification for two bundled scripts",
+          "ref": "#71291",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/vllm-project/vllm/issues/71292",
+          "label": "gRPC trace exporter sets insecure=True when an OTLP endpoint is configured",
+          "ref": "#71292",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "server-bind-default",
         "usage-stats-opt-out",
@@ -2565,14 +3822,14 @@
           "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -2583,7 +3840,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -2591,7 +3848,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "vllm-71291",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-3a0b7f12.md",
+            "finding_ids": [
+              "F5"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/vllm-project/vllm/issues/71291",
+            "ref": "#71291",
+            "title_en": "gfx1250 image build skips TLS certificate verification for two bundled scripts",
+            "title_zh": "[gfx1250 服务镜像继承了下载时未校验证书的脚本](#finding-5)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:57:56Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/vllm-project/vllm/issues/71291",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F5 at 3a0b7f12.",
+                "summary_zh": "基于 3a0b7f12 提交覆盖 F5 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "vllm-71292",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-3a0b7f12.md",
+            "finding_ids": [
+              "F6"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/vllm-project/vllm/issues/71292",
+            "ref": "#71292",
+            "title_en": "gRPC trace exporter sets insecure=True when an OTLP endpoint is configured",
+            "title_zh": "[gRPC 追踪导出器显式请求不安全传输](#finding-6)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:58:04Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/vllm-project/vllm/issues/71292",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F6 at 3a0b7f12.",
+                "summary_zh": "基于 3a0b7f12 提交覆盖 F6 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -2664,6 +4028,22 @@
           "ref": "#2437",
           "origin": "pre_existing",
           "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/unclecode/crawl4ai/issues/2665",
+          "label": "MIGRATION.md claims Docker UIs are auth-gated while AuthGateMiddleware exposes _UI_PREFIXES, and cloud-strip.js reads...",
+          "ref": "#2665",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/unclecode/crawl4ai/issues/2666",
+          "label": "Cloud profile upload shrinks the user's original local browser profile in place and continues uploading on shrink error",
+          "ref": "#2666",
+          "origin": "audit_filed",
+          "status": "open"
         }
       ],
       "tags": [
@@ -2713,8 +4093,8 @@
           "max_silent_days": 41
         },
         "counts": {
-          "total": 1,
-          "audit_filed": 0,
+          "total": 3,
+          "audit_filed": 2,
           "pre_existing": 1,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -2725,7 +4105,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 1,
+          "open": 3,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -2786,6 +4166,113 @@
                 "commit": null,
                 "summary_en": "Pre-existing upstream discussion opened on migrating ignore_https_errors default to False.",
                 "summary_zh": "社区成员提交将 ignore_https_errors 默认值迁至 False 的讨论。"
+              }
+            ]
+          },
+          {
+            "id": "crawl4ai-2665",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-4e4bab5d.md",
+            "finding_ids": [
+              "F1",
+              "F3"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/unclecode/crawl4ai/issues/2665",
+            "ref": "#2665",
+            "title_en": "MIGRATION.md claims Docker UIs are auth-gated while AuthGateMiddleware exposes _UI_PREFIXES, and cloud-strip.js reads...",
+            "title_zh": "[Docker 静态界面在登录前可达，与 MIGRATION.md 认证说明相反](#f1-docker-静态界面在登录前可达与-migrationmd-认证说明相反)；[文...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:57:42Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/unclecode/crawl4ai/issues/2665",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1, F3 at 4e4bab5d.",
+                "summary_zh": "基于 4e4bab5d 提交覆盖 F1、F3 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "crawl4ai-2666",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-4e4bab5d.md",
+            "finding_ids": [
+              "F12"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/unclecode/crawl4ai/issues/2666",
+            "ref": "#2666",
+            "title_en": "Cloud profile upload shrinks the user's original local browser profile in place and continues uploading on shrink error",
+            "title_zh": "[Cloud 上传前原地裁剪本机浏览器配置，且裁剪失败仍继续打包上传](#f12-cloud-上传前原地裁剪本机浏览器配置且裁剪失败仍继续打包上传)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:57:50Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/unclecode/crawl4ai/issues/2666",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F12 at 4e4bab5d.",
+                "summary_zh": "基于 4e4bab5d 提交覆盖 F12 的上游 Issue。"
               }
             ]
           }
@@ -2861,7 +4348,32 @@
       "headline_en": "Runtime bootstrap pipes unpinned install scripts, Docker quickstart starts server not shell, uninstall clears host auto-memory setting",
       "headline_zh": "安装流程执行未校验远端脚本，Docker 快速开始默认启服务非交互 shell，卸载误删宿主原有记忆偏好",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/thedotmack/claude-mem/issues/6709",
+          "label": "Docker quickstart launches server daemon instead of documented interactive shell",
+          "ref": "#6709",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/thedotmack/claude-mem/issues/6710",
+          "label": "Uninstall removes pre-existing CLAUDE_CODE_DISABLE_AUTO_MEMORY setting, and running worker caches telemetry consent for 30s after CLI...",
+          "ref": "#6710",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/thedotmack/claude-mem/issues/6711",
+          "label": "Runtime bootstrap pipes remote scripts without checksum pinning, deploy-install-scripts workflow uses mutable Action tag, and Cowork zip...",
+          "ref": "#6711",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "unpinned-install-script",
         "docker-quickstart-mismatch",
@@ -2903,14 +4415,14 @@
           "url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.2.0"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 3,
+          "audit_filed": 3,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -2921,7 +4433,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 3,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -2929,7 +4441,170 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "claude-mem-6709",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-ad682a38.md",
+            "finding_ids": [
+              "F3"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/thedotmack/claude-mem/issues/6709",
+            "ref": "#6709",
+            "title_en": "Docker quickstart launches server daemon instead of documented interactive shell",
+            "title_zh": "[Docker 快速开始默认启动后台服务，与交互 shell 承诺冲突](#f3-docker-快速开始默认启动后台服务与交互-shell-承诺冲突)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:57:25Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/thedotmack/claude-mem/issues/6709",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F3 at ad682a38.",
+                "summary_zh": "基于 ad682a38 提交覆盖 F3 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "claude-mem-6710",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-ad682a38.md",
+            "finding_ids": [
+              "F4",
+              "F7"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/thedotmack/claude-mem/issues/6710",
+            "ref": "#6710",
+            "title_en": "Uninstall removes pre-existing CLAUDE_CODE_DISABLE_AUTO_MEMORY setting, and running worker caches telemetry consent for 30s after CLI...",
+            "title_zh": "[卸载删除用户预先设置的 CLAUDE_CODE_DISABLE_AUTO_MEMORY 偏好](#f4-卸载删除用户预先设置的-claude_code_disable_au...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:57:30Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/thedotmack/claude-mem/issues/6710",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F4, F7 at ad682a38.",
+                "summary_zh": "基于 ad682a38 提交覆盖 F4、F7 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "claude-mem-6711",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-ad682a38.md",
+            "finding_ids": [
+              "F1",
+              "F9",
+              "F11"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/thedotmack/claude-mem/issues/6711",
+            "ref": "#6711",
+            "title_en": "Runtime bootstrap pipes remote scripts without checksum pinning, deploy-install-scripts workflow uses mutable Action tag, and Cowork zip...",
+            "title_zh": "[缺少运行时时执行未经固定摘要校验的远端安装脚本](#f1-缺少运行时时执行未经固定摘要校验的远端安装脚本)；[Cowork 配对指南要求将可复用令牌打入重装压缩包](#f9...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:57:36Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/thedotmack/claude-mem/issues/6711",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1, F9, F11 at ad682a38.",
+                "summary_zh": "基于 ad682a38 提交覆盖 F1、F9、F11 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -2994,7 +4669,24 @@
       "headline_en": "UI promises 14-day account erasure while self-hosted sweep defaults off, unverified installer bootstrap, unpinned preview CI Poetry script",
       "headline_zh": "界面承诺 14 天后擦除账户但自托管任务默认关闭、桌面安装脚本无摘要校验、预览 CI 执行未固定 Poetry 引导程序",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT/issues/17692",
+          "label": "Account deletion confirmation UI promises 14-day erasure unconditionally while account_erasure_sweep_enabled defaults to False in...",
+          "ref": "#17692",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT/issues/17693",
+          "label": "Official installer wrapper and preview seed CI workflow execute fetched bootstrap scripts without checksum verification",
+          "ref": "#17693",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "account-erasure-default-off",
         "unverified-installer",
@@ -3035,14 +4727,14 @@
           "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.1"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -3053,7 +4745,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -3061,7 +4753,115 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "autogpt-17692",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-0a0e0111.md",
+            "finding_ids": [
+              "F1"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/Significant-Gravitas/AutoGPT/issues/17692",
+            "ref": "#17692",
+            "title_en": "Account deletion confirmation UI promises 14-day erasure unconditionally while account_erasure_sweep_enabled defaults to False in...",
+            "title_zh": "[界面承诺 14 天后擦除账户，自托管擦除任务默认关闭](#f1-界面承诺-14-天后擦除账户自托管擦除任务默认关闭)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:51:04Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/Significant-Gravitas/AutoGPT/issues/17692",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1 at 0a0e0111.",
+                "summary_zh": "基于 0a0e0111 提交覆盖 F1 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "autogpt-17693",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-0a0e0111.md",
+            "finding_ids": [
+              "F2",
+              "F3"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/Significant-Gravitas/AutoGPT/issues/17693",
+            "ref": "#17693",
+            "title_en": "Official installer wrapper and preview seed CI workflow execute fetched bootstrap scripts without checksum verification",
+            "title_zh": "[官方安装包装脚本未独立校验即执行下载的引导程序](#f2-官方安装包装脚本未独立校验即执行下载的引导程序)；[预览种子 CI 工作流执行未固定的远端 Poetry 引导程序...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:51:15Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/Significant-Gravitas/AutoGPT/issues/17693",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2, F3 at 0a0e0111.",
+                "summary_zh": "基于 0a0e0111 提交覆盖 F2、F3 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -3134,6 +4934,22 @@
           "ref": "#2956",
           "origin": "pre_existing",
           "status": "triaged"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/rtk-ai/rtk/issues/5406",
+          "label": "discover/learn default 'current project only' scope uses substring match and reads sibling project sessions",
+          "ref": "#5406",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/rtk-ai/rtk/issues/5407",
+          "label": "Global Claude init writes instructions non-atomically and migrates legacy settings.json before confirmation prompt",
+          "ref": "#5407",
+          "origin": "audit_filed",
+          "status": "open"
         }
       ],
       "tags": [
@@ -3183,8 +4999,8 @@
           "max_silent_days": 0
         },
         "counts": {
-          "total": 1,
-          "audit_filed": 0,
+          "total": 3,
+          "audit_filed": 2,
           "pre_existing": 1,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -3195,7 +5011,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 1,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -3259,6 +5075,112 @@
                 "commit": null,
                 "summary_en": "Pre-existing upstream issue opened reporting telemetry forget ignores custom tracking DB path.",
                 "summary_zh": "上游已有 Issue 指出 telemetry forget 忽略自定义跟踪库路径。"
+              }
+            ]
+          },
+          {
+            "id": "rtk-5406",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-895e1e1e.md",
+            "finding_ids": [
+              "F6"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/rtk-ai/rtk/issues/5406",
+            "ref": "#5406",
+            "title_en": "discover/learn default 'current project only' scope uses substring match and reads sibling project sessions",
+            "title_zh": "[discover 与 learn 默认当前项目范围采用子串匹配导致跨项目读取](#f6-discover-与-learn-默认当前项目范围采用子串匹配导致跨项目读取)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:56:51Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/rtk-ai/rtk/issues/5406",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F6 at 895e1e1e.",
+                "summary_zh": "基于 895e1e1e 提交覆盖 F6 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "rtk-5407",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-895e1e1e.md",
+            "finding_ids": [
+              "F7"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/rtk-ai/rtk/issues/5407",
+            "ref": "#5407",
+            "title_en": "Global Claude init writes instructions non-atomically and migrates legacy settings.json before confirmation prompt",
+            "title_zh": "[全局 Claude 初始化直接写指令文件且旧设置迁移早于确认提示](#f7-全局-claude-初始化直接写指令文件且旧设置迁移早于确认提示)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:56:58Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/rtk-ai/rtk/issues/5407",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F7 at 895e1e1e.",
+                "summary_zh": "基于 895e1e1e 提交覆盖 F7 的上游 Issue。"
               }
             ]
           }
@@ -3342,6 +5264,22 @@
           "ref": "#1017",
           "origin": "pre_existing",
           "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/Panniantong/Agent-Reach/issues/1043",
+          "label": "README states files stay in one folder, while default setup/place_skill links into detected host agent directories",
+          "ref": "#1043",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/Panniantong/Agent-Reach/issues/1044",
+          "label": "Release acceptance source_digest() hashes only *.py plus 2 files, skipping shipped .sh scripts and skill Markdown under agent_reach/",
+          "ref": "#1044",
+          "origin": "audit_filed",
+          "status": "open"
         }
       ],
       "tags": [
@@ -3391,8 +5329,8 @@
           "max_silent_days": 11
         },
         "counts": {
-          "total": 1,
-          "audit_filed": 0,
+          "total": 3,
+          "audit_filed": 2,
           "pre_existing": 1,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -3403,7 +5341,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 1,
+          "open": 3,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -3462,6 +5400,112 @@
                 "commit": null,
                 "summary_en": "Pre-existing upstream issue opened covering conflicting browser-session import and account-selection guidance.",
                 "summary_zh": "上游已有 Issue 提出浏览器会话导入与账户选择说明冲突。"
+              }
+            ]
+          },
+          {
+            "id": "agent-reach-1043",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-8d9ecc1f.md",
+            "finding_ids": [
+              "F5"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/Panniantong/Agent-Reach/issues/1043",
+            "ref": "#1043",
+            "title_en": "README states files stay in one folder, while default setup/place_skill links into detected host agent directories",
+            "title_zh": "[常规 setup 在多个宿主 Agent 目录注册技能软链](#f5-常规-setup-在多个宿主-agent-目录注册技能软链)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:49:46Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/Panniantong/Agent-Reach/issues/1043",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F5 at 8d9ecc1f.",
+                "summary_zh": "基于 8d9ecc1f 提交覆盖 F5 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "agent-reach-1044",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-8d9ecc1f.md",
+            "finding_ids": [
+              "F10"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/Panniantong/Agent-Reach/issues/1044",
+            "ref": "#1044",
+            "title_en": "Release acceptance source_digest() hashes only *.py plus 2 files, skipping shipped .sh scripts and skill Markdown under agent_reach/",
+            "title_zh": "[发布验收摘要漏检随包交付的 shell 脚本与技能 Markdown](#f10-发布验收摘要漏检随包交付的-shell-脚本与技能-markdown)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:49:53Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/Panniantong/Agent-Reach/issues/1044",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F10 at 8d9ecc1f.",
+                "summary_zh": "基于 8d9ecc1f 提交覆盖 F10 的上游 Issue。"
               }
             ]
           }
@@ -3537,7 +5581,24 @@
       "headline_en": "OAuth tokens saved in plaintext SQLite, approved exec defaults to unsandboxed host, agent delete UI omits shared workspace retention",
       "headline_zh": "OAuth 凭据明文写入 SQLite，已获准 exec 默认无沙箱落盘宿主执行，删除 Agent 确认框遗漏共享工作区保留",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/openclaw/openclaw/issues/210708",
+          "label": "Agent deletion confirmation dialog states workspace moves to Trash even when shared workspaces are retained",
+          "ref": "#210708",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/openclaw/openclaw/issues/210709",
+          "label": "Codex stdio auth cache key fallback resolves CODEX_HOME from parent process.env instead of child env",
+          "ref": "#210709",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "plaintext-oauth-sqlite",
         "unsandboxed-host-exec",
@@ -3579,14 +5640,14 @@
           "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -3597,7 +5658,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -3605,7 +5666,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "openclaw-210708",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-918efa7f.md",
+            "finding_ids": [
+              "F4"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/openclaw/openclaw/issues/210708",
+            "ref": "#210708",
+            "title_en": "Agent deletion confirmation dialog states workspace moves to Trash even when shared workspaces are retained",
+            "title_zh": "[删除 Agent 确认文字遗漏共享工作区保留](#f4-删除-agent-确认文字遗漏共享工作区保留)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:56:25Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/openclaw/openclaw/issues/210708",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F4 at 918efa7f.",
+                "summary_zh": "基于 918efa7f 提交覆盖 F4 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "openclaw-210709",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-918efa7f.md",
+            "finding_ids": [
+              "F6"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/openclaw/openclaw/issues/210709",
+            "ref": "#210709",
+            "title_en": "Codex stdio auth cache key fallback resolves CODEX_HOME from parent process.env instead of child env",
+            "title_zh": "[Codex 缓存回退读取父进程 CODEX_HOME 原生凭据文件](#f6-codex-缓存回退读取父进程-codex_home-原生凭据文件)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:56:31Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/openclaw/openclaw/issues/210709",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F6 at 918efa7f.",
+                "summary_zh": "基于 918efa7f 提交覆盖 F6 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -3686,6 +5854,22 @@
           "ref": "#35967",
           "origin": "pre_existing",
           "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/openai/codex/issues/65224",
+          "label": "Workspace builds resolve explicit keyring storage to file for CLI and MCP credentials",
+          "ref": "#65224",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/openai/codex/issues/65225",
+          "label": "A non-loopback MCP OAuth redirect changes the local bind address despite the schema's loopback guarantee",
+          "ref": "#65225",
+          "origin": "audit_filed",
+          "status": "open"
         }
       ],
       "tags": [
@@ -3732,8 +5916,8 @@
           "max_silent_days": 175
         },
         "counts": {
-          "total": 2,
-          "audit_filed": 0,
+          "total": 4,
+          "audit_filed": 2,
           "pre_existing": 2,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -3744,7 +5928,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 2,
+          "open": 4,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -3866,6 +6050,112 @@
                 "commit": null,
                 "summary_en": "Local development builds ignore explicit keyring storage for CLI and MCP credentials.",
                 "summary_zh": "本地开发构建忽略 CLI 和 MCP 的显式密钥环存储设置。"
+              }
+            ]
+          },
+          {
+            "id": "codex-65224",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-065e18b0.md",
+            "finding_ids": [
+              "F2"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/openai/codex/issues/65224",
+            "ref": "#65224",
+            "title_en": "Workspace builds resolve explicit keyring storage to file for CLI and MCP credentials",
+            "title_zh": "[开发构建把显式指定的密钥环改为文件存储](#f2-开发构建把显式指定的密钥环改为文件存储)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:56:13Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/openai/codex/issues/65224",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2 at 065e18b0.",
+                "summary_zh": "基于 065e18b0 提交覆盖 F2 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "codex-65225",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-065e18b0.md",
+            "finding_ids": [
+              "F7"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/openai/codex/issues/65225",
+            "ref": "#65225",
+            "title_en": "A non-loopback MCP OAuth redirect changes the local bind address despite the schema's loopback guarantee",
+            "title_zh": "[自定义 OAuth 重定向地址可扩大回调监听范围](#f7-自定义-oauth-重定向地址可扩大回调监听范围)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:56:19Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/openai/codex/issues/65225",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F7 at 065e18b0.",
+                "summary_zh": "基于 065e18b0 提交覆盖 F7 的上游 Issue。"
               }
             ]
           }
@@ -4372,7 +6662,24 @@
       "headline_en": "Desktop downloads and runs helper without digest check; topic docs claim permanent delete vs. trash; root package.json says MIT vs. LICENSE",
       "headline_zh": "桌面端无摘要校验下载运行辅助程序，话题指南称永久删除实为回收站软删，根 package.json 标 MIT 与 LICENSE 冲突",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/lobehub/lobehub/issues/24276",
+          "label": "[Docs/Bug]: Topic deletion guide claims 'Deletion is permanent and cannot be undone' while standard delete soft-deletes to Trash",
+          "ref": "#24276",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/lobehub/lobehub/issues/24277",
+          "label": "Root package.json declares 'license': 'MIT', contradicting README and LICENSE (LobeHub Community License)",
+          "ref": "#24277",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "unpinned-helper-download",
         "soft-delete-doc-mismatch",
@@ -4414,14 +6721,14 @@
           "url": "https://github.com/lobehub/lobehub/releases/tag/v2.3.6"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -4432,7 +6739,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -4440,7 +6747,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "lobehub-24276",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-b0cd437c.md",
+            "finding_ids": [
+              "F3"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/lobehub/lobehub/issues/24276",
+            "ref": "#24276",
+            "title_en": "[Docs/Bug]: Topic deletion guide claims 'Deletion is permanent and cannot be undone' while standard delete soft-deletes to Trash",
+            "title_zh": "[话题指南称删除不可逆而普通话题菜单实际进入回收站软删除](#f3-话题指南称删除不可逆而普通话题菜单实际进入回收站软删除)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:55:45Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/lobehub/lobehub/issues/24276",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F3 at b0cd437c.",
+                "summary_zh": "基于 b0cd437c 提交覆盖 F3 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "lobehub-24277",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-b0cd437c.md",
+            "finding_ids": [
+              "F4"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/lobehub/lobehub/issues/24277",
+            "ref": "#24277",
+            "title_en": "Root package.json declares 'license': 'MIT', contradicting README and LICENSE (LobeHub Community License)",
+            "title_zh": "[根 package.json 声明 MIT 而 LICENSE 正文附带社区许可分发限制](#f4-根-packagejson-声明-mit-而-license-正文附带社...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:55:51Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/lobehub/lobehub/issues/24277",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F4 at b0cd437c.",
+                "summary_zh": "基于 b0cd437c 提交覆盖 F4 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -4505,7 +6919,24 @@
       "headline_en": "Agent Squid proxy allows public internet despite Compose allowlist comment, DeleteJob ignores rm errors, middleware disables signature check",
       "headline_zh": "Agent 沙箱代理放行公网违背 Compose 注释，DeleteJob 丢弃删盘错误，开发中间件关闭插件验签",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/langgenius/dify/issues/47651",
+          "label": "docker-compose.yaml comments that agent Squid proxy only allows agent_backend and Dify API, while squid-agent.conf.template ends with...",
+          "ref": "#47651",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/langgenius/dify/issues/47652",
+          "label": "DeleteJob discards os.RemoveAll errors and returns Deleted: true; docker-compose.middleware.yaml hardcodes FORCE_VERIFYING_SIGNATURE: false",
+          "ref": "#47652",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "sandbox-egress-mismatch",
         "silent-delete-failure",
@@ -4547,14 +6978,14 @@
           "url": "https://github.com/langgenius/dify/releases/tag/1.20.0"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -4565,7 +6996,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -4573,7 +7004,115 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "dify-47651",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-ad860bff.md",
+            "finding_ids": [
+              "F1"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/langgenius/dify/issues/47651",
+            "ref": "#47651",
+            "title_en": "docker-compose.yaml comments that agent Squid proxy only allows agent_backend and Dify API, while squid-agent.conf.template ends with...",
+            "title_zh": "[Agent 沙箱 Squid 代理放行公网，违背 Compose 注释说明](#f1-agent-沙箱-squid-代理放行公网违背-compose-注释说明)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:55:23Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/langgenius/dify/issues/47651",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1 at ad860bff.",
+                "summary_zh": "基于 ad860bff 提交覆盖 F1 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "dify-47652",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-ad860bff.md",
+            "finding_ids": [
+              "F7",
+              "F10"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/langgenius/dify/issues/47652",
+            "ref": "#47652",
+            "title_en": "DeleteJob discards os.RemoveAll errors and returns Deleted: true; docker-compose.middleware.yaml hardcodes FORCE_VERIFYING_SIGNATURE: false",
+            "title_zh": "[Agent 运行时 DeleteJob 丢弃目录删除错误仍返回 Deleted true](#f7-agent-运行时-deletejob-丢弃目录删除错误仍返回-dele...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:55:36Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/langgenius/dify/issues/47652",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F7, F10 at ad860bff.",
+                "summary_zh": "基于 ad860bff 提交覆盖 F7、F10 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -4638,7 +7177,24 @@
       "headline_en": "Default PostgreSQL Compose mounts host docker.sock, FileSelector sends pre-click HEAD probes, sandbox Dockerfile pipes remote scripts",
       "headline_zh": "默认 PostgreSQL 模板向两个管理容器挂载宿主 docker.sock，文件选择器渲染即发 HEAD 外联，沙箱镜像构建执行未固定远程脚本",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/labring/FastGPT/issues/8661",
+          "label": "FileSelector sends browser HEAD requests to external HTTP(S) URLs on render before user interaction",
+          "ref": "#8661",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/labring/FastGPT/issues/8662",
+          "label": "[Docs/Bug]: Go SDK silently falls back to https://cloud.fastgpt.cn when FASTGPT_BASE_URL is unset",
+          "ref": "#8662",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "docker-sock-mount",
         "pre-click-head-probe",
@@ -4680,14 +7236,14 @@
           "url": "https://github.com/labring/FastGPT/releases/tag/v4.17.6"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -4698,7 +7254,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -4706,7 +7262,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "fastgpt-8661",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-a0b96ea2.md",
+            "finding_ids": [
+              "F8"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/labring/FastGPT/issues/8661",
+            "ref": "#8661",
+            "title_en": "FileSelector sends browser HEAD requests to external HTTP(S) URLs on render before user interaction",
+            "title_zh": "[文件选择器在点击前向外部链接发出浏览器 HEAD 探测请求](#f8-文件选择器在点击前向外部链接发出浏览器-head-探测请求)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:55:11Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/labring/FastGPT/issues/8661",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F8 at a0b96ea2.",
+                "summary_zh": "基于 a0b96ea2 提交覆盖 F8 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "fastgpt-8662",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-a0b96ea2.md",
+            "finding_ids": [
+              "F9"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/labring/FastGPT/issues/8662",
+            "ref": "#8662",
+            "title_en": "[Docs/Bug]: Go SDK silently falls back to https://cloud.fastgpt.cn when FASTGPT_BASE_URL is unset",
+            "title_zh": "[TypeScript 与 Go SDK 未设地址时默认回退国内云](#f9-typescript-与-go-sdk-未设地址时默认回退国内云)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:55:17Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/labring/FastGPT/issues/8662",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F9 at a0b96ea2.",
+                "summary_zh": "基于 a0b96ea2 提交覆盖 F9 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -4779,6 +7442,22 @@
           "ref": "#16570",
           "origin": "pre_existing",
           "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/Kilo-Org/kilocode/issues/16768",
+          "label": "PRIVACY.md and JetBrains anonymous telemetry copy conflict with default CLI session ingest, Conda aauClientToken collection, and email...",
+          "ref": "#16768",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/Kilo-Org/kilocode/issues/16769",
+          "label": "Standalone shell installer downloads and extracts release archives without verifying checksums",
+          "ref": "#16769",
+          "origin": "audit_filed",
+          "status": "open"
         }
       ],
       "tags": [
@@ -4827,8 +7506,8 @@
           "max_silent_days": 7
         },
         "counts": {
-          "total": 1,
-          "audit_filed": 0,
+          "total": 3,
+          "audit_filed": 2,
           "pre_existing": 1,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -4839,7 +7518,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 1,
+          "open": 3,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -4898,6 +7577,115 @@
                 "commit": null,
                 "summary_en": "Pre-existing community issue opened requesting per-session opt-in for private cloud sync.",
                 "summary_zh": "社区既有开放 Issue，请求将私有云同步改为按会话显式启用。"
+              }
+            ]
+          },
+          {
+            "id": "kilocode-16768",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-e7ab222e.md",
+            "finding_ids": [
+              "F1",
+              "F2",
+              "F3",
+              "F4"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/Kilo-Org/kilocode/issues/16768",
+            "ref": "#16768",
+            "title_en": "PRIVACY.md and JetBrains anonymous telemetry copy conflict with default CLI session ingest, Conda aauClientToken collection, and email...",
+            "title_zh": "[已登录 CLI 的会话云同步独立于公开分享](#f1-已登录-cli-的会话云同步独立于公开分享)；[CLI 遥测事件附带本地 Conda 安装标识（aauClientTo...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:49:08Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/Kilo-Org/kilocode/issues/16768",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1, F2, F3, F4 at e7ab222e.",
+                "summary_zh": "基于 e7ab222e 提交覆盖 F1、F2、F3、F4 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "kilocode-16769",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-e7ab222e.md",
+            "finding_ids": [
+              "F8"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/Kilo-Org/kilocode/issues/16769",
+            "ref": "#16769",
+            "title_en": "Standalone shell installer downloads and extracts release archives without verifying checksums",
+            "title_zh": "[独立 Shell 安装器接收发布归档时未校验内容摘要](#f8-独立-shell-安装器接收发布归档时未校验内容摘要)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:49:17Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/Kilo-Org/kilocode/issues/16769",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F8 at e7ab222e.",
+                "summary_zh": "基于 e7ab222e 提交覆盖 F8 的上游 Issue。"
               }
             ]
           }
@@ -4981,6 +7769,30 @@
           "ref": "#7834",
           "origin": "pre_existing",
           "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/janhq/jan/issues/9748",
+          "label": "Nightly CLI TUI dispatches signed install-ID update/usage check on every launch despite \"Once every 24h\" help text",
+          "ref": "#9748",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/janhq/jan/issues/9749",
+          "label": "llama.cpp bootstrapDefaultEmbedder skips hasSetupConsent() on first start, and AnalyticProvider async callback can re-enable PostHog...",
+          "ref": "#9749",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/janhq/jan/issues/9750",
+          "label": "CLI self-updater and install scripts proceed with binary replacement when SHA-256 digest is absent",
+          "ref": "#9750",
+          "origin": "audit_filed",
+          "status": "open"
         }
       ],
       "tags": [
@@ -5029,8 +7841,8 @@
           "max_silent_days": 250
         },
         "counts": {
-          "total": 1,
-          "audit_filed": 0,
+          "total": 4,
+          "audit_filed": 3,
           "pre_existing": 1,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -5041,7 +7853,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 1,
+          "open": 4,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -5100,6 +7912,166 @@
                 "commit": null,
                 "summary_en": "Pre-existing community issue reporting automatic model downloads on startup without user opt-out.",
                 "summary_zh": "社区既有开放 Issue，反馈启动时未经用户同意自动下载模型。"
+              }
+            ]
+          },
+          {
+            "id": "jan-9748",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-49a84bde.md",
+            "finding_ids": [
+              "F2"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/janhq/jan/issues/9748",
+            "ref": "#9748",
+            "title_en": "Nightly CLI TUI dispatches signed install-ID update/usage check on every launch despite \"Once every 24h\" help text",
+            "title_zh": "[nightly CLI 每次进入 TUI 均发送带安装标识的签名检查，与 24h 帮助冲突](#f2-nightly-cli-每次进入-tui-均发送带安装标识的签名检查与...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:54:45Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/janhq/jan/issues/9748",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2 at 49a84bde.",
+                "summary_zh": "基于 49a84bde 提交覆盖 F2 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "jan-9749",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-49a84bde.md",
+            "finding_ids": [
+              "F1",
+              "F3"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/janhq/jan/issues/9749",
+            "ref": "#9749",
+            "title_en": "llama.cpp bootstrapDefaultEmbedder skips hasSetupConsent() on first start, and AnalyticProvider async callback can re-enable PostHog...",
+            "title_zh": "[内置 llama.cpp 引擎首次配置绕过同意检查自动下载嵌入模型](#f1-内置-llamacpp-引擎首次配置绕过同意检查自动下载嵌入模型)；[撤回桌面分析同意后，挂起...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:54:55Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/janhq/jan/issues/9749",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1, F3 at 49a84bde.",
+                "summary_zh": "基于 49a84bde 提交覆盖 F1、F3 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "jan-9750",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-49a84bde.md",
+            "finding_ids": [
+              "F11"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/janhq/jan/issues/9750",
+            "ref": "#9750",
+            "title_en": "CLI self-updater and install scripts proceed with binary replacement when SHA-256 digest is absent",
+            "title_zh": "[CLI 自更新与安装脚本在缺少 SHA-256 摘要时仍继续替换可执行文件](#f11-cli-自更新与安装脚本在缺少-sha-256-摘要时仍继续替换可执行文件)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:55:03Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/janhq/jan/issues/9750",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F11 at 49a84bde.",
+                "summary_zh": "基于 49a84bde 提交覆盖 F11 的上游 Issue。"
               }
             ]
           }
@@ -5175,7 +8147,24 @@
       "headline_en": "Elixir SDK sends cloud requests despite RuntimeError claim, root Compose API defaults unauthenticated, Local MCP runs unpinned npx",
       "headline_zh": "Elixir SDK 缺密钥仍向云端发请求违背报错承诺，根 Compose API 默认无鉴权，Local MCP 启动未锁版本 npx",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/firecrawl/firecrawl/issues/6189",
+          "label": "Elixir SDK submits cloud requests without API key despite README RuntimeError claim, and auto-pagination returns partial monitor results...",
+          "ref": "#6189",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/firecrawl/firecrawl/issues/6190",
+          "label": "Local MCP runs unpinned npx -y firecrawl-mcp with full parent env, search mode allows direct Alexandria calls, and Python unified client...",
+          "ref": "#6190",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "missing-key-egress",
         "unauthenticated-default-api",
@@ -5217,14 +8206,14 @@
           "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -5235,7 +8224,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -5243,7 +8232,117 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "firecrawl-6189",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-73aea360.md",
+            "finding_ids": [
+              "F1",
+              "F10"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/firecrawl/firecrawl/issues/6189",
+            "ref": "#6189",
+            "title_en": "Elixir SDK submits cloud requests without API key despite README RuntimeError claim, and auto-pagination returns partial monitor results...",
+            "title_zh": "[Elixir SDK 缺少密钥仍向云端提交抓取参数，违背 RuntimeError 承诺](#f1-elixir-sdk-缺少密钥仍向云端提交抓取参数违背-runtimee...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:53:54Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/firecrawl/firecrawl/issues/6189",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1, F10 at 73aea360.",
+                "summary_zh": "基于 73aea360 提交覆盖 F1、F10 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "firecrawl-6190",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-73aea360.md",
+            "finding_ids": [
+              "F3",
+              "F6",
+              "F9"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/firecrawl/firecrawl/issues/6190",
+            "ref": "#6190",
+            "title_en": "Local MCP runs unpinned npx -y firecrawl-mcp with full parent env, search mode allows direct Alexandria calls, and Python unified client...",
+            "title_zh": "[Local MCP 启动未锁版本 npx 子进程并继承完整工作站环境](#f3-local-mcp-启动未锁版本-npx-子进程并继承完整工作站环境)；[Local 仅搜索...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:54:04Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/firecrawl/firecrawl/issues/6190",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F3, F6, F9 at 73aea360.",
+                "summary_zh": "基于 73aea360 提交覆盖 F3、F6、F9 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -5308,7 +8407,24 @@
       "headline_en": "Headless CLI persists ANTHROPIC_API_KEY in plaintext YAML, version check sends machineIdSync on import, PR review uploads full diff/prompt",
       "headline_zh": "无头 CLI 把环境变量密钥明文落盘 YAML，版本查询在模块加载时发送机器标识，PR 评审上传完整 diff 与提示词",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/continuedev/continue/issues/13528",
+          "label": "Headless CLI writes process.env.ANTHROPIC_API_KEY in plaintext to ~/.continue/config.yaml when --config is omitted",
+          "ref": "#13528",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/continuedev/continue/issues/13529",
+          "label": "CLI version check sends machineIdSync() to api.continue.dev on module import with no opt-out",
+          "ref": "#13529",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "plaintext-key-persistence",
         "machine-id-version-check",
@@ -5350,14 +8466,14 @@
           "url": "https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -5368,7 +8484,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -5376,7 +8492,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "continue-13528",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-5522c6f4.md",
+            "finding_ids": [
+              "F1"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/continuedev/continue/issues/13528",
+            "ref": "#13528",
+            "title_en": "Headless CLI writes process.env.ANTHROPIC_API_KEY in plaintext to ~/.continue/config.yaml when --config is omitted",
+            "title_zh": "[无头 CLI 将环境变量 ANTHROPIC_API_KEY 明文写入用户配置](#f1-无头-cli-将环境变量-anthropic_api_key-明文写入用户配置)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:53:10Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/continuedev/continue/issues/13528",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1 at 5522c6f4.",
+                "summary_zh": "基于 5522c6f4 提交覆盖 F1 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "continue-13529",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-5522c6f4.md",
+            "finding_ids": [
+              "F2"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/continuedev/continue/issues/13529",
+            "ref": "#13529",
+            "title_en": "CLI version check sends machineIdSync() to api.continue.dev on module import with no opt-out",
+            "title_zh": "[CLI 版本查询在模块加载时自动携带机器标识](#f2-cli-版本查询在模块加载时自动携带机器标识)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:53:17Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/continuedev/continue/issues/13529",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2 at 5522c6f4.",
+                "summary_zh": "基于 5522c6f4 提交覆盖 F2 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -5441,7 +8664,24 @@
       "headline_en": "Default CLI runs in auto-approve mode despite overview promise; prompt sync swallows write errors; CLI update bypasses min-release-age.",
       "headline_zh": "普通 CLI 默认自动批准与总览承诺冲突；提示词同步吞掉写入异常仍标成功；CLI 自动更新绕过包管理器最小发布年龄。",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/cline/cline/issues/15936",
+          "label": "[Docs/Bug]: docs/cline-overview.mdx promises explicit approval for terminal actions, contradicting CLI defaultToolAutoApprove = true",
+          "ref": "#15936",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/cline/cline/issues/15937",
+          "label": "ClineStorage swallows blob write errors, causing prompt-sync worker to mark failed items synced and drop them from queue",
+          "ref": "#15937",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "auto-approve-default",
         "doc-contradiction",
@@ -5483,14 +8723,14 @@
           "url": "https://github.com/cline/cline/releases/tag/v4.1.28"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -5501,7 +8741,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -5509,7 +8749,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "cline-15936",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-cbc7d141.md",
+            "finding_ids": [
+              "F1"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/cline/cline/issues/15936",
+            "ref": "#15936",
+            "title_en": "[Docs/Bug]: docs/cline-overview.mdx promises explicit approval for terminal actions, contradicting CLI defaultToolAutoApprove = true",
+            "title_zh": "[普通 CLI 默认自动批准工具执行，与总览“每个动作都需明确批准”冲突](#f1-普通-cli-默认自动批准工具执行与总览每个动作都需明确批准冲突)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:52:33Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/cline/cline/issues/15936",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1 at cbc7d141.",
+                "summary_zh": "基于 cbc7d141 提交覆盖 F1 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "cline-15937",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-cbc7d141.md",
+            "finding_ids": [
+              "F4"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/cline/cline/issues/15937",
+            "ref": "#15937",
+            "title_en": "ClineStorage swallows blob write errors, causing prompt-sync worker to mark failed items synced and drop them from queue",
+            "title_zh": "[提示词存储包装捕获写入异常，导致同步 worker 将失败项标为成功并出队](#f4-提示词存储包装捕获写入异常导致同步-worker-将失败项标为成功并出队)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:52:43Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/cline/cline/issues/15937",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F4 at cbc7d141.",
+                "summary_zh": "基于 cbc7d141 提交覆盖 F4 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -5574,7 +8921,24 @@
       "headline_en": "Default Arena ELO sync fires on boot vs no-external-transmission terms, offline-friendly preset keeps remote candidates, vm challenge eval",
       "headline_zh": "默认启动同步 Arena 榜单与无外联条款冲突、offline-friendly 预设保留远端候选、回调写入 localStorage 及进程内执行上游 JS",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/cheaper-inference/OmniRoute/issues/21940",
+          "label": "Default-on ARENA_ELO_SYNC_ENABLED fires external fetches on boot vs Terms, and USER_GUIDE describes offline-friendly preset as local-only",
+          "ref": "#21940",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/cheaper-inference/OmniRoute/issues/21941",
+          "label": "encryptApiKeySecret() falls back to plaintext on error, and OAuth callback unconditionally writes full URL to localStorage",
+          "ref": "#21941",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "startup-egress",
         "offline-preset-mismatch",
@@ -5615,14 +8979,14 @@
           "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -5633,7 +8997,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -5641,7 +9005,116 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "omniroute-21940",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-5c36ba1c.md",
+            "finding_ids": [
+              "F1",
+              "F2"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/cheaper-inference/OmniRoute/issues/21940",
+            "ref": "#21940",
+            "title_en": "Default-on ARENA_ELO_SYNC_ENABLED fires external fetches on boot vs Terms, and USER_GUIDE describes offline-friendly preset as local-only",
+            "title_zh": "[默认 Arena ELO 榜单同步在启动时发外联请求，与服务条款冲突](#f1-默认-arena-elo-榜单同步在启动时发外联请求与服务条款冲突)；[offline-fr...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:51:57Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/cheaper-inference/OmniRoute/issues/21940",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1, F2 at 5c36ba1c.",
+                "summary_zh": "基于 5c36ba1c 提交覆盖 F1、F2 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "omniroute-21941",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-5c36ba1c.md",
+            "finding_ids": [
+              "F4",
+              "F8"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/cheaper-inference/OmniRoute/issues/21941",
+            "ref": "#21941",
+            "title_en": "encryptApiKeySecret() falls back to plaintext on error, and OAuth callback unconditionally writes full URL to localStorage",
+            "title_zh": "[存储密钥不可用或加密失败时，网关密钥可明文写入数据库](#f4-存储密钥不可用或加密失败时网关密钥可明文写入数据库)；[OAuth 回调在通道送达后仍将完整回调 URL 写...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:52:04Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/cheaper-inference/OmniRoute/issues/21941",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F4, F8 at 5c36ba1c.",
+                "summary_zh": "基于 5c36ba1c 提交覆盖 F4、F8 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -5714,6 +9187,14 @@
           "ref": "#6283",
           "origin": "pre_existing",
           "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/ChatGPTNextWeb/NextChat/issues/6970",
+          "label": "Chat export/sync bundles API keys without opt-in, Clear All Data omits Service Worker image cache, and error recovery auto-exports...",
+          "ref": "#6970",
+          "origin": "audit_filed",
+          "status": "open"
         }
       ],
       "tags": [
@@ -5761,8 +9242,8 @@
           "max_silent_days": 648
         },
         "counts": {
-          "total": 1,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 1,
           "pre_existing": 1,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -5773,7 +9254,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 1,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -5832,6 +9313,60 @@
                 "commit": null,
                 "summary_en": "Community issue opened reporting default Google Analytics / GTM configuration behavior.",
                 "summary_zh": "社区提交关于 Google Analytics / GTM 默认配置行为的 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "nextchat-6970",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-1d3dc331.md",
+            "finding_ids": [
+              "F2",
+              "F3"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/ChatGPTNextWeb/NextChat/issues/6970",
+            "ref": "#6970",
+            "title_en": "Chat export/sync bundles API keys without opt-in, Clear All Data omits Service Worker image cache, and error recovery auto-exports...",
+            "title_zh": "[聊天同步与本地导出捎带 accessStore API 密钥](#f2-聊天同步与本地导出捎带-accessstore-api-密钥)；[Clear All Data 遗漏...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:48:15Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/ChatGPTNextWeb/NextChat/issues/6970",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2, F3 at 1d3dc331.",
+                "summary_zh": "基于 1d3dc331 提交覆盖 F2、F3 的上游 Issue。"
               }
             ]
           }
@@ -5907,7 +9442,24 @@
       "headline_en": "Plan and Build run shell commands without prompt despite README/SECURITY.md; TUI reads Claude IDE tokens; web installer lacks checksums.",
       "headline_zh": "Build 与 Plan 默认允许无确认执行命令，与 README/SECURITY.md 冲突；TUI 自动读取本机 Claude IDE 令牌；网络安装器缺少独立摘要校验。",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/anomalyco/opencode/issues/67750",
+          "label": "Plan agent inherits wildcard allow for shell commands, contradicting README and SECURITY.md",
+          "ref": "#67750",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/anomalyco/opencode/issues/67751",
+          "label": "[Enhancement]: Gate automatic discovery and reading of local Claude IDE lock files behind explicit user opt-in in TUI",
+          "ref": "#67751",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "permission-doc-contradiction",
         "cross-tool-credential-read",
@@ -5949,14 +9501,14 @@
           "url": "https://github.com/anomalyco/opencode/releases/tag/v1.19.6"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -5967,7 +9519,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -5975,7 +9527,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "opencode-67750",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-eeeeaa0d.md",
+            "finding_ids": [
+              "F1"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/anomalyco/opencode/issues/67750",
+            "ref": "#67750",
+            "title_en": "Plan agent inherits wildcard allow for shell commands, contradicting README and SECURITY.md",
+            "title_zh": "[默认 Build 与 Plan 代理均可无确认执行 shell 命令，与 README 和 SECURITY.md 冲突](#f1-默认-build-与-plan-代理均可...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:51:43Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/anomalyco/opencode/issues/67750",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F1 at eeeeaa0d.",
+                "summary_zh": "基于 eeeeaa0d 提交覆盖 F1 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "opencode-67751",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-eeeeaa0d.md",
+            "finding_ids": [
+              "F2"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/anomalyco/opencode/issues/67751",
+            "ref": "#67751",
+            "title_en": "[Enhancement]: Gate automatic discovery and reading of local Claude IDE lock files behind explicit user opt-in in TUI",
+            "title_zh": "[TypeScript TUI 启动时自动发现并读取本机 Claude IDE 锁文件令牌](#f2-typescript-tui-启动时自动发现并读取本机-claude-i...",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:51:49Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/anomalyco/opencode/issues/67751",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2 at eeeeaa0d.",
+                "summary_zh": "基于 eeeeaa0d 提交覆盖 F2 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",
@@ -6040,7 +9699,24 @@
       "headline_en": "Local inference fetches models.dev & updates despite no-API-calls claim; desktop reads Muse CLI tokens; delete ignores key errors.",
       "headline_zh": "本地推理仍默认请求 models.dev 与更新检查，与无 API 调用声明冲突；桌面枚举供应商读取 Muse CLI 凭据；删自定义供应商吞掉密钥删除错误。",
       "companion_repos": [],
-      "upstream_issues": [],
+      "upstream_issues": [
+        {
+          "state": "open",
+          "url": "https://github.com/aaif-goose/goose/issues/13981",
+          "label": "Desktop provider inventory reads external Muse CLI credentials on startup before user selects Muse",
+          "ref": "#13981",
+          "origin": "audit_filed",
+          "status": "open"
+        },
+        {
+          "state": "open",
+          "url": "https://github.com/aaif-goose/goose/issues/13982",
+          "label": "remove_custom_provider discards delete_secret errors with `let _ =` and removes provider definition anyway",
+          "ref": "#13982",
+          "origin": "audit_filed",
+          "status": "open"
+        }
+      ],
       "tags": [
         "offline-claim-contradiction",
         "cross-tool-credential-read",
@@ -6082,14 +9758,14 @@
           "url": "https://github.com/aaif-goose/goose/releases/tag/v1.61.1"
         },
         "posture": {
-          "code": "no_issues",
-          "label_en": "No Public Issues",
-          "label_zh": "无公开提单",
+          "code": "triaged_open",
+          "label_en": "Triaged / Open",
+          "label_zh": "已分诊/跟进中",
           "max_silent_days": 0
         },
         "counts": {
-          "total": 0,
-          "audit_filed": 0,
+          "total": 2,
+          "audit_filed": 2,
           "pre_existing": 0,
           "upstream_proactive": 0,
           "verified_shipped": 0,
@@ -6100,7 +9776,7 @@
           "pr_open_maintainer": 0,
           "pr_open_external": 0,
           "triaged": 0,
-          "open": 0,
+          "open": 2,
           "wontfix": 0,
           "closed_unfixed": 0,
           "regressed": 0,
@@ -6108,7 +9784,114 @@
           "silent_30d_plus": 0,
           "maintainer_replied": 0
         },
-        "items": [],
+        "items": [
+          {
+            "id": "goose-13981",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-c546eaa1.md",
+            "finding_ids": [
+              "F2"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/aaif-goose/goose/issues/13981",
+            "ref": "#13981",
+            "title_en": "Desktop provider inventory reads external Muse CLI credentials on startup before user selects Muse",
+            "title_zh": "[桌面加载供应商列表时自动读取 Muse CLI 凭据，无需用户选择 Muse](#f2-桌面加载供应商列表时自动读取-muse-cli-凭据无需用户选择-muse)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:51:27Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/aaif-goose/goose/issues/13981",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F2 at c546eaa1.",
+                "summary_zh": "基于 c546eaa1 提交覆盖 F2 的上游 Issue。"
+              }
+            ]
+          },
+          {
+            "id": "goose-13982",
+            "origin": "audit_filed",
+            "snapshot": "2026-11-28-c546eaa1.md",
+            "finding_ids": [
+              "F3"
+            ],
+            "resolved_findings": [],
+            "url": "https://github.com/aaif-goose/goose/issues/13982",
+            "ref": "#13982",
+            "title_en": "remove_custom_provider discards delete_secret errors with `let _ =` and removes provider definition anyway",
+            "title_zh": "[删除自定义供应商时丢弃 delete_secret 错误，仍移除供应商定义并报成功](#f3-删除自定义供应商时丢弃-delete_secret-错误仍移除供应商定义并报成功)",
+            "latent_days": null,
+            "filed_at": "2026-12-02T10:51:32Z",
+            "status": "open",
+            "maintainer_response": {
+              "replied": false,
+              "first_reply_at": null,
+              "first_decision_at": null,
+              "actor": null,
+              "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+              "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+            },
+            "remediation": {
+              "pr_url": null,
+              "pr_author_type": null,
+              "fix_commit": null,
+              "merged_at": null,
+              "fix_release": null,
+              "verified_at": null,
+              "verified_snapshot": null,
+              "verification_summary_en": null,
+              "verification_summary_zh": null
+            },
+            "resolution_evidence_url": null,
+            "observed": {
+              "github_state": "open",
+              "state_reason": null,
+              "labels": [],
+              "closed_at": null,
+              "linked_prs": []
+            },
+            "events": [
+              {
+                "date": "2026-12-02",
+                "kind": "filed",
+                "url": "https://github.com/aaif-goose/goose/issues/13982",
+                "commit": null,
+                "summary_en": "Filed upstream bug issue covering F3 at c546eaa1.",
+                "summary_zh": "基于 c546eaa1 提交覆盖 F3 的上游 Issue。"
+              }
+            ]
+          }
+        ],
         "private_disclosures": [
           {
             "id": "cvd-1",

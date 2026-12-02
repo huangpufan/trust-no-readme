@@ -9,7 +9,114 @@
     "published_at": "2026-11-26T00:09:20Z",
     "url": "https://github.com/aaif-goose/goose/releases/tag/v1.61.1"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "goose-13981",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-c546eaa1.md",
+      "finding_ids": [
+        "F2"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/aaif-goose/goose/issues/13981",
+      "ref": "#13981",
+      "title_en": "Desktop provider inventory reads external Muse CLI credentials on startup before user selects Muse",
+      "title_zh": "[桌面加载供应商列表时自动读取 Muse CLI 凭据，无需用户选择 Muse](#f2-桌面加载供应商列表时自动读取-muse-cli-凭据无需用户选择-muse)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:51:27Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/aaif-goose/goose/issues/13981",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F2 at c546eaa1.",
+          "summary_zh": "基于 c546eaa1 提交覆盖 F2 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "goose-13982",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-c546eaa1.md",
+      "finding_ids": [
+        "F3"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/aaif-goose/goose/issues/13982",
+      "ref": "#13982",
+      "title_en": "remove_custom_provider discards delete_secret errors with `let _ =` and removes provider definition anyway",
+      "title_zh": "[删除自定义供应商时丢弃 delete_secret 错误，仍移除供应商定义并报成功](#f3-删除自定义供应商时丢弃-delete_secret-错误仍移除供应商定义并报成功)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:51:32Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/aaif-goose/goose/issues/13982",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F3 at c546eaa1.",
+          "summary_zh": "基于 c546eaa1 提交覆盖 F3 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

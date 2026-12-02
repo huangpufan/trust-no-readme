@@ -62,6 +62,112 @@
           "summary_zh": "上游已有 Issue 提出浏览器会话导入与账户选择说明冲突。"
         }
       ]
+    },
+    {
+      "id": "agent-reach-1043",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-8d9ecc1f.md",
+      "finding_ids": [
+        "F5"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/Panniantong/Agent-Reach/issues/1043",
+      "ref": "#1043",
+      "title_en": "README states files stay in one folder, while default setup/place_skill links into detected host agent directories",
+      "title_zh": "[常规 setup 在多个宿主 Agent 目录注册技能软链](#f5-常规-setup-在多个宿主-agent-目录注册技能软链)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:49:46Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/Panniantong/Agent-Reach/issues/1043",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F5 at 8d9ecc1f.",
+          "summary_zh": "基于 8d9ecc1f 提交覆盖 F5 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "agent-reach-1044",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-8d9ecc1f.md",
+      "finding_ids": [
+        "F10"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/Panniantong/Agent-Reach/issues/1044",
+      "ref": "#1044",
+      "title_en": "Release acceptance source_digest() hashes only *.py plus 2 files, skipping shipped .sh scripts and skill Markdown under agent_reach/",
+      "title_zh": "[发布验收摘要漏检随包交付的 shell 脚本与技能 Markdown](#f10-发布验收摘要漏检随包交付的-shell-脚本与技能-markdown)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:49:53Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/Panniantong/Agent-Reach/issues/1044",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F10 at 8d9ecc1f.",
+          "summary_zh": "基于 8d9ecc1f 提交覆盖 F10 的上游 Issue。"
+        }
+      ]
     }
   ],
   "private_disclosures": [

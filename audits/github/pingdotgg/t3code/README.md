@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 - **Latest Audited Revision:** `v0.1.13 (+837 commits)` (`be0e8a5f`) · **Audited:** 2026-11-29
 - **Current Rating:** `H1` (`h3_scope=none`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v0.1.13` (2026-11-26)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v0.1.13` (2026-11-26)
 - **Category:** `coding-agent` · **Tags:** `agent-permissions`, `account-sign-out`, `process-diagnostics`, `telemetry`
 - **Headline (EN):** New threads default to Full access, and mobile Codex sign-out drops the warning when remote revocation is unconfirmed.
 - **核心摘要 (ZH):** 新线程默认使用 Full access，移动端 Codex 退出时会遗漏远端撤销未获确认的提示。
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#47418](https://github.com/pingdotgg/t3code/issues/47418) | `audit_filed` | `F3` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#47419](https://github.com/pingdotgg/t3code/issues/47419) | `audit_filed` | `F4` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #47419 · `filed`: Filed upstream bug issue covering F4 at be0e8a5f. ([link](https://github.com/pingdotgg/t3code/issues/47419))
+- `2026-12-02` · #47418 · `filed`: Filed upstream bug issue covering F3 at be0e8a5f. ([link](https://github.com/pingdotgg/t3code/issues/47418))
 
 ## Audit Snapshots (Newest First)
 

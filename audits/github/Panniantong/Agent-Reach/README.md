@@ -16,6 +16,8 @@
 | Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
 |---|---|---|---|---|---|---|
 | [#1017](https://github.com/Panniantong/Agent-Reach/issues/1017) | `pre_existing` | `F1` | `open` | No maintainer reply (11d as of 2026-12-02) | None yet | Pre-existing open issue tracking conflicting browser-session reuse documentation; no maintainer reply observed yet. |
+| [#1043](https://github.com/Panniantong/Agent-Reach/issues/1043) | `audit_filed` | `F5` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#1044](https://github.com/Panniantong/Agent-Reach/issues/1044) | `audit_filed` | `F10` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
@@ -25,6 +27,8 @@
 
 ## Upstream Timeline
 
+- `2026-12-02` · #1044 · `filed`: Filed upstream bug issue covering F10 at 8d9ecc1f. ([link](https://github.com/Panniantong/Agent-Reach/issues/1044))
+- `2026-12-02` · #1043 · `filed`: Filed upstream bug issue covering F5 at 8d9ecc1f. ([link](https://github.com/Panniantong/Agent-Reach/issues/1043))
 - `2026-11-21` · #1017 · `filed`: Pre-existing upstream issue opened covering conflicting browser-session import and account-selection guidance. ([link](https://github.com/Panniantong/Agent-Reach/issues/1017))
 
 ## Audit Snapshots (Newest First)

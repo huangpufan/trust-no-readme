@@ -9,7 +9,115 @@
     "published_at": "2026-11-29T01:15:18Z",
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v2.9.2"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "dsh-our-free-model-1082",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-bfa963dc.md",
+      "finding_ids": [
+        "F2"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1082",
+      "ref": "#1082",
+      "title_en": "Extension uninstall(id) only deletes installDir(id), leaving config, secrets, and local storage on disk despite confirmation dialog",
+      "title_zh": "[正常卸载扩展后，配置、密钥与本地存储仍按原 ID 留盘](#f2-正常卸载扩展后配置密钥与本地存储仍按原-id-留盘)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:48:28Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1082",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F2 at bfa963dc.",
+          "summary_zh": "基于 bfa963dc 提交覆盖 F2 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "dsh-our-free-model-1083",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-bfa963dc.md",
+      "finding_ids": [
+        "F7",
+        "F8"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1083",
+      "ref": "#1083",
+      "title_en": "Self-managed update check runs on feedPollMinutes instead of updateCheckHours, and auto-checkin fails open to enabled on config read error",
+      "title_zh": "[签到配置读取失败时回退为启用状态](#f7-签到配置读取失败时回退为启用状态)；[自管理插件按公告轮询周期检查更新，与界面显示小时数不符](#f8-自管理插件按公告轮询周期...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:48:35Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1083",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F7, F8 at bfa963dc.",
+          "summary_zh": "基于 bfa963dc 提交覆盖 F7、F8 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

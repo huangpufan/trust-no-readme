@@ -62,6 +62,115 @@
           "summary_zh": "社区既有开放 Issue，请求将私有云同步改为按会话显式启用。"
         }
       ]
+    },
+    {
+      "id": "kilocode-16768",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-e7ab222e.md",
+      "finding_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/Kilo-Org/kilocode/issues/16768",
+      "ref": "#16768",
+      "title_en": "PRIVACY.md and JetBrains anonymous telemetry copy conflict with default CLI session ingest, Conda aauClientToken collection, and email...",
+      "title_zh": "[已登录 CLI 的会话云同步独立于公开分享](#f1-已登录-cli-的会话云同步独立于公开分享)；[CLI 遥测事件附带本地 Conda 安装标识（aauClientTo...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:49:08Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/Kilo-Org/kilocode/issues/16768",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1, F2, F3, F4 at e7ab222e.",
+          "summary_zh": "基于 e7ab222e 提交覆盖 F1、F2、F3、F4 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "kilocode-16769",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-e7ab222e.md",
+      "finding_ids": [
+        "F8"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/Kilo-Org/kilocode/issues/16769",
+      "ref": "#16769",
+      "title_en": "Standalone shell installer downloads and extracts release archives without verifying checksums",
+      "title_zh": "[独立 Shell 安装器接收发布归档时未校验内容摘要](#f8-独立-shell-安装器接收发布归档时未校验内容摘要)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:49:17Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/Kilo-Org/kilocode/issues/16769",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F8 at e7ab222e.",
+          "summary_zh": "基于 e7ab222e 提交覆盖 F8 的上游 Issue。"
+        }
+      ]
     }
   ],
   "private_disclosures": [

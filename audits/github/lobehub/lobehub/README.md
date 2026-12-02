@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/lobehub/lobehub](https://github.com/lobehub/lobehub)
 - **Latest Audited Revision:** `v2.3.6 (+175 commits)` (`b0cd437c`) · **Audited:** 2026-11-28
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v2.3.6` (2026-11-24)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v2.3.6` (2026-11-24)
 - **Category:** `ai-webui` · **Tags:** `unpinned-helper-download`, `soft-delete-doc-mismatch`, `license-metadata-conflict`, `plaintext-agent-credentials`, `exposed-redis-port`, `mutable-setup-fetch`
 - **Headline (EN):** Desktop downloads and runs helper without digest check; topic docs claim permanent delete vs. trash; root package.json says MIT vs. LICENSE
 - **核心摘要 (ZH):** 桌面端无摘要校验下载运行辅助程序，话题指南称永久删除实为回收站软删，根 package.json 标 MIT 与 LICENSE 冲突
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#24276](https://github.com/lobehub/lobehub/issues/24276) | `audit_filed` | `F3` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#24277](https://github.com/lobehub/lobehub/issues/24277) | `audit_filed` | `F4` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #24277 · `filed`: Filed upstream bug issue covering F4 at b0cd437c. ([link](https://github.com/lobehub/lobehub/issues/24277))
+- `2026-12-02` · #24276 · `filed`: Filed upstream bug issue covering F3 at b0cd437c. ([link](https://github.com/lobehub/lobehub/issues/24276))
 
 ## Audit Snapshots (Newest First)
 

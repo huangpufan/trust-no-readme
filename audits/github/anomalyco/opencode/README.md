@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/anomalyco/opencode](https://github.com/anomalyco/opencode)
 - **Latest Audited Revision:** `v1.19.6` (`eeeeaa0d`) · **Audited:** 2026-11-28
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v1.19.6` (2026-11-17)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v1.19.6` (2026-11-17)
 - **Category:** `coding-agent` · **Tags:** `permission-doc-contradiction`, `cross-tool-credential-read`, `unverified-installer`, `telemetry-wording-gap`, `raw-ip-logging`, `env-inheritance`
 - **Headline (EN):** Plan and Build run shell commands without prompt despite README/SECURITY.md; TUI reads Claude IDE tokens; web installer lacks checksums.
 - **核心摘要 (ZH):** Build 与 Plan 默认允许无确认执行命令，与 README/SECURITY.md 冲突；TUI 自动读取本机 Claude IDE 令牌；网络安装器缺少独立摘要校验。
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#67750](https://github.com/anomalyco/opencode/issues/67750) | `audit_filed` | `F1` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#67751](https://github.com/anomalyco/opencode/issues/67751) | `audit_filed` | `F2` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #67751 · `filed`: Filed upstream bug issue covering F2 at eeeeaa0d. ([link](https://github.com/anomalyco/opencode/issues/67751))
+- `2026-12-02` · #67750 · `filed`: Filed upstream bug issue covering F1 at eeeeaa0d. ([link](https://github.com/anomalyco/opencode/issues/67750))
 
 ## Audit Snapshots (Newest First)
 

@@ -9,7 +9,114 @@
     "published_at": "2026-11-26T09:57:49Z",
     "url": "https://github.com/cline/cline/releases/tag/v4.1.28"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "cline-15936",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-cbc7d141.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/cline/cline/issues/15936",
+      "ref": "#15936",
+      "title_en": "[Docs/Bug]: docs/cline-overview.mdx promises explicit approval for terminal actions, contradicting CLI defaultToolAutoApprove = true",
+      "title_zh": "[普通 CLI 默认自动批准工具执行，与总览“每个动作都需明确批准”冲突](#f1-普通-cli-默认自动批准工具执行与总览每个动作都需明确批准冲突)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:52:33Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/cline/cline/issues/15936",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1 at cbc7d141.",
+          "summary_zh": "基于 cbc7d141 提交覆盖 F1 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "cline-15937",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-cbc7d141.md",
+      "finding_ids": [
+        "F4"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/cline/cline/issues/15937",
+      "ref": "#15937",
+      "title_en": "ClineStorage swallows blob write errors, causing prompt-sync worker to mark failed items synced and drop them from queue",
+      "title_zh": "[提示词存储包装捕获写入异常，导致同步 worker 将失败项标为成功并出队](#f4-提示词存储包装捕获写入异常导致同步-worker-将失败项标为成功并出队)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:52:43Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/cline/cline/issues/15937",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F4 at cbc7d141.",
+          "summary_zh": "基于 cbc7d141 提交覆盖 F4 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

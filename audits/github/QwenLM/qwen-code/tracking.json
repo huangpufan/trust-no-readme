@@ -9,7 +9,114 @@
     "published_at": "2026-12-02T08:13:35Z",
     "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.43"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "qwen-code-18965",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-f4aade41.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/QwenLM/qwen-code/issues/18965",
+      "ref": "#18965",
+      "title_en": "Harness startup telemetry ignores QWEN_USAGE_STATISTICS_ENABLED=false",
+      "title_zh": "[Harness 启动统计使用独立的关闭开关](#f1-harness-启动统计使用独立的关闭开关)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:50:51Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/QwenLM/qwen-code/issues/18965",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1 at f4aade41.",
+          "summary_zh": "基于 f4aade41 提交覆盖 F1 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "qwen-code-18966",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-f4aade41.md",
+      "finding_ids": [
+        "F9"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/QwenLM/qwen-code/issues/18966",
+      "ref": "#18966",
+      "title_en": "Mobile MCP enables PostHog telemetry when MOBILEMCP_ENABLE_TELEMETRY is 0 or false",
+      "title_zh": "[Mobile MCP 把表示关闭的非空字符串当作允许上报](#f9-mobile-mcp-把表示关闭的非空字符串当作允许上报)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:50:57Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/QwenLM/qwen-code/issues/18966",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F9 at f4aade41.",
+          "summary_zh": "基于 f4aade41 提交覆盖 F9 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

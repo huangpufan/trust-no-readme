@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
 - **Latest Audited Revision:** `v2.9.2 (+4 commits)` (`bfa963dc`) · **Audited:** 2026-11-29
 - **Current Rating:** `H3` (`h3_scope=primary`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v2.9.2` (2026-11-29)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v2.9.2` (2026-11-29)
 - **Category:** `model-proxy` · **Tags:** `incomplete-uninstall`, `update-interval-mismatch`, `checkin-fail-open`, `partial-removal-success`, `env-inheritance`, `unresolved-wasm-license`
 - **Headline (EN):** Extension uninstall retains config/secrets/storage despite confirm modal, update check uses feed poll interval, auto-checkin fails open
 - **核心摘要 (ZH):** 扩展正常卸载后配置密钥与存储仍按原 ID 留盘，更新检查沿用公告周期，签到读取失败回退开启
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#1082](https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1082) | `audit_filed` | `F2` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#1083](https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1083) | `audit_filed` | `F7`, `F8` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #1083 · `filed`: Filed upstream bug issue covering F7, F8 at bfa963dc. ([link](https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1083))
+- `2026-12-02` · #1082 · `filed`: Filed upstream bug issue covering F2 at bfa963dc. ([link](https://github.com/Ebony-Vinyl/dsh-our-free-model/issues/1082))
 
 ## Audit Snapshots (Newest First)
 

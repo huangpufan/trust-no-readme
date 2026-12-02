@@ -16,6 +16,8 @@
 | Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
 |---|---|---|---|---|---|---|
 | [#2437](https://github.com/unclecode/crawl4ai/issues/2437) | `pre_existing` | `F5` | `open` | No maintainer reply (41d as of 2026-12-02) | None yet | Pre-existing community discussion tracking the default ignore_https_errors=True behavior. |
+| [#2665](https://github.com/unclecode/crawl4ai/issues/2665) | `audit_filed` | `F1`, `F3` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#2666](https://github.com/unclecode/crawl4ai/issues/2666) | `audit_filed` | `F12` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
@@ -25,6 +27,8 @@
 
 ## Upstream Timeline
 
+- `2026-12-02` · #2666 · `filed`: Filed upstream bug issue covering F12 at 4e4bab5d. ([link](https://github.com/unclecode/crawl4ai/issues/2666))
+- `2026-12-02` · #2665 · `filed`: Filed upstream bug issue covering F1, F3 at 4e4bab5d. ([link](https://github.com/unclecode/crawl4ai/issues/2665))
 - `2026-10-22` · #2437 · `filed`: Pre-existing upstream discussion opened on migrating ignore_https_errors default to False. ([link](https://github.com/unclecode/crawl4ai/issues/2437))
 
 ## Audit Snapshots (Newest First)

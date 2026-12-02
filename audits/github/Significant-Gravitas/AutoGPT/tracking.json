@@ -9,7 +9,115 @@
     "published_at": "2026-11-26T09:11:17Z",
     "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.1"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "autogpt-17692",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-0a0e0111.md",
+      "finding_ids": [
+        "F1"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/issues/17692",
+      "ref": "#17692",
+      "title_en": "Account deletion confirmation UI promises 14-day erasure unconditionally while account_erasure_sweep_enabled defaults to False in...",
+      "title_zh": "[界面承诺 14 天后擦除账户，自托管擦除任务默认关闭](#f1-界面承诺-14-天后擦除账户自托管擦除任务默认关闭)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:51:04Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT/issues/17692",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1 at 0a0e0111.",
+          "summary_zh": "基于 0a0e0111 提交覆盖 F1 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "autogpt-17693",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-0a0e0111.md",
+      "finding_ids": [
+        "F2",
+        "F3"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/issues/17693",
+      "ref": "#17693",
+      "title_en": "Official installer wrapper and preview seed CI workflow execute fetched bootstrap scripts without checksum verification",
+      "title_zh": "[官方安装包装脚本未独立校验即执行下载的引导程序](#f2-官方安装包装脚本未独立校验即执行下载的引导程序)；[预览种子 CI 工作流执行未固定的远端 Poetry 引导程序...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:51:15Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT/issues/17693",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F2, F3 at 0a0e0111.",
+          "summary_zh": "基于 0a0e0111 提交覆盖 F2、F3 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

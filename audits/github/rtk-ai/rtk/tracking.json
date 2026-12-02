@@ -67,6 +67,112 @@
           "summary_zh": "上游已有 Issue 指出 telemetry forget 忽略自定义跟踪库路径。"
         }
       ]
+    },
+    {
+      "id": "rtk-5406",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-895e1e1e.md",
+      "finding_ids": [
+        "F6"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/rtk-ai/rtk/issues/5406",
+      "ref": "#5406",
+      "title_en": "discover/learn default 'current project only' scope uses substring match and reads sibling project sessions",
+      "title_zh": "[discover 与 learn 默认当前项目范围采用子串匹配导致跨项目读取](#f6-discover-与-learn-默认当前项目范围采用子串匹配导致跨项目读取)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:56:51Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/rtk-ai/rtk/issues/5406",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F6 at 895e1e1e.",
+          "summary_zh": "基于 895e1e1e 提交覆盖 F6 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "rtk-5407",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-895e1e1e.md",
+      "finding_ids": [
+        "F7"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/rtk-ai/rtk/issues/5407",
+      "ref": "#5407",
+      "title_en": "Global Claude init writes instructions non-atomically and migrates legacy settings.json before confirmation prompt",
+      "title_zh": "[全局 Claude 初始化直接写指令文件且旧设置迁移早于确认提示](#f7-全局-claude-初始化直接写指令文件且旧设置迁移早于确认提示)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:56:58Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/rtk-ai/rtk/issues/5407",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F7 at 895e1e1e.",
+          "summary_zh": "基于 895e1e1e 提交覆盖 F7 的上游 Issue。"
+        }
+      ]
     }
   ],
   "private_disclosures": [

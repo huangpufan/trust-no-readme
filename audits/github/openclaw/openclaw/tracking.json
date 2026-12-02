@@ -9,7 +9,114 @@
     "published_at": "2026-12-02T05:55:13Z",
     "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "openclaw-210708",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-918efa7f.md",
+      "finding_ids": [
+        "F4"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/openclaw/openclaw/issues/210708",
+      "ref": "#210708",
+      "title_en": "Agent deletion confirmation dialog states workspace moves to Trash even when shared workspaces are retained",
+      "title_zh": "[删除 Agent 确认文字遗漏共享工作区保留](#f4-删除-agent-确认文字遗漏共享工作区保留)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:56:25Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/openclaw/openclaw/issues/210708",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F4 at 918efa7f.",
+          "summary_zh": "基于 918efa7f 提交覆盖 F4 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "openclaw-210709",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-918efa7f.md",
+      "finding_ids": [
+        "F6"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/openclaw/openclaw/issues/210709",
+      "ref": "#210709",
+      "title_en": "Codex stdio auth cache key fallback resolves CODEX_HOME from parent process.env instead of child env",
+      "title_zh": "[Codex 缓存回退读取父进程 CODEX_HOME 原生凭据文件](#f6-codex-缓存回退读取父进程-codex_home-原生凭据文件)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:56:31Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/openclaw/openclaw/issues/210709",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F6 at 918efa7f.",
+          "summary_zh": "基于 918efa7f 提交覆盖 F6 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

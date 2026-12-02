@@ -16,6 +16,9 @@
 | Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
 |---|---|---|---|---|---|---|
 | [#7834](https://github.com/janhq/jan/issues/7834) | `pre_existing` | `F1` | `open` | No maintainer reply (250d as of 2026-12-02) | None yet | Pre-existing open community issue related to F1 automatic startup model downloads; awaiting maintainer resolution. |
+| [#9748](https://github.com/janhq/jan/issues/9748) | `audit_filed` | `F2` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#9749](https://github.com/janhq/jan/issues/9749) | `audit_filed` | `F1`, `F3` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#9750](https://github.com/janhq/jan/issues/9750) | `audit_filed` | `F11` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
@@ -25,6 +28,9 @@
 
 ## Upstream Timeline
 
+- `2026-12-02` · #9750 · `filed`: Filed upstream bug issue covering F11 at 49a84bde. ([link](https://github.com/janhq/jan/issues/9750))
+- `2026-12-02` · #9749 · `filed`: Filed upstream bug issue covering F1, F3 at 49a84bde. ([link](https://github.com/janhq/jan/issues/9749))
+- `2026-12-02` · #9748 · `filed`: Filed upstream bug issue covering F2 at 49a84bde. ([link](https://github.com/janhq/jan/issues/9748))
 - `2026-03-27` · #7834 · `filed`: Pre-existing community issue reporting automatic model downloads on startup without user opt-out. ([link](https://github.com/janhq/jan/issues/7834))
 
 ## Audit Snapshots (Newest First)

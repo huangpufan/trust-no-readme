@@ -8,7 +8,114 @@
     "published_at": "2026-11-22T01:25:35Z",
     "url": "https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "headroom-5128",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-403e2d4f.md",
+      "finding_ids": [
+        "F2"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/headroomlabs-ai/headroom/issues/5128",
+      "ref": "#5128",
+      "title_en": "[BUG] Docker launchers omit the host DO_NOT_TRACK setting when starting the proxy",
+      "title_zh": "Docker 启动器遗漏宿主的遥测退出设置",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:54:26Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/headroomlabs-ai/headroom/issues/5128",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F2 at 403e2d4f.",
+          "summary_zh": "基于 403e2d4f 提交覆盖 F2 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "headroom-5129",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-403e2d4f.md",
+      "finding_ids": [
+        "F9"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/headroomlabs-ai/headroom/issues/5129",
+      "ref": "#5129",
+      "title_en": "[BUG] Persistent Docker removal and Antigravity MCP unregistration report success after cleanup errors",
+      "title_zh": "Docker 移除与 Antigravity 注销可能在清理不完整时报告成功",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:54:39Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/headroomlabs-ai/headroom/issues/5129",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F9 at 403e2d4f.",
+          "summary_zh": "基于 403e2d4f 提交覆盖 F9 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",

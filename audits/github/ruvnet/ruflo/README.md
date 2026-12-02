@@ -5,17 +5,29 @@
 - **Upstream:** [https://github.com/ruvnet/ruflo](https://github.com/ruvnet/ruflo)
 - **Latest Audited Revision:** `v3.80.12 (+1 commit)` (`2d4180f6`) · **Audited:** 2026-11-29
 - **Current Rating:** `H2` (`h3_scope=none`) / `R3` · **Evidence:** `E3` · **Verdict:** **`Isolate`**
-- **Upstream Response Posture:** **No Public Issues** (无公开提单) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v3.82.0` (2026-12-01)
+- **Upstream Response Posture:** **Triaged / Open** (已分诊/跟进中) · **Last Checked:** `2026-12-02` · **Latest Upstream Release:** `v3.82.0` (2026-12-01)
 - **Category:** `ai-workflow` · **Tags:** `cli-version-resolution`, `backend-environment`, `funnel-opt-out`, `deletion-reporting`, `verification-status`
 - **Headline (EN):** Core can run a floating CLI, Bridge children inherit provider keys, and Funnel can confirm an opt-out after a storage failure.
 - **核心摘要 (ZH):** Core 可运行未固定版本的 CLI，Bridge 子进程继承提供方密钥，Funnel 可在写盘失败后确认已关闭。
 - **Machine-Readable Tracking Ledger:** [tracking.json](./tracking.json)
+
+## Upstream Remediation & Issue Tracking
+
+| Issue | Origin | Findings | Status | Response / Turnaround | Fix Commit & Release | Notes |
+|---|---|---|---|---|---|---|
+| [#5231](https://github.com/ruvnet/ruflo/issues/5231) | `audit_filed` | `F4` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#5232](https://github.com/ruvnet/ruflo/issues/5232) | `audit_filed` | `F8` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
 | ID | Reported | Window | Status | Summary |
 |---|---|---|---|---|
 | `cvd-1` | `2026-12-02` | 90d | `embargoed` | 1 withheld security finding under 90-day coordinated private disclosure (details omitted). |
+
+## Upstream Timeline
+
+- `2026-12-02` · #5232 · `filed`: Filed upstream bug issue covering F8 at 2d4180f6. ([link](https://github.com/ruvnet/ruflo/issues/5232))
+- `2026-12-02` · #5231 · `filed`: Filed upstream bug issue covering F4 at 2d4180f6. ([link](https://github.com/ruvnet/ruflo/issues/5231))
 
 ## Audit Snapshots (Newest First)
 

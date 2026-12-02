@@ -17,6 +17,8 @@
 |---|---|---|---|---|---|---|
 | [#27277](https://github.com/openai/codex/issues/27277) | `pre_existing` | `F4` | `open` | No maintainer reply (175d as of 2026-12-02) | None yet | One public comment. GitHub lists its author's association as NONE. No maintainer reply observed. |
 | [#35967](https://github.com/openai/codex/issues/35967) | `pre_existing` | `F2` | `open` | No maintainer reply (126d as of 2026-12-02) | None yet | One public comment. GitHub lists its author's association as NONE. No maintainer reply observed. |
+| [#65224](https://github.com/openai/codex/issues/65224) | `audit_filed` | `F2` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
+| [#65225](https://github.com/openai/codex/issues/65225) | `audit_filed` | `F7` | `open` | No maintainer reply (0d as of 2026-12-02) | None yet | Filed upstream engineering bug issue; awaiting maintainer response. |
 
 ## Private Coordinated Disclosures
 
@@ -26,6 +28,8 @@
 
 ## Upstream Timeline
 
+- `2026-12-02` · #65225 · `filed`: Filed upstream bug issue covering F7 at 065e18b0. ([link](https://github.com/openai/codex/issues/65225))
+- `2026-12-02` · #65224 · `filed`: Filed upstream bug issue covering F2 at 065e18b0. ([link](https://github.com/openai/codex/issues/65224))
 - `2026-07-29` · #35967 · `filed`: Local development builds ignore explicit keyring storage for CLI and MCP credentials. ([link](https://github.com/openai/codex/issues/35967))
 - `2026-06-10` · #27277 · `filed`: Python SDK accepts command and file approvals by default in the low-level client. ([link](https://github.com/openai/codex/issues/27277))
 

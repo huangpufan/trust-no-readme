@@ -103,6 +103,112 @@
           "summary_zh": "本地开发构建忽略 CLI 和 MCP 的显式密钥环存储设置。"
         }
       ]
+    },
+    {
+      "id": "codex-65224",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-065e18b0.md",
+      "finding_ids": [
+        "F2"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/openai/codex/issues/65224",
+      "ref": "#65224",
+      "title_en": "Workspace builds resolve explicit keyring storage to file for CLI and MCP credentials",
+      "title_zh": "[开发构建把显式指定的密钥环改为文件存储](#f2-开发构建把显式指定的密钥环改为文件存储)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:56:13Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/openai/codex/issues/65224",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F2 at 065e18b0.",
+          "summary_zh": "基于 065e18b0 提交覆盖 F2 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "codex-65225",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-065e18b0.md",
+      "finding_ids": [
+        "F7"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/openai/codex/issues/65225",
+      "ref": "#65225",
+      "title_en": "A non-loopback MCP OAuth redirect changes the local bind address despite the schema's loopback guarantee",
+      "title_zh": "[自定义 OAuth 重定向地址可扩大回调监听范围](#f7-自定义-oauth-重定向地址可扩大回调监听范围)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:56:19Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/openai/codex/issues/65225",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F7 at 065e18b0.",
+          "summary_zh": "基于 065e18b0 提交覆盖 F7 的上游 Issue。"
+        }
+      ]
     }
   ],
   "private_disclosures": [

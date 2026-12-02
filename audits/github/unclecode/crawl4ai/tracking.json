@@ -64,6 +64,113 @@
           "summary_zh": "社区成员提交将 ignore_https_errors 默认值迁至 False 的讨论。"
         }
       ]
+    },
+    {
+      "id": "crawl4ai-2665",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-4e4bab5d.md",
+      "finding_ids": [
+        "F1",
+        "F3"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/unclecode/crawl4ai/issues/2665",
+      "ref": "#2665",
+      "title_en": "MIGRATION.md claims Docker UIs are auth-gated while AuthGateMiddleware exposes _UI_PREFIXES, and cloud-strip.js reads...",
+      "title_zh": "[Docker 静态界面在登录前可达，与 MIGRATION.md 认证说明相反](#f1-docker-静态界面在登录前可达与-migrationmd-认证说明相反)；[文...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:57:42Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/unclecode/crawl4ai/issues/2665",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F1, F3 at 4e4bab5d.",
+          "summary_zh": "基于 4e4bab5d 提交覆盖 F1、F3 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "crawl4ai-2666",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-28-4e4bab5d.md",
+      "finding_ids": [
+        "F12"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/unclecode/crawl4ai/issues/2666",
+      "ref": "#2666",
+      "title_en": "Cloud profile upload shrinks the user's original local browser profile in place and continues uploading on shrink error",
+      "title_zh": "[Cloud 上传前原地裁剪本机浏览器配置，且裁剪失败仍继续打包上传](#f12-cloud-上传前原地裁剪本机浏览器配置且裁剪失败仍继续打包上传)",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:57:50Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/unclecode/crawl4ai/issues/2666",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F12 at 4e4bab5d.",
+          "summary_zh": "基于 4e4bab5d 提交覆盖 F12 的上游 Issue。"
+        }
+      ]
     }
   ],
   "private_disclosures": [

@@ -9,7 +9,115 @@
     "published_at": "2026-11-30T14:15:05Z",
     "url": "https://github.com/code-yeongyu/oh-my-openagent/releases/tag/v5.1.90"
   },
-  "items": [],
+  "items": [
+    {
+      "id": "oh-my-openagent-16147",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-dbacbfc1.md",
+      "finding_ids": [
+        "F7"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/code-yeongyu/oh-my-openagent/issues/16147",
+      "ref": "#16147",
+      "title_en": "curated-readonly-bash allows curl -L / --location redirects, contradicting docs/reference/omo-json.md",
+      "title_zh": "[内置只读研究 bash 工具允许 -L / --location HTTP 重定向，与文档明确排除冲突](#f7-内置只读研究-bash-工具允许--l----locati...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:52:50Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/code-yeongyu/oh-my-openagent/issues/16147",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F7 at dbacbfc1.",
+          "summary_zh": "基于 dbacbfc1 提交覆盖 F7 的上游 Issue。"
+        }
+      ]
+    },
+    {
+      "id": "oh-my-openagent-16148",
+      "origin": "audit_filed",
+      "snapshot": "2026-11-29-dbacbfc1.md",
+      "finding_ids": [
+        "F2",
+        "F3"
+      ],
+      "resolved_findings": [],
+      "url": "https://github.com/code-yeongyu/oh-my-openagent/issues/16148",
+      "ref": "#16148",
+      "title_en": "Codex local installer rewrites approval_policy/sandbox_mode without restoring on uninstall, and auto-update runs @latest --codex-autonomous",
+      "title_zh": "[Codex 本地安装改写用户级 config.toml 为 approval_policy = \"never\" 与 danger-full-access 且卸载保留](#f...",
+      "latent_days": null,
+      "filed_at": "2026-12-02T10:52:58Z",
+      "status": "open",
+      "maintainer_response": {
+        "replied": false,
+        "first_reply_at": null,
+        "first_decision_at": null,
+        "actor": null,
+        "summary_en": "Filed upstream engineering bug issue; awaiting maintainer response.",
+        "summary_zh": "已提交上游工程缺陷 Issue，等待维护者回应。"
+      },
+      "remediation": {
+        "pr_url": null,
+        "pr_author_type": null,
+        "fix_commit": null,
+        "merged_at": null,
+        "fix_release": null,
+        "verified_at": null,
+        "verified_snapshot": null,
+        "verification_summary_en": null,
+        "verification_summary_zh": null
+      },
+      "resolution_evidence_url": null,
+      "observed": {
+        "github_state": "open",
+        "state_reason": null,
+        "labels": [],
+        "closed_at": null,
+        "linked_prs": []
+      },
+      "events": [
+        {
+          "date": "2026-12-02",
+          "kind": "filed",
+          "url": "https://github.com/code-yeongyu/oh-my-openagent/issues/16148",
+          "commit": null,
+          "summary_en": "Filed upstream bug issue covering F2, F3 at dbacbfc1.",
+          "summary_zh": "基于 dbacbfc1 提交覆盖 F2、F3 的上游 Issue。"
+        }
+      ]
+    }
+  ],
   "private_disclosures": [
     {
       "id": "cvd-1",
