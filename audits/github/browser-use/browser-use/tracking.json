@@ -3,7 +3,7 @@
   "repo": "browser-use/browser-use",
   "forge": "github",
   "official_bots": [],
-  "last_checked_at": "2026-11-27",
+  "last_checked_at": "2026-11-29",
   "latest_upstream_release": {
     "tag": "1.0.9",
     "published_at": "2026-11-26T22:45:43Z",
@@ -31,8 +31,8 @@
         "first_reply_at": null,
         "first_decision_at": null,
         "actor": null,
-        "summary_en": "External contributor opened partial PR #6545 (CLI person-profile only); release 1.0.9 shipped without addressing #6541 and maintainers have not replied yet.",
-        "summary_zh": "外部社区贡献者已提部分修复 PR #6545（仅处理人物画像字段）；1.0.9 发版未包含修复，维护者尚未回复。"
+        "summary_en": "External contributors opened two partial PRs (#6545 on 2026-11-26 and #6557 on 2026-11-28, both targeting CLI $process_person_profile only); release 1.0.9 shipped without addressing #6541 and maintainers have not replied.",
+        "summary_zh": "外部社区贡献者已提两个部分修复 PR（#6545 与 2026-11-28 新开的 #6557，均仅处理 CLI 人物画像字段）；1.0.9 发版未包含修复，维护者尚未回复。"
       },
       "remediation": {
         "pr_url": "https://github.com/browser-use/browser-use/pull/6545",
@@ -59,6 +59,14 @@
             "merged": false,
             "merge_commit_sha": null,
             "author_association": "NONE"
+          },
+          {
+            "number": 6557,
+            "url": "https://github.com/browser-use/browser-use/pull/6557",
+            "state": "open",
+            "merged": false,
+            "merge_commit_sha": null,
+            "author_association": "NONE"
           }
         ]
       },
@@ -78,6 +86,14 @@
           "commit": null,
           "summary_en": "Community contributor opened PR #6545 targeting CLI person-profile forwarding; awaiting maintainer review.",
           "summary_zh": "社区贡献者提交 PR #6545 处理 CLI 人物画像透传，待维护者审核。"
+        },
+        {
+          "date": "2026-11-28",
+          "kind": "pr_opened",
+          "url": "https://github.com/browser-use/browser-use/pull/6557",
+          "commit": null,
+          "summary_en": "Second community contributor opened partial PR #6557 stripping $process_person_profile in scrub_cli_event; awaiting maintainer review.",
+          "summary_zh": "另一社区贡献者提交部分修复 PR #6557，在 scrub_cli_event 中剔除 $process_person_profile，待维护者审核。"
         }
       ]
     },
@@ -101,8 +117,8 @@
         "first_reply_at": null,
         "first_decision_at": null,
         "actor": null,
-        "summary_en": "External contributor opened PR #6549; release 1.0.9 shipped without addressing #6542 and maintainers have not replied yet.",
-        "summary_zh": "外部社区贡献者已提 PR #6549；1.0.9 发版未包含修复，维护者尚未回复。"
+        "summary_en": "External contributor opened PR #6549 (community reviewer noted _send() edge cases on 2026-11-27, CLA unsigned); release 1.0.9 shipped without addressing #6542 and maintainers have not replied.",
+        "summary_zh": "外部社区贡献者已提 PR #6549（2026-11-27 有社区评审指出 _send() 边界问题，CLA 未签）；1.0.9 发版未包含修复，维护者尚未回复。"
       },
       "remediation": {
         "pr_url": "https://github.com/browser-use/browser-use/pull/6549",
@@ -171,8 +187,8 @@
         "first_reply_at": null,
         "first_decision_at": null,
         "actor": null,
-        "summary_en": "Pre-existing community issue open since 2026-11-18 with external PR #6470 unmerged; no maintainer response recorded.",
-        "summary_zh": "2026-11-18 起的已有社区 Issue，外部 PR #6470 未合入，尚无维护者回应。"
+        "summary_en": "Pre-existing community issue open since 2026-11-18; contributor updated PR #6470 on 2026-11-27 with standalone feedback disclosures across skills and READMEs, still unmerged with no maintainer response.",
+        "summary_zh": "2026-11-18 起的已有社区 Issue；贡献者于 2026-11-27 更新 PR #6470 补充 Skill 与 README 披露，仍未合入且无维护者回应。"
       },
       "remediation": {
         "pr_url": "https://github.com/browser-use/browser-use/pull/6470",

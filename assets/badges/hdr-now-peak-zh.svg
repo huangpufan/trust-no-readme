@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="14" viewBox="0 0 140 14" role="img" aria-label="当前 vs 峰值">
+  <text x="14.5" y="10.5" text-anchor="middle" fill="#737c86" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="0.4">当前</text>
+  <line x1="34" y1="7.5" x2="105" y2="7.5" stroke="rgba(139,148,158,0.30)" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="125.5" y="10.5" text-anchor="middle" fill="#737c86" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="0.4">峰值</text>
+</svg>

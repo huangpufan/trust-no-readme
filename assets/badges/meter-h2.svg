@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="20" viewBox="0 0 74 20" role="img" aria-label="H2">
+  <rect x="0.5" y="0.5" width="73" height="19" rx="4" fill="rgba(139,148,158,0.08)" stroke="rgba(210,153,34,0.54)"/>
+  <text x="7.5" y="14" fill="#d29922" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="11" font-weight="700">H2</text>
+  <rect x="31" y="5" width="7.5" height="10" rx="2" fill="#d29922"/>
+  <rect x="41" y="5" width="7.5" height="10" rx="2" fill="#d29922"/>
+  <rect x="51" y="5" width="7.5" height="10" rx="2" fill="rgba(139,148,158,0.24)"/>
+  <rect x="61" y="5" width="7.5" height="10" rx="2" fill="rgba(139,148,158,0.24)"/>
+</svg>

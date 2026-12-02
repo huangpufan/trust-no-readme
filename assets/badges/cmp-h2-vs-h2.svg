@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="20" viewBox="0 0 140 20" role="img" aria-label="H current H2, equals peak H2">
+  <rect x="0.5" y="1" width="28" height="18" rx="4" fill="rgba(210,153,34,0.15)" stroke="rgba(210,153,34,0.54)"/>
+  <text x="14.5" y="13.8" text-anchor="middle" fill="#d29922" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="11" font-weight="700">H2</text>
+  <rect x="35" y="5.5" width="9" height="9" rx="2" fill="#d29922"/>
+  <rect x="47" y="5.5" width="9" height="9" rx="2" fill="#d29922"/>
+  <rect x="59" y="5.5" width="9" height="9" rx="2" fill="rgba(139,148,158,0.24)"/>
+  <rect x="71" y="5.5" width="9" height="9" rx="2" fill="rgba(139,148,158,0.24)"/>
+  <text x="96.5" y="13.8" text-anchor="middle" fill="#737c86" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700">=</text>
+  <rect x="111.5" y="1" width="28" height="18" rx="4" fill="transparent" stroke="rgba(210,153,34,0.54)"/>
+  <text x="125.5" y="13.8" text-anchor="middle" fill="#d29922" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="11" font-weight="700">H2</text>
+</svg>

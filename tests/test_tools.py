@@ -1362,15 +1362,29 @@ class TestTrustNoReadmeTools(unittest.TestCase):
             self.assertFalse(payload["ok"])
 
     def test_severity_svg_badges_and_five_column_layout(self) -> None:
-        self.assertEqual(
-            build_index.rating_card_filename("H4", "R3", "Isolate", "E3+D"),
-            "card-h4-r3-isolate-e3d-atpeak.svg",
-        )
-        self.assertEqual(
-            build_index.format_rating_card("H4", "R3", "Isolate", "E3+D"),
-            '<img src="./assets/badges/card-h4-r3-isolate-e3d-atpeak.svg" alt="Current Isolate (H4 / R3, E3+D); Peak H4/R3 (at peak)" width="192" height="82">',
-        )
-        self.assertNotIn("|", build_index.format_rating_card("H4", "R3", "Isolate", "E3+D"))
+        self.assertEqual(build_index.verdict_badge_filename("Isolate"), "verdict-isolate.svg")
+        self.assertEqual(build_index.axis_compare_filename("H", 0, 4), "cmp-h0-vs-h4.svg")
+        self.assertEqual(build_index.axis_compare_filename("R", 3, 3), "cmp-r3-vs-r3.svg")
+        self.assertEqual(build_index.point_meter_filename("H", 4), "meter-h4.svg")
+
+        at_peak_cell = build_index.format_current_vs_peak_cell("H4", "R3", "Isolate", "E3+D", lang="en")
+        self.assertIn('src="./assets/badges/verdict-isolate.svg"', at_peak_cell)
+        self.assertIn('src="./assets/badges/hdr-now-peak-en.svg"', at_peak_cell)
+        self.assertIn('src="./assets/badges/cmp-h4-vs-h4.svg"', at_peak_cell)
+        self.assertIn('src="./assets/badges/cmp-r3-vs-r3.svg"', at_peak_cell)
+        self.assertIn("<sub>Still at peak</sub>", at_peak_cell)
+        self.assertNotIn("|", at_peak_cell)
+
+        clean_cell_zh = build_index.format_current_vs_peak_cell("H0", "R0", "Adopt", "E3+D", lang="zh")
+        self.assertIn('src="./assets/badges/hdr-now-peak-zh.svg"', clean_cell_zh)
+        self.assertIn("<sub>无异常记录</sub>", clean_cell_zh)
+        self.assertNotIn("|", clean_cell_zh)
+
+        snap_cell = build_index.format_snapshot_rating_cell("H4", "R3", "Isolate", "E3+D")
+        self.assertIn('src="../../../../assets/badges/meter-h4.svg"', snap_cell)
+        self.assertIn('src="../../../../assets/badges/meter-r3.svg"', snap_cell)
+        self.assertNotIn("Peak", snap_cell)
+        self.assertNotIn("|", snap_cell)
 
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
@@ -1406,39 +1420,61 @@ class TestTrustNoReadmeTools(unittest.TestCase):
             self.assertEqual(proj["risk"], "R1")
             self.assertEqual(proj["verdict"], "Adopt")
 
-            # Stale SVG was pruned; current-with-peak card + point-in-time snapshot cards exist
+            # Stale SVG was pruned; bounded modular SVGs exist (zero release-specific SVG proliferation)
             self.assertFalse(stale.exists())
             generated_svgs = sorted(p.name for p in (root / "assets" / "badges").glob("*.svg"))
             self.assertEqual(
                 generated_svgs,
                 [
-                    "card-h0-r1-adopt-e3d-atpeak.svg",
-                    "card-h0-r1-adopt-e3d-peak-h4-r4-v100.svg",
-                    "card-h4-r4-avoid-e3d-atpeak.svg",
+                    "cmp-h0-vs-h4.svg",
+                    "cmp-r1-vs-r4.svg",
+                    "hdr-now-peak-en.svg",
+                    "hdr-now-peak-zh.svg",
+                    "meter-h0.svg",
+                    "meter-h4.svg",
+                    "meter-r1.svg",
+                    "meter-r4.svg",
+                    "verdict-adopt.svg",
+                    "verdict-avoid.svg",
                 ],
             )
             for name in generated_svgs:
                 svg = (root / "assets" / "badges" / name).read_text(encoding="utf-8")
                 self.assertTrue(svg.startswith("<svg ") and svg.endswith("</svg>\n"))
+                self.assertNotIn("|", svg)
+            # Improved comparison strip renders ghost peak dashed slots + green improvement arrow
+            cmp_h_svg = (root / "assets" / "badges" / "cmp-h0-vs-h4.svg").read_text(encoding="utf-8")
+            self.assertIn("stroke-dasharray", cmp_h_svg)
+            self.assertIn(">←<", cmp_h_svg)
 
             readme_en = (root / "README.md").read_text(encoding="utf-8")
             readme_zh = (root / "README.zh-CN.md").read_text(encoding="utf-8")
-            proj_md = (root / "audits" / "github" / "acme" / "widget" / "README.md").read_text(encoding="utf-8")
+            proj_md = (snap_dir / "README.md").read_text(encoding="utf-8")
 
-            # 5-column layout (Latest Rev merged into Project column)
-            self.assertIn("| Project | Current vs. Peak | Key Finding | Upstream Response & Issues | Report |", readme_en)
-            self.assertIn("| 项目 | 当前评级 vs 历史峰值 | 核心发现 | 上游响应与 Issue | 报告 |", readme_zh)
+            # 5-column layout with non-breaking width-protected headers so GitHub never squishes 140px strips
+            self.assertIn("| Project | Current&#160;vs.&#160;Peak | Key Finding | Upstream Response & Issues | Report |", readme_en)
+            self.assertIn(
+                "| 项目 | 当&#8288;前&#8288;评&#8288;级&#160;vs&#160;历&#8288;史&#8288;峰&#8288;值 | 核心发现 | 上游响应与 Issue | 报&#8288;告 |",
+                readme_zh,
+            )
             self.assertIn(f"[`acme/widget`](./audits/github/acme/widget/README.md)<br>`v2.0.0` · `{sha2[:8]}`", readme_en)
 
-            expected_cell = '<img src="./assets/badges/card-h0-r1-adopt-e3d-peak-h4-r4-v100.svg" alt="Current Adopt (H0 / R1, E3+D); Peak H4/R4 @ v1.0.0" width="192" height="82">'
-            self.assertIn(expected_cell, readme_en)
-            self.assertIn(expected_cell, readme_zh)
-            self.assertIn("_(peak `H4/R4` @ v1.0.0)_", readme_en)
-            self.assertIn("_(历史峰值 `H4/R4` @ v1.0.0)_", readme_zh)
-            self.assertIn(
-                '| <img src="../../../../assets/badges/card-h4-r4-avoid-e3d-atpeak.svg" alt="Current Avoid (H4 / R4, E3+D); Peak H4/R4 (at peak)" width="192" height="82"> | `superseded` |',
-                proj_md,
+            self.assertIn('src="./assets/badges/hdr-now-peak-en.svg"', readme_en)
+            self.assertIn('src="./assets/badges/hdr-now-peak-zh.svg"', readme_zh)
+            self.assertIn('src="./assets/badges/cmp-h0-vs-h4.svg"', readme_en)
+            self.assertIn('src="./assets/badges/cmp-r1-vs-r4.svg"', readme_en)
+            self.assertIn('src="./assets/badges/cmp-h0-vs-h4.svg"', readme_zh)
+            self.assertIn('src="./assets/badges/cmp-r1-vs-r4.svg"', readme_zh)
+            self.assertIn("<sub>↓ _(peak `H4/R4` @ v1.0.0)_</sub>", readme_en)
+            self.assertIn("<sub>↓ _(历史峰值 `H4/R4` @ v1.0.0)_</sub>", readme_zh)
+
+            # Per-project Audit Snapshots rows render point-in-time meters (not Current vs. Peak comparison)
+            expected_snap_cell = (
+                '<img src="../../../../assets/badges/verdict-avoid.svg" alt="Avoid" width="62" height="20">&#160;`E3+D`<br>'
+                '<img src="../../../../assets/badges/meter-h4.svg" alt="H4" width="74" height="20">&#160;'
+                '<img src="../../../../assets/badges/meter-r4.svg" alt="R4" width="74" height="20">'
             )
+            self.assertIn(f"| {expected_snap_cell} | `superseded` |", proj_md)
 
             # Mechanical guard: every Markdown table row must have the exact same unescaped `|` count as its header
             import re as _re
